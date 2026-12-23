@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="86 86 828 828" width="1024" height="1024">
+<title>color modifier grey</title>
+<defs>
+<filter id="i114" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="6"/>
+</filter>
+<linearGradient id="i1117" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#a7afb8"/>
+<stop offset="0.500" stop-color="#8f98a3"/>
+<stop offset="1.000" stop-color="#707c8b"/>
+</linearGradient>
+<filter id="i1118" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="12.4" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#373e47"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="32.0" result="b2"/>
+<feOffset in="b2" dy="-30.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#373e47" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="swatch">
+<g transform="translate(500 500) rotate(0) scale(2.1)" >
+<g filter="url(#i1118)">
+<path d="M-100 -190H100Q190 -190 190 -100V100Q190 190 100 190H-100Q-190 190 -190 100V-100Q-190 -190 -100 -190Z" fill="url(#i1117)" />
+</g>
+<path d="M-130-90Q-120-130-80-136" fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" filter="url(#i114)"/>
+</g>
+</g>
+</g>
+</svg>
