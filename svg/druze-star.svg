@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 8 952 952" width="1024" height="1024">
+<title>druze star</title>
+<defs>
+<linearGradient id="i166" x1="0.000" y1="0.500" x2="1.000" y2="0.500">
+<stop offset="0.000" stop-color="#9aa3ad"/>
+<stop offset="0.500" stop-color="#c9ced4"/>
+<stop offset="1.000" stop-color="#7e8792"/>
+</linearGradient>
+<filter id="i608" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.14"/>
+</feComponentTransfer>
+<feFlood flood-color="#2b2d33"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#2b2d33" flood-opacity="0.35"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="star">
+<g filter="url(#i608)">
+<path d="M500.0 50.0L608.2 381.1L500.0 530.0L391.8 381.1Z" fill="#1f8a3e"/>
+<path d="M956.5 381.7L675.0 586.9L500.0 530.0L608.2 381.1Z" fill="#d8141e"/>
+<path d="M782.1 918.3L500.0 714.0L500.0 530.0L675.0 586.9Z" fill="#ffd21e"/>
+<path d="M217.9 918.3L325.0 586.9L500.0 530.0L500.0 714.0Z" fill="#1f5fd0"/>
+<path d="M43.5 381.7L391.8 381.1L500.0 530.0L325.0 586.9Z" fill="#ffffff"/>
+</g>
+<path d="M500.0 50.0L608.2 381.1L500.0 530.0L391.8 381.1Z" fill="none" stroke="url(#i166)" stroke-width="5" stroke-linejoin="round" opacity="0.35"/>
+<path d="M956.5 381.7L675.0 586.9L500.0 530.0L608.2 381.1Z" fill="none" stroke="url(#i166)" stroke-width="5" stroke-linejoin="round" opacity="0.35"/>
+<path d="M782.1 918.3L500.0 714.0L500.0 530.0L675.0 586.9Z" fill="none" stroke="url(#i166)" stroke-width="5" stroke-linejoin="round" opacity="0.35"/>
+<path d="M217.9 918.3L325.0 586.9L500.0 530.0L500.0 714.0Z" fill="none" stroke="url(#i166)" stroke-width="5" stroke-linejoin="round" opacity="0.35"/>
+<path d="M43.5 381.7L391.8 381.1L500.0 530.0L325.0 586.9Z" fill="none" stroke="url(#i166)" stroke-width="5" stroke-linejoin="round" opacity="0.35"/>
+</g>
+</g>
+</svg>

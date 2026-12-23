@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="45 70 911 911" width="1024" height="1024">
+<title>compressed tablet</title>
+<defs>
+<linearGradient id="i333" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="1.000" stop-color="#f1f4f6"/>
+</linearGradient>
+<linearGradient id="i484" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#eceff2"/>
+<stop offset="0.500" stop-color="#c9d1da"/>
+<stop offset="1.000" stop-color="#9aa6b4"/>
+</linearGradient>
+<filter id="i485" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="11.16" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#5f6b78"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="28.8" result="b2"/>
+<feOffset in="b2" dy="-27.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#5f6b78" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i486" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.92" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#7d8a98"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="25.6" result="b2"/>
+<feOffset in="b2" dy="-24.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#7d8a98" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="tablet">
+<g filter="url(#i485)">
+<path d="M60 480V600Q70 800 500 800T940 600V480Z" fill="url(#i484)" />
+</g>
+<g filter="url(#i486)">
+<path d="M60 470A440 220 0 1 1 940 470A440 220 0 1 1 60 470Z" fill="url(#i333)" />
+</g>
+<path d="M130 500L870 440" fill="none" stroke="#a8b4c0" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+<path d="M130 512L870 452" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>

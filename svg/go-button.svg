@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 35 931 931" width="1024" height="1024">
+<title>go button</title>
+<defs>
+<linearGradient id="i611" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#23cf5c"/>
+<stop offset="0.500" stop-color="#1fa04a"/>
+<stop offset="1.000" stop-color="#198f40"/>
+</linearGradient>
+<filter id="i612" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="12.4" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#074d1e"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="32.0" result="b2"/>
+<feOffset in="b2" dy="-30.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#074d1e" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="tile">
+<g filter="url(#i612)">
+<path d="M240 50H760Q950 50 950 240V760Q950 950 760 950H240Q50 950 50 760V240Q50 50 240 50Z" fill="url(#i611)" />
+</g>
+</g>
+<g id="icon">
+<path d="M330.92 604.67Q355.62 604.67 378.83 597.47Q402.03 590.27 414.71 579.1V537.21H340.8V490.37H472.71V601.66Q448.65 626.37 410.09 640.33Q371.52 654.3 329.2 654.3Q255.29 654.3 215.55 613.37Q175.8 572.44 175.8 497.25Q175.8 422.48 215.76 382.63Q255.72 342.77 330.7 342.77Q437.27 342.77 466.27 421.62L407.83 439.24Q398.38 416.25 378.18 404.43Q357.99 392.62 330.7 392.62Q286.02 392.62 262.81 419.69Q239.61 446.76 239.61 497.25Q239.61 548.59 263.56 576.63Q287.52 604.67 330.92 604.67ZM823.77 497.25Q823.77 544.51 805.08 580.39Q786.39 616.27 751.58 635.28Q716.78 654.3 670.37 654.3Q599.04 654.3 558.54 612.29Q518.05 570.29 518.05 497.25Q518.05 424.41 558.44 383.59Q598.83 342.77 670.8 342.77Q742.77 342.77 783.27 384.02Q823.77 425.27 823.77 497.25ZM759.1 497.25Q759.1 448.26 735.9 420.44Q712.7 392.62 670.8 392.62Q628.26 392.62 605.06 420.22Q581.86 447.83 581.86 497.25Q581.86 547.09 605.6 575.77Q629.34 604.45 670.37 604.45Q712.91 604.45 736.01 576.52Q759.1 548.59 759.1 497.25Z" fill="#ffffff"/>
+</g>
+</g>
+</svg>

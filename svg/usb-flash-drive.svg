@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 28 948 948" width="1024" height="1024">
+<title>usb flash drive</title>
+<defs>
+<filter id="i2" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="5"/>
+</filter>
+<linearGradient id="i190" x1="0.000" y1="0.500" x2="1.000" y2="0.500">
+<stop offset="0.000" stop-color="#f4f6f8"/>
+<stop offset="0.500" stop-color="#cdd3da"/>
+<stop offset="1.000" stop-color="#949ca7"/>
+</linearGradient>
+<filter id="i302" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#3a424c"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#3a424c" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i378" x1="0.000" y1="0.500" x2="1.000" y2="0.500">
+<stop offset="0.000" stop-color="#5ab0ff"/>
+<stop offset="0.500" stop-color="#1f78f0"/>
+<stop offset="1.000" stop-color="#0c44a8"/>
+</linearGradient>
+<filter id="i379" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="11.16" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#00205a"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="28.8" result="b2"/>
+<feOffset in="b2" dy="-27.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#00205a" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i380" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="1.000" stop-color="#dbe6f2"/>
+</linearGradient>
+<filter id="i381" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3.7199999999999998" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#3470b3"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.600000000000001" result="b2"/>
+<feOffset in="b2" dy="-9.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#3470b3" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g transform="rotate(32 500 500)" >
+<g id="plug">
+<g filter="url(#i302)">
+<path d="M384 40H616Q630 40 630 54V286Q630 300 616 300H384Q370 300 370 286V54Q370 40 384 40Z" fill="url(#i190)" />
+</g>
+<path d="M426 90H474Q480 90 480 96V154Q480 160 474 160H426Q420 160 420 154V96Q420 90 426 90Z" fill="#2b2f36"/>
+<path d="M526 90H574Q580 90 580 96V154Q580 160 574 160H526Q520 160 520 154V96Q520 90 526 90Z" fill="#2b2f36"/>
+</g>
+<g id="body">
+<g filter="url(#i379)">
+<path d="M370 280H630Q710 280 710 360V860Q710 940 630 940H370Q290 940 290 860V360Q290 280 370 280Z" fill="url(#i378)" />
+</g>
+<g filter="url(#i381)">
+<path d="M390 400H610Q640 400 640 430V700Q640 730 610 730H390Q360 730 360 700V430Q360 400 390 400Z" fill="url(#i380)" />
+</g>
+<path d="M472 840A28 28 0 1 1 528 840A28 28 0 1 1 472 840Z" fill="#8affa0"/>
+</g>
+<path d="M340 350V860" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#i2)"/>
+</g>
+</g>
+</svg>

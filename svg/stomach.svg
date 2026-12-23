@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 4 972 972" width="1024" height="1024">
+<title>stomach</title>
+<defs>
+<filter id="i2" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="5"/>
+</filter>
+<filter id="i101" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="8"/>
+</filter>
+<linearGradient id="i536" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffb0a8"/>
+<stop offset="0.500" stop-color="#e8706a"/>
+<stop offset="1.000" stop-color="#a83a3e"/>
+</linearGradient>
+<filter id="i537" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="16.12" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#59181b"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="41.6" result="b2"/>
+<feOffset in="b2" dy="-39.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#59181b" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="stomach">
+<g filter="url(#i537)">
+<path d="M430 20H560C560 160 540 230 620 260C780 210 950 340 930 540C910 760 700 920 470 900C330 900 260 840 230 780C190 760 150 780 150 860V960H30V840C30 680 190 620 290 660C380 690 440 640 440 540C440 400 420 200 430 20Z" fill="url(#i536)" />
+</g>
+<path d="M600 380C700 340 800 420 790 540S640 760 500 770M620 480C690 470 700 540 660 590S560 660 500 660" fill="none" stroke="#a83a3e" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#i2)"/>
+</g>
+</g>
+<g id="part-2">
+<path d="M700 300C800 310 870 390 870 480" fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#i101)"/>
+</g>
+</g>
+</svg>

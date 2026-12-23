@@ -1,0 +1,343 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 24 993 993" width="1024" height="1024">
+<title>manhole cover</title>
+<defs>
+<linearGradient id="i724" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#8a9099"/>
+<stop offset="0.500" stop-color="#5a606a"/>
+<stop offset="1.000" stop-color="#3a3f47"/>
+</linearGradient>
+<filter id="i725" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#1c1f24"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#1c1f24" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i726" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#b0b7c0"/>
+<stop offset="0.500" stop-color="#7d8590"/>
+<stop offset="1.000" stop-color="#4f5660"/>
+</linearGradient>
+<filter id="i727" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="12.4" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#1a1d22"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="32.0" result="b2"/>
+<feOffset in="b2" dy="-30.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#1a1d22" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i728" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#c9cfd6"/>
+<stop offset="1.000" stop-color="#8a929d"/>
+</linearGradient>
+<filter id="i729" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3.1" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#424951"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.0" result="b2"/>
+<feOffset in="b2" dy="-7.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#424951" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<clipPath id="i730">
+<path d="M160 500A340 222 0 1 1 840 500A340 222 0 1 1 160 500Z"/>
+</clipPath>
+</defs>
+<g>
+<g id="part-1">
+<g id="road">
+<g filter="url(#i725)">
+<path d="M20 520A480 330 0 1 1 980 520A480 330 0 1 1 20 520Z" fill="url(#i724)" />
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="cover">
+<g filter="url(#i727)">
+<path d="M80 500A420 280 0 1 1 920 500A420 280 0 1 1 80 500Z" fill="url(#i726)" />
+</g>
+<path d="M150 500A350 230 0 1 1 850 500A350 230 0 1 1 150 500Z" fill="none" stroke="#3a4048" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+<g clip-path="url(#i730)">
+<g filter="url(#i729)">
+<path d="M168 300H208Q216 300 216 308V322Q216 330 208 330H168Q160 330 160 322V308Q160 300 168 300Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M248 300H288Q296 300 296 308V322Q296 330 288 330H248Q240 330 240 322V308Q240 300 248 300Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M328 300H368Q376 300 376 308V322Q376 330 368 330H328Q320 330 320 322V308Q320 300 328 300Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M408 300H448Q456 300 456 308V322Q456 330 448 330H408Q400 330 400 322V308Q400 300 408 300Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M488 300H528Q536 300 536 308V322Q536 330 528 330H488Q480 330 480 322V308Q480 300 488 300Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M568 300H608Q616 300 616 308V322Q616 330 608 330H568Q560 330 560 322V308Q560 300 568 300Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M648 300H688Q696 300 696 308V322Q696 330 688 330H648Q640 330 640 322V308Q640 300 648 300Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M728 300H768Q776 300 776 308V322Q776 330 768 330H728Q720 330 720 322V308Q720 300 728 300Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M808 300H848Q856 300 856 308V322Q856 330 848 330H808Q800 330 800 322V308Q800 300 808 300Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M208 350H248Q256 350 256 358V372Q256 380 248 380H208Q200 380 200 372V358Q200 350 208 350Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M288 350H328Q336 350 336 358V372Q336 380 328 380H288Q280 380 280 372V358Q280 350 288 350Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M368 350H408Q416 350 416 358V372Q416 380 408 380H368Q360 380 360 372V358Q360 350 368 350Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M448 350H488Q496 350 496 358V372Q496 380 488 380H448Q440 380 440 372V358Q440 350 448 350Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M528 350H568Q576 350 576 358V372Q576 380 568 380H528Q520 380 520 372V358Q520 350 528 350Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M608 350H648Q656 350 656 358V372Q656 380 648 380H608Q600 380 600 372V358Q600 350 608 350Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M688 350H728Q736 350 736 358V372Q736 380 728 380H688Q680 380 680 372V358Q680 350 688 350Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M768 350H808Q816 350 816 358V372Q816 380 808 380H768Q760 380 760 372V358Q760 350 768 350Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M848 350H888Q896 350 896 358V372Q896 380 888 380H848Q840 380 840 372V358Q840 350 848 350Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M168 400H208Q216 400 216 408V422Q216 430 208 430H168Q160 430 160 422V408Q160 400 168 400Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M248 400H288Q296 400 296 408V422Q296 430 288 430H248Q240 430 240 422V408Q240 400 248 400Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M328 400H368Q376 400 376 408V422Q376 430 368 430H328Q320 430 320 422V408Q320 400 328 400Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M408 400H448Q456 400 456 408V422Q456 430 448 430H408Q400 430 400 422V408Q400 400 408 400Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M488 400H528Q536 400 536 408V422Q536 430 528 430H488Q480 430 480 422V408Q480 400 488 400Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M568 400H608Q616 400 616 408V422Q616 430 608 430H568Q560 430 560 422V408Q560 400 568 400Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M648 400H688Q696 400 696 408V422Q696 430 688 430H648Q640 430 640 422V408Q640 400 648 400Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M728 400H768Q776 400 776 408V422Q776 430 768 430H728Q720 430 720 422V408Q720 400 728 400Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M808 400H848Q856 400 856 408V422Q856 430 848 430H808Q800 430 800 422V408Q800 400 808 400Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M208 450H248Q256 450 256 458V472Q256 480 248 480H208Q200 480 200 472V458Q200 450 208 450Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M288 450H328Q336 450 336 458V472Q336 480 328 480H288Q280 480 280 472V458Q280 450 288 450Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M368 450H408Q416 450 416 458V472Q416 480 408 480H368Q360 480 360 472V458Q360 450 368 450Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M448 450H488Q496 450 496 458V472Q496 480 488 480H448Q440 480 440 472V458Q440 450 448 450Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M528 450H568Q576 450 576 458V472Q576 480 568 480H528Q520 480 520 472V458Q520 450 528 450Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M608 450H648Q656 450 656 458V472Q656 480 648 480H608Q600 480 600 472V458Q600 450 608 450Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M688 450H728Q736 450 736 458V472Q736 480 728 480H688Q680 480 680 472V458Q680 450 688 450Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M768 450H808Q816 450 816 458V472Q816 480 808 480H768Q760 480 760 472V458Q760 450 768 450Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M848 450H888Q896 450 896 458V472Q896 480 888 480H848Q840 480 840 472V458Q840 450 848 450Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M168 500H208Q216 500 216 508V522Q216 530 208 530H168Q160 530 160 522V508Q160 500 168 500Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M248 500H288Q296 500 296 508V522Q296 530 288 530H248Q240 530 240 522V508Q240 500 248 500Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M328 500H368Q376 500 376 508V522Q376 530 368 530H328Q320 530 320 522V508Q320 500 328 500Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M408 500H448Q456 500 456 508V522Q456 530 448 530H408Q400 530 400 522V508Q400 500 408 500Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M488 500H528Q536 500 536 508V522Q536 530 528 530H488Q480 530 480 522V508Q480 500 488 500Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M568 500H608Q616 500 616 508V522Q616 530 608 530H568Q560 530 560 522V508Q560 500 568 500Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M648 500H688Q696 500 696 508V522Q696 530 688 530H648Q640 530 640 522V508Q640 500 648 500Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M728 500H768Q776 500 776 508V522Q776 530 768 530H728Q720 530 720 522V508Q720 500 728 500Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M808 500H848Q856 500 856 508V522Q856 530 848 530H808Q800 530 800 522V508Q800 500 808 500Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M208 550H248Q256 550 256 558V572Q256 580 248 580H208Q200 580 200 572V558Q200 550 208 550Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M288 550H328Q336 550 336 558V572Q336 580 328 580H288Q280 580 280 572V558Q280 550 288 550Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M368 550H408Q416 550 416 558V572Q416 580 408 580H368Q360 580 360 572V558Q360 550 368 550Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M448 550H488Q496 550 496 558V572Q496 580 488 580H448Q440 580 440 572V558Q440 550 448 550Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M528 550H568Q576 550 576 558V572Q576 580 568 580H528Q520 580 520 572V558Q520 550 528 550Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M608 550H648Q656 550 656 558V572Q656 580 648 580H608Q600 580 600 572V558Q600 550 608 550Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M688 550H728Q736 550 736 558V572Q736 580 728 580H688Q680 580 680 572V558Q680 550 688 550Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M768 550H808Q816 550 816 558V572Q816 580 808 580H768Q760 580 760 572V558Q760 550 768 550Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M848 550H888Q896 550 896 558V572Q896 580 888 580H848Q840 580 840 572V558Q840 550 848 550Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M168 600H208Q216 600 216 608V622Q216 630 208 630H168Q160 630 160 622V608Q160 600 168 600Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M248 600H288Q296 600 296 608V622Q296 630 288 630H248Q240 630 240 622V608Q240 600 248 600Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M328 600H368Q376 600 376 608V622Q376 630 368 630H328Q320 630 320 622V608Q320 600 328 600Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M408 600H448Q456 600 456 608V622Q456 630 448 630H408Q400 630 400 622V608Q400 600 408 600Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M488 600H528Q536 600 536 608V622Q536 630 528 630H488Q480 630 480 622V608Q480 600 488 600Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M568 600H608Q616 600 616 608V622Q616 630 608 630H568Q560 630 560 622V608Q560 600 568 600Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M648 600H688Q696 600 696 608V622Q696 630 688 630H648Q640 630 640 622V608Q640 600 648 600Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M728 600H768Q776 600 776 608V622Q776 630 768 630H728Q720 630 720 622V608Q720 600 728 600Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M808 600H848Q856 600 856 608V622Q856 630 848 630H808Q800 630 800 622V608Q800 600 808 600Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M208 650H248Q256 650 256 658V672Q256 680 248 680H208Q200 680 200 672V658Q200 650 208 650Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M288 650H328Q336 650 336 658V672Q336 680 328 680H288Q280 680 280 672V658Q280 650 288 650Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M368 650H408Q416 650 416 658V672Q416 680 408 680H368Q360 680 360 672V658Q360 650 368 650Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M448 650H488Q496 650 496 658V672Q496 680 488 680H448Q440 680 440 672V658Q440 650 448 650Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M528 650H568Q576 650 576 658V672Q576 680 568 680H528Q520 680 520 672V658Q520 650 528 650Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M608 650H648Q656 650 656 658V672Q656 680 648 680H608Q600 680 600 672V658Q600 650 608 650Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M688 650H728Q736 650 736 658V672Q736 680 728 680H688Q680 680 680 672V658Q680 650 688 650Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M768 650H808Q816 650 816 658V672Q816 680 808 680H768Q760 680 760 672V658Q760 650 768 650Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M848 650H888Q896 650 896 658V672Q896 680 888 680H848Q840 680 840 672V658Q840 650 848 650Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M168 700H208Q216 700 216 708V722Q216 730 208 730H168Q160 730 160 722V708Q160 700 168 700Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M248 700H288Q296 700 296 708V722Q296 730 288 730H248Q240 730 240 722V708Q240 700 248 700Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M328 700H368Q376 700 376 708V722Q376 730 368 730H328Q320 730 320 722V708Q320 700 328 700Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M408 700H448Q456 700 456 708V722Q456 730 448 730H408Q400 730 400 722V708Q400 700 408 700Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M488 700H528Q536 700 536 708V722Q536 730 528 730H488Q480 730 480 722V708Q480 700 488 700Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M568 700H608Q616 700 616 708V722Q616 730 608 730H568Q560 730 560 722V708Q560 700 568 700Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M648 700H688Q696 700 696 708V722Q696 730 688 730H648Q640 730 640 722V708Q640 700 648 700Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M728 700H768Q776 700 776 708V722Q776 730 768 730H728Q720 730 720 722V708Q720 700 728 700Z" fill="url(#i728)" />
+</g>
+<g filter="url(#i729)">
+<path d="M808 700H848Q856 700 856 708V722Q856 730 848 730H808Q800 730 800 722V708Q800 700 808 700Z" fill="url(#i728)" />
+</g>
+</g>
+<path d="M278 500A22 15 0 1 1 322 500A22 15 0 1 1 278 500Z" fill="#15171b"/>
+<path d="M678 500A22 15 0 1 1 722 500A22 15 0 1 1 678 500Z" fill="#15171b"/>
+</g>
+</g>
+</g>
+</svg>

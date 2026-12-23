@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 35 931 931" width="1024" height="1024">
+<title>uzbekistan som</title>
+<defs>
+<linearGradient id="i431" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#8ae0b0"/>
+<stop offset="0.500" stop-color="#2aa86a"/>
+<stop offset="1.000" stop-color="#0f6a3e"/>
+</linearGradient>
+<filter id="i432" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="16.12" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#04391f"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="41.6" result="b2"/>
+<feOffset in="b2" dy="-39.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#04391f" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i433" x="-30%" y="-30%" width="160%" height="160%">
+<feDropShadow dx="0" dy="8" stdDeviation="5" flood-color="#054325" flood-opacity="0.35"/>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="coin">
+<g filter="url(#i432)">
+<path d="M50 500A450 450 0 1 1 950 500A450 450 0 1 1 50 500Z" fill="url(#i431)" />
+</g>
+<path d="M130 500A370 370 0 1 1 870 500A370 370 0 1 1 130 500Z" fill="none" stroke="#0c6138" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+</g>
+</g>
+<g id="part-2">
+<g id="symbol">
+<path d="M354.68 547.31Q354.68 564.94 340.25 574.99Q325.82 585.05 300.32 585.05Q275.28 585.05 261.97 577.13Q248.66 569.21 244.28 552.48L272.02 548.32Q274.38 556.97 280.16 560.56Q285.95 564.16 300.32 564.16Q313.57 564.16 319.64 560.79Q325.7 557.42 325.7 550.23Q325.7 544.39 320.82 540.97Q315.93 537.54 304.25 535.18Q277.52 529.9 268.2 525.36Q258.88 520.81 254 513.56Q249.11 506.32 249.11 495.76Q249.11 478.36 262.53 468.64Q275.95 458.93 300.55 458.93Q322.22 458.93 335.42 467.35Q348.61 475.77 351.87 491.72L323.91 494.64Q322.56 487.23 317.28 483.58Q312 479.93 300.55 479.93Q289.32 479.93 283.7 482.79Q278.09 485.66 278.09 492.39Q278.09 497.67 282.41 500.76Q286.73 503.85 296.95 505.87Q311.22 508.79 322.28 511.88Q333.34 514.97 340.02 519.24Q346.7 523.5 350.69 530.19Q354.68 536.87 354.68 547.31ZM495.62 521.93Q495.62 551.47 479.22 568.26Q462.83 585.05 433.85 585.05Q405.44 585.05 389.27 568.2Q373.1 551.35 373.1 521.93Q373.1 492.62 389.27 475.83Q405.44 459.04 434.53 459.04Q464.29 459.04 479.95 475.27Q495.62 491.5 495.62 521.93ZM462.6 521.93Q462.6 500.26 455.53 490.49Q448.45 480.72 434.98 480.72Q406.23 480.72 406.23 521.93Q406.23 542.26 413.24 552.87Q420.26 563.48 433.52 563.48Q462.6 563.48 462.6 521.93ZM544.36 481.95H519.77L516.85 424.56H547.39ZM646.89 582.8V514.63Q646.89 482.62 628.48 482.62Q618.93 482.62 612.92 492.39Q606.91 502.17 606.91 517.66V582.8H575.36V488.46Q575.36 478.69 575.08 472.46Q574.79 466.23 574.46 461.29H604.56Q604.89 463.42 605.45 472.69Q606.02 481.95 606.02 485.43H606.46Q612.3 471.51 621.01 465.22Q629.71 458.93 641.84 458.93Q669.69 458.93 675.64 485.43H676.32Q682.5 471.28 691.14 465.1Q699.79 458.93 713.15 458.93Q730.9 458.93 740.22 471Q749.54 483.07 749.54 505.65V582.8H718.21V514.63Q718.21 482.62 699.79 482.62Q690.58 482.62 684.69 491.55Q678.79 500.48 678.23 516.2V582.8Z" fill="#ffffff" filter="url(#i433)"/>
+</g>
+</g>
+</g>
+</svg>

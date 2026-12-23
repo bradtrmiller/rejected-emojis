@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="32 45 917 917" width="1024" height="1024">
+<title>salmon roe</title>
+<defs>
+<filter id="i114" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="6"/>
+</filter>
+<linearGradient id="i280" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffb05a"/>
+<stop offset="0.500" stop-color="#ff6a1e"/>
+<stop offset="1.000" stop-color="#d83a04"/>
+</linearGradient>
+<filter id="i281" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.92" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.14"/>
+</feComponentTransfer>
+<feFlood flood-color="#a82a00"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="25.6" result="b2"/>
+<feOffset in="b2" dy="-24.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#a82a00" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g filter="url(#i281)">
+<path d="M120 270A150 150 0 1 1 420 270A150 150 0 1 1 120 270Z" fill="url(#i280)" />
+</g>
+<path d="M249.0 300.0A51.00000000000001 45.0 0 1 1 351.0 300.0A51.00000000000001 45.0 0 1 1 249.0 300.0Z" fill="#ff3a0a" opacity="0.6" filter="url(#i114)"/>
+<path d="M180.0 210.0A36.0 25.500000000000004 0 1 1 252.0 210.0A36.0 25.500000000000004 0 1 1 180.0 210.0Z" fill="#ffffff" opacity="0.95"/>
+</g>
+<g id="part-2">
+<g filter="url(#i281)">
+<path d="M410 210A150 150 0 1 1 710 210A150 150 0 1 1 410 210Z" fill="url(#i280)" />
+</g>
+<path d="M539.0 240.0A51.00000000000001 45.0 0 1 1 641.0 240.0A51.00000000000001 45.0 0 1 1 539.0 240.0Z" fill="#ff3a0a" opacity="0.6" filter="url(#i114)"/>
+<path d="M470.0 150.0A36.0 25.500000000000004 0 1 1 542.0 150.0A36.0 25.500000000000004 0 1 1 470.0 150.0Z" fill="#ffffff" opacity="0.95"/>
+</g>
+<g id="part-3">
+<g filter="url(#i281)">
+<path d="M630 400A150 150 0 1 1 930 400A150 150 0 1 1 630 400Z" fill="url(#i280)" />
+</g>
+<path d="M759.0 430.0A51.00000000000001 45.0 0 1 1 861.0 430.0A51.00000000000001 45.0 0 1 1 759.0 430.0Z" fill="#ff3a0a" opacity="0.6" filter="url(#i114)"/>
+<path d="M690.0 340.0A36.0 25.500000000000004 0 1 1 762.0 340.0A36.0 25.500000000000004 0 1 1 690.0 340.0Z" fill="#ffffff" opacity="0.95"/>
+</g>
+<g id="part-4">
+<g filter="url(#i281)">
+<path d="M50 560A150 150 0 1 1 350 560A150 150 0 1 1 50 560Z" fill="url(#i280)" />
+</g>
+<path d="M179.0 590.0A51.00000000000001 45.0 0 1 1 281.0 590.0A51.00000000000001 45.0 0 1 1 179.0 590.0Z" fill="#ff3a0a" opacity="0.6" filter="url(#i114)"/>
+<path d="M110.0 500.0A36.0 25.500000000000004 0 1 1 182.0 500.0A36.0 25.500000000000004 0 1 1 110.0 500.0Z" fill="#ffffff" opacity="0.95"/>
+</g>
+<g id="part-5">
+<g filter="url(#i281)">
+<path d="M315 500A165 165 0 1 1 645 500A165 165 0 1 1 315 500Z" fill="url(#i280)" />
+</g>
+<path d="M456.9 533.0A56.1 49.5 0 1 1 569.1 533.0A56.1 49.5 0 1 1 456.9 533.0Z" fill="#ff3a0a" opacity="0.6" filter="url(#i114)"/>
+<path d="M381.0 434.0A39.6 28.05 0 1 1 460.20000000000005 434.0A39.6 28.05 0 1 1 381.0 434.0Z" fill="#ffffff" opacity="0.95"/>
+</g>
+<g id="part-6">
+<g filter="url(#i281)">
+<path d="M585 690A155 155 0 1 1 895 690A155 155 0 1 1 585 690Z" fill="url(#i280)" />
+</g>
+<path d="M718.3 721.0A52.7 46.5 0 1 1 823.7 721.0A52.7 46.5 0 1 1 718.3 721.0Z" fill="#ff3a0a" opacity="0.6" filter="url(#i114)"/>
+<path d="M647.0 628.0A37.199999999999996 26.35 0 1 1 721.4000000000001 628.0A37.199999999999996 26.35 0 1 1 647.0 628.0Z" fill="#ffffff" opacity="0.95"/>
+</g>
+<g id="part-7">
+<g filter="url(#i281)">
+<path d="M275 790A155 155 0 1 1 585 790A155 155 0 1 1 275 790Z" fill="url(#i280)" />
+</g>
+<path d="M408.3 821.0A52.7 46.5 0 1 1 513.7 821.0A52.7 46.5 0 1 1 408.3 821.0Z" fill="#ff3a0a" opacity="0.6" filter="url(#i114)"/>
+<path d="M337.0 728.0A37.199999999999996 26.35 0 1 1 411.4 728.0A37.199999999999996 26.35 0 1 1 337.0 728.0Z" fill="#ffffff" opacity="0.95"/>
+</g>
+</g>
+</svg>

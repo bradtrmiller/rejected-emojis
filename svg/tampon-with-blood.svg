@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="77 91 894 894" width="1024" height="1024">
+<title>tampon with blood</title>
+<defs>
+<filter id="i91" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="2"/>
+</filter>
+<linearGradient id="i730" x1="0.000" y1="0.500" x2="1.000" y2="0.500">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="0.500" stop-color="#f4f4fa"/>
+<stop offset="1.000" stop-color="#c8ccdc"/>
+</linearGradient>
+<filter id="i731" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="12.4" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#6a7090"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="32.0" result="b2"/>
+<feOffset in="b2" dy="-30.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#6a7090" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="string">
+<path d="M400 700C360 800 440 840 380 960" fill="none" stroke="#c8d4e4" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="part-2">
+<g id="tampon">
+<g transform="rotate(16 500 500)" >
+<g filter="url(#i731)">
+<path d="M400 200Q400 100 500 100T600 200V640Q600 700 500 700T400 640Z" fill="url(#i730)" />
+</g>
+<path d="M460 140V660M540 140V660" fill="none" stroke="#b4b8d0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+<path d="M404 210Q400 104 500 104T596 210V330Q560 380 520 340Q480 400 450 350Q420 380 404 330Z" fill="#e0283a" opacity="0.92" filter="url(#i91)"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

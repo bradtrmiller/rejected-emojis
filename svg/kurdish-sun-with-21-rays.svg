@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 2 991 991" width="1024" height="1024">
+<title>kurdish sun with 21 rays</title>
+<defs>
+<linearGradient id="i626" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#fff06a"/>
+<stop offset="0.500" stop-color="#ffc81e"/>
+<stop offset="1.000" stop-color="#f09a0a"/>
+</linearGradient>
+<filter id="i627" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="11.16" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#7d4e00"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="28.8" result="b2"/>
+<feOffset in="b2" dy="-27.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#7d4e00" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i628" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#fff6a0"/>
+<stop offset="1.000" stop-color="#ffd21e"/>
+</linearGradient>
+<filter id="i629" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#b06a00"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#b06a00" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="sun">
+<g filter="url(#i627)">
+<path d="M500.0 20.0L542.9 215.2L641.5 41.3L625.0 240.5L770.4 103.4L695.9 288.9L875.3 200.7L749.4 356.0L946.8 324.6L780.8 435.9L978.7 464.1L787.2 521.5L968.0 606.8L768.1 605.2L915.7 740.0L725.2 679.6L826.5 851.9L662.2 738.0L708.3 932.5L584.9 775.2L571.5 974.6L500.0 788.0L428.5 974.6L415.1 775.2L291.7 932.5L337.8 738.0L173.5 851.9L274.8 679.6L84.3 740.0L231.9 605.2L32.0 606.8L212.8 521.5L21.3 464.1L219.2 435.9L53.2 324.6L250.6 356.0L124.7 200.7L304.1 288.9L229.6 103.4L375.0 240.5L358.5 41.3L457.1 215.2Z" fill="url(#i626)" />
+</g>
+<g filter="url(#i629)">
+<path d="M250 500A250 250 0 1 1 750 500A250 250 0 1 1 250 500Z" fill="url(#i628)" />
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 14 972 972" width="1024" height="1024">
+<title>pentagram</title>
+<defs>
+<filter id="i167" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="4"/>
+</filter>
+<filter id="i463" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.68" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.3299999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#2a0a4a"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="22.400000000000002" result="b2"/>
+<feOffset in="b2" dy="-21.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#2a0a4a" flood-opacity="0.4"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i464" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#b27af0"/>
+<stop offset="0.500" stop-color="#7a35d0"/>
+<stop offset="1.000" stop-color="#5418a4"/>
+</linearGradient>
+</defs>
+<g>
+<g id="part-1">
+<g id="pentagram">
+<g filter="url(#i463)">
+<path fill-rule="evenodd" d="M30 500A470 470 0 1 1 970 500A470 470 0 1 1 30 500ZM100 500A400 400 0 1 1 900 500A400 400 0 1 1 100 500Z" fill="url(#i464)"/>
+<path d="M500.0 100.0L735.1 823.6L119.6 376.4L880.4 376.4L264.9 823.6Z" fill="none" stroke="url(#i464)" stroke-width="58" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+<g id="part-2">
+<path d="M130 330A400 400 0 0 1 400 86" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" filter="url(#i167)"/>
+</g>
+</g>
+</svg>

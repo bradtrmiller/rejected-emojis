@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9 -9 1018 1018" width="1024" height="1024">
+<title>broken wire</title>
+<defs>
+<linearGradient id="i210" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffec9c"/>
+<stop offset="1.000" stop-color="#ffd83a"/>
+</linearGradient>
+<filter id="i211" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="4.34" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#dbb000"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="11.200000000000001" result="b2"/>
+<feOffset in="b2" dy="-10.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#dbb000" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i250" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.688" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#0a0b0d"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.840000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.6" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#0a0b0d" flood-opacity="0.4"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="wire">
+<g filter="url(#i250)">
+<path d="M40 760C180 760 200 500 420 470" fill="none" stroke="#3a3e46" stroke-width="62" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g filter="url(#i250)">
+<path d="M960 240C820 240 800 500 600 530" fill="none" stroke="#3a3e46" stroke-width="62" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="copper">
+<path d="M430 466Q470 440 480 400" fill="none" stroke="#e88a4a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M430 470Q480 466 510 440" fill="none" stroke="#d06a2a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M430 476Q476 490 500 480" fill="none" stroke="#f0a060" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M590 534Q550 560 540 600" fill="none" stroke="#e88a4a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M590 530Q540 540 510 570" fill="none" stroke="#d06a2a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M590 524Q550 514 530 526" fill="none" stroke="#f0a060" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="part-3">
+<g id="sparks">
+<g filter="url(#i211)">
+<path d="M500.0 240.0L519.1 310.9L590.0 330.0L519.1 349.1L500.0 420.0L480.9 349.1L410.0 330.0L480.9 310.9Z" fill="url(#i210)" />
+</g>
+<g filter="url(#i211)">
+<path d="M400.0 544.0L411.9 588.1L456.0 600.0L411.9 611.9L400.0 656.0L388.1 611.9L344.0 600.0L388.1 588.1Z" fill="url(#i210)" />
+</g>
+<g filter="url(#i211)">
+<path d="M620.0 596.0L633.6 646.4L684.0 660.0L633.6 673.6L620.0 724.0L606.4 673.6L556.0 660.0L606.4 646.4Z" fill="url(#i210)" />
+</g>
+<g filter="url(#i211)">
+<path d="M600.0 350.0L608.5 381.5L640.0 390.0L608.5 398.5L600.0 430.0L591.5 398.5L560.0 390.0L591.5 381.5Z" fill="url(#i210)" />
+</g>
+</g>
+</g>
+</g>
+</svg>

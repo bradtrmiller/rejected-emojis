@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 0 972 972" width="1024" height="1024">
+<title>bull skull</title>
+<defs>
+<filter id="i91" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="2"/>
+</filter>
+<linearGradient id="i222" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#fff6e0"/>
+<stop offset="0.500" stop-color="#e8d0a0"/>
+<stop offset="1.000" stop-color="#a88a54"/>
+</linearGradient>
+<filter id="i223" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.06" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#584626"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="20.8" result="b2"/>
+<feOffset in="b2" dy="-19.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#584626" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i895" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#fffaf0"/>
+<stop offset="0.500" stop-color="#f0e2c8"/>
+<stop offset="1.000" stop-color="#c4ac80"/>
+</linearGradient>
+<filter id="i896" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="13.64" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#7a6640"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="35.2" result="b2"/>
+<feOffset in="b2" dy="-33.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#7a6640" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="horns">
+<g filter="url(#i223)">
+<path d="M400 260C260 280 100 240 40 40C10 200 60 400 240 420C320 420 380 400 420 370Z" fill="url(#i222)" />
+</g>
+<g transform="translate(1000 0) scale(-1 1)" >
+<g filter="url(#i223)">
+<path d="M400 260C260 280 100 240 40 40C10 200 60 400 240 420C320 420 380 400 420 370Z" fill="url(#i222)" />
+</g>
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="skull">
+<g filter="url(#i896)">
+<path d="M500 210C600 210 680 260 680 360C680 440 640 480 620 560L590 820Q580 920 500 930T410 820L380 560C360 480 320 440 320 360C320 260 400 210 500 210Z" fill="url(#i895)" />
+</g>
+<path d="M360 400C400 380 450 420 440 480C420 520 370 500 360 400ZM640 400C600 380 550 420 560 480C580 520 630 500 640 400Z" fill="#3a2a1c" opacity="0.9" filter="url(#i91)"/>
+<path d="M460 720Q480 700 490 740L484 840Q460 830 450 790ZM540 720Q520 700 510 740L516 840Q540 830 550 790Z" fill="#3a2a1c" opacity="0.9" filter="url(#i91)"/>
+<path d="M500 260V640" fill="none" stroke="#a88e5e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+<path d="M440 560L470 680M560 560L530 680" fill="none" stroke="#a88e5e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+</g>
+</g>
+</g>
+</svg>

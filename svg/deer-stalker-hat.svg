@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 -191 952 952" width="1024" height="1024">
+<title>deer stalker hat</title>
+<defs>
+<filter id="rbr" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.0" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="0.96"/>
+</feComponentTransfer>
+<feFlood flood-color="#3a1a05"/>
+<feComposite in2="e1" operator="in" result="rim"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="17.6" result="b2"/>
+<feOffset in="b2" dy="-17.6" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#3a1a05" flood-opacity="0.6"/>
+<feComposite in2="s2" operator="in" result="low"/>
+<feMorphology in="SourceAlpha" operator="erode" radius="7.2" result="er"/>
+<feGaussianBlur in="er" stdDeviation="14.4" result="eb"/>
+<feOffset in="eb" dy="24.0" result="eo"/>
+<feComposite in="er" in2="eo" operator="out" result="sh"/>
+<feGaussianBlur in="sh" stdDeviation="2.88" result="sb"/>
+<feFlood flood-color="#fff" flood-opacity="0.4"/>
+<feComposite in2="sb" operator="in" result="sheen"/>
+<feDropShadow in="SourceGraphic" dx="0" dy="7" stdDeviation="8" flood-color="#7a3a00" flood-opacity="0.35" result="d"/>
+<feMerge>
+<feMergeNode in="d"/>
+<feMergeNode in="low"/>
+<feMergeNode in="rim"/>
+<feMergeNode in="sheen"/>
+</feMerge>
+</filter>
+<linearGradient id="tan" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#c99a62"/>
+<stop offset="0.5" stop-color="#a87238"/>
+<stop offset="1" stop-color="#7d4f20"/>
+</linearGradient>
+</defs>
+<g transform="translate(0 0) scale(1)">
+<g id="extras">
+<g filter="url(#rbr)">
+<path d="M150 330C150 120 300 20 500 20S850 120 850 330Q500 250 150 330Z" fill="url(#tan)"/>
+<path d="M60 370Q200 260 500 260T940 370Q960 420 900 420Q500 300 100 420Q40 420 60 370Z" fill="url(#tan)"/>
+<path d="M180 330C110 330 90 470 130 560C180 580 240 520 240 330ZM820 330C890 330 910 470 870 560C820 580 760 520 760 330Z" fill="url(#tan)"/>
+</g>
+<path d="M300 70C280 150 280 220 290 290M420 30C410 110 410 200 415 270M580 30C590 110 590 200 585 270M700 70C720 150 720 220 710 290M190 170Q500 90 810 170M165 250Q500 180 835 250" fill="none" stroke="#5a3410" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+<g filter="url(#rbr)">
+<ellipse cx="460" cy="20" rx="56" ry="28" fill="#8a5a26"/>
+<ellipse cx="540" cy="20" rx="56" ry="28" fill="#8a5a26"/>
+</g>
+</g>
+</g>
+</svg>

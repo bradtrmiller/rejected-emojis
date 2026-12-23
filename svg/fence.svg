@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 39 993 993" width="1024" height="1024">
+<title>fence</title>
+<defs>
+<filter id="i277" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#7d8794"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#7d8794" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i581" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#f4f6f8"/>
+<stop offset="1.000" stop-color="#d5dbe1"/>
+</linearGradient>
+<linearGradient id="i582" x1="0.000" y1="0.500" x2="1.000" y2="0.500">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="0.500" stop-color="#f3f5f7"/>
+<stop offset="1.000" stop-color="#d3dae1"/>
+</linearGradient>
+</defs>
+<g>
+<g id="part-1">
+<g id="rails">
+<g filter="url(#i277)">
+<path d="M40 400H960Q980 400 980 420V460Q980 480 960 480H40Q20 480 20 460V420Q20 400 40 400Z" fill="url(#i581)" />
+</g>
+<g filter="url(#i277)">
+<path d="M40 680H960Q980 680 980 700V740Q980 760 960 760H40Q20 760 20 740V700Q20 680 40 680Z" fill="url(#i581)" />
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="pickets">
+<g filter="url(#i277)">
+<path d="M60 250L125 150L190 250V900Q190 920 170 920H80Q60 920 60 900Z" fill="url(#i582)" />
+</g>
+<path d="M116 440A9 9 0 1 1 134 440A9 9 0 1 1 116 440Z" fill="#9aa3ae"/>
+<path d="M116 720A9 9 0 1 1 134 720A9 9 0 1 1 116 720Z" fill="#9aa3ae"/>
+<g filter="url(#i277)">
+<path d="M250 250L315 150L380 250V900Q380 920 360 920H270Q250 920 250 900Z" fill="url(#i582)" />
+</g>
+<path d="M306 440A9 9 0 1 1 324 440A9 9 0 1 1 306 440Z" fill="#9aa3ae"/>
+<path d="M306 720A9 9 0 1 1 324 720A9 9 0 1 1 306 720Z" fill="#9aa3ae"/>
+<g filter="url(#i277)">
+<path d="M435 250L500 150L565 250V900Q565 920 545 920H455Q435 920 435 900Z" fill="url(#i582)" />
+</g>
+<path d="M491 440A9 9 0 1 1 509 440A9 9 0 1 1 491 440Z" fill="#9aa3ae"/>
+<path d="M491 720A9 9 0 1 1 509 720A9 9 0 1 1 491 720Z" fill="#9aa3ae"/>
+<g filter="url(#i277)">
+<path d="M620 250L685 150L750 250V900Q750 920 730 920H640Q620 920 620 900Z" fill="url(#i582)" />
+</g>
+<path d="M676 440A9 9 0 1 1 694 440A9 9 0 1 1 676 440Z" fill="#9aa3ae"/>
+<path d="M676 720A9 9 0 1 1 694 720A9 9 0 1 1 676 720Z" fill="#9aa3ae"/>
+<g filter="url(#i277)">
+<path d="M810 250L875 150L940 250V900Q940 920 920 920H830Q810 920 810 900Z" fill="url(#i582)" />
+</g>
+<path d="M866 440A9 9 0 1 1 884 440A9 9 0 1 1 866 440Z" fill="#9aa3ae"/>
+<path d="M866 720A9 9 0 1 1 884 720A9 9 0 1 1 866 720Z" fill="#9aa3ae"/>
+</g>
+</g>
+</g>
+</svg>

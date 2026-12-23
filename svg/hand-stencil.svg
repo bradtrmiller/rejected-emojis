@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 14 972 972" width="1024" height="1024">
+<title>hand stencil</title>
+<defs>
+<linearGradient id="i213" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#d8a47a"/>
+<stop offset="0.500" stop-color="#b87850"/>
+<stop offset="1.000" stop-color="#80482a"/>
+</linearGradient>
+<filter id="i214" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="12.4" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#442311"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="32.0" result="b2"/>
+<feOffset in="b2" dy="-30.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#442311" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i215" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="40"/>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="rock">
+<g filter="url(#i214)">
+<path d="M120 160Q500 20 880 150Q980 500 870 860Q500 980 130 850Q20 500 120 160Z" fill="url(#i213)" />
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="ochre">
+<path d="M140 500A360 390 0 1 1 860 500A360 390 0 1 1 140 500Z" fill="#a8321a" opacity="0.85" filter="url(#i215)"/>
+</g>
+</g>
+<g id="part-3">
+<g id="hand">
+<g transform="translate(500 520) rotate(0) scale(1.0)" >
+<path d="M-122 70L-122 10L-152 -200" fill="none" stroke="#e0b088" stroke-width="86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-41 46L-41 -14L-50 -264" fill="none" stroke="#e0b088" stroke-width="86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42 50L42 -10L62 -241" fill="none" stroke="#e0b088" stroke-width="86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M122 86L122 26L160 -140" fill="none" stroke="#e0b088" stroke-width="86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-70 220Q-200 190-296 30" fill="none" stroke="#e0b088" stroke-width="90" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-160 20Q-150-50-90-50H96Q166-40 162 50C160 130 150 190 136 250Q124 380 0 380T-130 250C-146 190-156 110-160 20Z" fill="#e0b088"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

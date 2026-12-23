@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3 4 993 993" width="1024" height="1024">
+<title>globe with arrows</title>
+<defs>
+<linearGradient id="i601" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#7cd0ff"/>
+<stop offset="0.500" stop-color="#2a8cf0"/>
+<stop offset="1.000" stop-color="#1050b0"/>
+</linearGradient>
+<filter id="i602" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="12.4" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#01275f"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="32.0" result="b2"/>
+<feOffset in="b2" dy="-30.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#01275f" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i603" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="6.696000000000001" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#156221"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="17.28" result="b2"/>
+<feOffset in="b2" dy="-16.200000000000003" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#156221" flood-opacity="0.4"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i604" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#6ad87c"/>
+<stop offset="1.000" stop-color="#1f9a3e"/>
+</linearGradient>
+<filter id="i605" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#0a521c"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#0a521c" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="globe">
+<g filter="url(#i602)">
+<path d="M170 500A330 330 0 1 1 830 500A330 330 0 1 1 170 500Z" fill="url(#i601)" />
+</g>
+<path d="M170 500A330 330 0 1 1 830 500A330 330 0 1 1 170 500ZM360 500A140 330 0 1 1 640 500A140 330 0 1 1 360 500ZM170 500H830M214 330Q500 400 786 330M214 670Q500 600 786 670M500 170V830" fill="none" stroke="#ffffff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+</g>
+</g>
+<g id="part-2">
+<g id="arrows">
+<g filter="url(#i603)">
+<path d="M120 640A410 410 0 0 1 700 130" fill="none" stroke="#35b84a" stroke-width="54" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g filter="url(#i605)">
+<path d="M650 20L840 170L620 260Z" fill="url(#i604)" />
+</g>
+<g filter="url(#i603)">
+<path d="M880 360A410 410 0 0 1 300 870" fill="none" stroke="#35b84a" stroke-width="54" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g filter="url(#i605)">
+<path d="M350 980L160 830L380 740Z" fill="url(#i604)" />
+</g>
+</g>
+</g>
+</g>
+</svg>

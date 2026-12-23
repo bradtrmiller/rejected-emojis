@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 10 981 981" width="1024" height="1024">
+<title>transmission tower</title>
+<defs>
+<filter id="i431" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3.224" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#6b3316"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.32" result="b2"/>
+<feOffset in="b2" dy="-7.800000000000001" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#6b3316" flood-opacity="0.4"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i432" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffe45c"/>
+<stop offset="1.000" stop-color="#f8b40e"/>
+</linearGradient>
+<filter id="i433" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3.7199999999999998" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#835d00"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.600000000000001" result="b2"/>
+<feOffset in="b2" dy="-9.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#835d00" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="tower">
+<path d="M500 40L330 960M500 40L670 960M440 360L620 680M560 360L380 680M380 680L670 960M620 680L330 960M440 360H560M380 680H620M470 200H530M456 280L560 360M544 280L440 360" fill="none" stroke="#5f6974" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 230H840L500 130ZM100 420H900L500 320Z" fill="none" stroke="#6e7884" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="part-2">
+<g id="insulators">
+<g filter="url(#i431)">
+<path d="M170 240V300" fill="none" stroke="#c86a3a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g filter="url(#i431)">
+<path d="M830 240V300" fill="none" stroke="#c86a3a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g filter="url(#i431)">
+<path d="M110 430V490" fill="none" stroke="#c86a3a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g filter="url(#i431)">
+<path d="M890 430V490" fill="none" stroke="#c86a3a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+</g>
+<g id="part-3">
+<g id="spark">
+<g filter="url(#i433)">
+<path d="M850 60L770 190H840L800 300L940 140H866L910 60Z" fill="url(#i432)" />
+</g>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26 98 954 954" width="1024" height="1024">
+<title>intestines</title>
+<defs>
+<filter id="i91" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="2"/>
+</filter>
+<filter id="i542" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="18.6" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#a03a34"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="48.0" result="b2"/>
+<feOffset in="b2" dy="-45.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#a03a34" flood-opacity="0.4"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i543" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.928" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#b85a50"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="23.040000000000003" result="b2"/>
+<feOffset in="b2" dy="-21.6" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#b85a50" flood-opacity="0.4"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="large">
+<g filter="url(#i542)">
+<path d="M300 880V600C180 600 130 480 160 340C170 200 300 170 380 200Q500 250 620 200C720 170 830 210 840 340C870 500 820 700 700 760C620 800 560 780 560 860V960" fill="none" stroke="#f08a7a" stroke-width="150" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M90 420l130 -10" fill="none" stroke="#b04a44" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#i91)"/>
+<path d="M120 520l120 -30" fill="none" stroke="#b04a44" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#i91)"/>
+<path d="M130 280l110 40" fill="none" stroke="#b04a44" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#i91)"/>
+<path d="M260 130l20 130" fill="none" stroke="#b04a44" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#i91)"/>
+<path d="M500 160l0 130" fill="none" stroke="#b04a44" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#i91)"/>
+<path d="M740 130l-20 130" fill="none" stroke="#b04a44" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#i91)"/>
+<path d="M780 300l130 -10" fill="none" stroke="#b04a44" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#i91)"/>
+<path d="M790 430l130 10" fill="none" stroke="#b04a44" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#i91)"/>
+<path d="M770 560l120 40" fill="none" stroke="#b04a44" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#i91)"/>
+<path d="M700 660l80 100" fill="none" stroke="#b04a44" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" filter="url(#i91)"/>
+</g>
+</g>
+<g id="part-2">
+<g id="small">
+<g filter="url(#i543)">
+<path d="M300 420Q400 340 480 420T660 420Q720 480 640 520T460 510T320 540Q290 620 400 610T600 600Q660 650 580 680T420 680" fill="none" stroke="#ffb0a0" stroke-width="72" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 35 931 931" width="1024" height="1024">
+<title>pouty face</title>
+<defs>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fffde4"/>
+<stop offset="0.1" stop-color="#fffbb8"/>
+<stop offset="0.28" stop-color="#fff770"/>
+<stop offset="0.47" stop-color="#ffe634"/>
+<stop offset="0.6" stop-color="#ffd733"/>
+<stop offset="0.76" stop-color="#ffc036"/>
+<stop offset="0.89" stop-color="#fdac1b"/>
+<stop offset="1" stop-color="#ee9a0e"/>
+</linearGradient>
+<radialGradient id="f_r" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.86" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.925" stop-color="#ef8300" stop-opacity="0.34"/>
+<stop offset="0.965" stop-color="#ef8300" stop-opacity="0.86"/>
+<stop offset="1" stop-color="#ef8300" stop-opacity="1"/>
+</radialGradient>
+<radialGradient id="f_g" cx="0.5" cy="0.28" r="0.73">
+<stop offset="0" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.6" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.76" stop-color="#ef8300" stop-opacity="0.26"/>
+<stop offset="0.97" stop-color="#ef8300" stop-opacity="0.62"/>
+<stop offset="1" stop-color="#ef8300" stop-opacity="0.7"/>
+</radialGradient>
+<radialGradient id="f_l" cx="0.5" cy="0.38" r="0.63">
+<stop offset="0" stop-color="#a94f00" stop-opacity="0"/>
+<stop offset="0.82" stop-color="#a94f00" stop-opacity="0"/>
+<stop offset="0.93" stop-color="#a94f00" stop-opacity="0.26"/>
+<stop offset="1" stop-color="#a94f00" stop-opacity="0.82"/>
+</radialGradient>
+<filter id="en" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9" result="b"/>
+<feOffset in="b" dy="11.25" result="o"/>
+<feComposite in="SourceAlpha" in2="o" operator="out" result="s"/>
+<feComponentTransfer in="s" result="s1">
+<feFuncA type="linear" slope="1.5"/>
+</feComponentTransfer>
+<feFlood flood-color="#4c1f00"/>
+<feComposite in2="s1" operator="in" result="top"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="6.3" result="c"/>
+<feComposite in="SourceAlpha" in2="c" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.25"/>
+</feComponentTransfer>
+<feFlood flood-color="#4c1f00"/>
+<feComposite in2="e1" operator="in" result="rim"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="4" result="l"/>
+<feOffset in="l" dy="8" result="l1"/>
+<feFlood flood-color="#fff45c" flood-opacity="0.85"/>
+<feComposite in2="l1" operator="in" result="lip"/>
+<feMerge>
+<feMergeNode in="lip"/>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="top"/>
+<feMergeNode in="rim"/>
+</feMerge>
+</filter>
+<filter id="rp" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.0" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="0.96"/>
+</feComponentTransfer>
+<feFlood flood-color="#b01560"/>
+<feComposite in2="e1" operator="in" result="rim"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="17.6" result="b2"/>
+<feOffset in="b2" dy="-17.6" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#b01560" flood-opacity="0.6"/>
+<feComposite in2="s2" operator="in" result="low"/>
+<feMorphology in="SourceAlpha" operator="erode" radius="7.2" result="er"/>
+<feGaussianBlur in="er" stdDeviation="14.4" result="eb"/>
+<feOffset in="eb" dy="24.0" result="eo"/>
+<feComposite in="er" in2="eo" operator="out" result="sh"/>
+<feGaussianBlur in="sh" stdDeviation="2.88" result="sb"/>
+<feFlood flood-color="#fff" flood-opacity="0.55"/>
+<feComposite in2="sb" operator="in" result="sheen"/>
+<feDropShadow in="SourceGraphic" dx="0" dy="7" stdDeviation="8" flood-color="#7a3a00" flood-opacity="0.35" result="d"/>
+<feMerge>
+<feMergeNode in="d"/>
+<feMergeNode in="low"/>
+<feMergeNode in="rim"/>
+<feMergeNode in="sheen"/>
+</feMerge>
+</filter>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff" stop-opacity="0.92"/>
+<stop offset="0.55" stop-color="#fff" stop-opacity="0.25"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="bl" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ff5a1e" stop-opacity="0.72"/>
+<stop offset="0.45" stop-color="#ff6a22" stop-opacity="0.45"/>
+<stop offset="1" stop-color="#ff7a22" stop-opacity="0"/>
+</radialGradient>
+<filter id="b4">
+<feGaussianBlur stdDeviation="4"/>
+</filter>
+<filter id="b34" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="34"/>
+</filter>
+<clipPath id="fc">
+<circle cx="500" cy="500" r="450"/>
+</clipPath>
+</defs>
+<g transform="translate(0 0) scale(1)">
+<g id="head">
+<circle cx="500" cy="500" r="450" fill="url(#f)"/>
+<g clip-path="url(#fc)">
+<ellipse cx="500" cy="262" rx="330" ry="190" fill="url(#sheen)" opacity=".45" filter="url(#b34)"/>
+</g>
+<circle cx="500" cy="500" r="450" fill="url(#f_g)"/>
+<circle cx="500" cy="500" r="450" fill="url(#f_r)"/>
+<circle cx="500" cy="500" r="450" fill="url(#f_l)"/>
+</g>
+<g id="blush">
+<g clip-path="url(#fc)" opacity="0.9">
+<ellipse cx="215" cy="600" rx="165" ry="125" fill="url(#bl)"/>
+<ellipse cx="785" cy="600" rx="165" ry="125" fill="url(#bl)"/>
+</g>
+</g>
+<g id="eyes">
+<g fill="#a66707" filter="url(#en)">
+<ellipse cx="355" cy="440" rx="50" ry="80"/>
+</g>
+<g fill="#a66707" filter="url(#en)">
+<ellipse cx="645" cy="440" rx="50" ry="80"/>
+</g>
+</g>
+<g id="eyebrows">
+<g fill="#a66707" filter="url(#en)">
+<path d="M200.3 298.7L205.6 298.0L210.8 297.5L216.0 297.2L221.1 297.0L226.1 297.0L231.1 297.1L236.1 297.4L241.0 297.9L245.8 298.4L250.6 299.1L255.4 299.9L260.2 300.9L264.9 302.0L269.5 303.2L274.2 304.5L278.8 305.9L283.5 307.4L288.1 309.0L292.7 310.7L297.3 312.5L302.0 314.4L306.7 316.3L311.5 318.4L316.2 320.7L321.0 323.2L325.8 325.8L330.6 328.6L335.4 331.7L340.2 334.9L345.0 338.3L349.8 342.0L354.7 345.9L359.5 350.1L364.3 354.5L369.1 359.1L373.8 364.0L378.5 369.2L383.2 374.7L387.8 380.4L392.5 386.6A11.0 11.0 0 0 0 411.5 375.4L411.5 375.4L408.2 368.1L404.7 360.7L401.0 353.7L397.1 346.8L393.0 340.2L388.7 333.8L384.3 327.6L379.6 321.7L374.9 316.1L369.9 310.7L364.8 305.5L359.6 300.6L354.2 296.0L348.7 291.6L343.0 287.5L337.3 283.7L331.4 280.2L325.4 277.0L319.3 274.1L313.2 271.5L306.9 269.3L300.6 267.5L294.2 266.0L287.9 264.9L281.5 264.1L275.1 263.6L268.8 263.5L262.5 263.6L256.3 264.1L250.2 264.9L244.1 265.9L238.2 267.3L232.3 268.9L226.6 270.8L221.1 272.9L215.6 275.4L210.4 278.0L205.3 280.9L200.3 284.0L195.7 287.3A6.2 6.2 0 0 0 200.3 298.7Z"/>
+<path d="M607.5 386.6L612.2 380.4L616.8 374.7L621.5 369.2L626.2 364.0L630.9 359.1L635.7 354.5L640.5 350.1L645.3 345.9L650.2 342.0L655.0 338.3L659.8 334.9L664.6 331.7L669.4 328.6L674.2 325.8L679.0 323.2L683.8 320.7L688.5 318.4L693.3 316.3L698.0 314.4L702.7 312.5L707.3 310.7L711.9 309.0L716.5 307.4L721.2 305.9L725.8 304.5L730.5 303.2L735.1 302.0L739.8 300.9L744.6 299.9L749.4 299.1L754.2 298.4L759.0 297.9L763.9 297.4L768.9 297.1L773.9 297.0L778.9 297.0L784.0 297.2L789.2 297.5L794.4 298.0L799.7 298.7A6.2 6.2 0 0 0 804.3 287.3L804.3 287.3L799.7 284.0L794.7 280.9L789.6 278.0L784.4 275.4L778.9 272.9L773.4 270.8L767.7 268.9L761.8 267.3L755.9 265.9L749.8 264.9L743.7 264.1L737.5 263.6L731.2 263.5L724.9 263.6L718.5 264.1L712.1 264.9L705.8 266.0L699.4 267.5L693.1 269.3L686.8 271.5L680.7 274.1L674.6 277.0L668.6 280.2L662.7 283.7L657.0 287.5L651.3 291.6L645.8 296.0L640.4 300.6L635.2 305.5L630.1 310.7L625.1 316.1L620.4 321.7L615.7 327.6L611.3 333.8L607.0 340.2L602.9 346.8L599.0 353.7L595.3 360.7L591.8 368.1L588.5 375.4A11.0 11.0 0 0 0 607.5 386.6Z"/>
+</g>
+</g>
+<g id="extras">
+<g filter="url(#rp)">
+<path d="M392 716C420 668 462 650 500 676C538 650 580 668 608 716C570 726 540 714 500 716C460 714 430 726 392 716Z" fill="#ee5a86"/>
+<path d="M392 716C430 726 460 714 500 716C540 714 570 726 608 716C580 790 540 800 500 800S420 790 392 716Z" fill="#ff80a4"/>
+</g>
+<ellipse cx="490" cy="752" rx="46" ry="12" fill="#fff" opacity=".6" filter="url(#b4)"/>
+</g>
+</g>
+</svg>

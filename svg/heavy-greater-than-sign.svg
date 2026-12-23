@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="69 74 853 853" width="1024" height="1024">
+<title>heavy greater than sign</title>
+<defs>
+<filter id="i2" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="5"/>
+</filter>
+<linearGradient id="i216" gradientUnits="userSpaceOnUse" x1="0" y1="60" x2="0" y2="950">
+<stop offset="0" stop-color="#36383d"/>
+<stop offset="1" stop-color="#393c42"/>
+</linearGradient>
+<linearGradient id="i217" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="900">
+<stop offset="0" stop-color="#3f4248"/>
+<stop offset="1" stop-color="#55585f"/>
+</linearGradient>
+<filter id="i218" filterUnits="userSpaceOnUse" x="-200" y="-200" width="1400" height="1400" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.68" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.3299999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#0c0d0f"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="22.400000000000002" result="b2"/>
+<feOffset in="b2" dy="-21.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#0c0d0f" flood-opacity="0.35"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i219" gradientUnits="userSpaceOnUse" x1="0" y1="140" x2="0" y2="620">
+<stop offset="0" stop-color="#fff" stop-opacity="0.36119999999999997"/>
+<stop offset=".45" stop-color="#fff" stop-opacity="0.130"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<mask id="i220" maskUnits="userSpaceOnUse" x="-100" y="-100" width="1200" height="1200">
+<g filter="url(#i2)">
+<path d="M196 96L848 424Q900 450 900 500Q900 550 848 576L196 904Q150 926 126 880L98 826Q76 780 120 756L616 500L120 244Q76 220 98 174L126 120Q150 74 196 96Z" fill="#fff"/>
+<path d="M196 96L848 424Q900 450 900 500Q900 550 848 576L196 904Q150 926 126 880L98 826Q76 780 120 756L616 500L120 244Q76 220 98 174L126 120Q150 74 196 96Z" fill="none" stroke="#000" stroke-width="84" stroke-linejoin="round"/>
+</g>
+</mask>
+</defs>
+<g>
+<g filter="url(#i218)">
+<path d="M196 96L848 424Q900 450 900 500Q900 550 848 576L196 904Q150 926 126 880L98 826Q76 780 120 756L616 500L120 244Q76 220 98 174L126 120Q150 74 196 96Z" fill="url(#i216)"/>
+<g mask="url(#i220)">
+<path d="M196 96L848 424Q900 450 900 500Q900 550 848 576L196 904Q150 926 126 880L98 826Q76 780 120 756L616 500L120 244Q76 220 98 174L126 120Q150 74 196 96Z" fill="url(#i217)"/>
+</g>
+</g>
+<g mask="url(#i220)">
+<path d="M196 96L848 424Q900 450 900 500Q900 550 848 576L196 904Q150 926 126 880L98 826Q76 780 120 756L616 500L120 244Q76 220 98 174L126 120Q150 74 196 96Z" fill="url(#i219)"/>
+</g>
+</g>
+</svg>

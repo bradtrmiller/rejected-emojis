@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="47 53 906 906" width="1024" height="1024">
+<title>not equal sign</title>
+<defs>
+<filter id="i2" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="5"/>
+</filter>
+<mask id="i215" maskUnits="userSpaceOnUse" x="-100" y="-100" width="1200" height="1200">
+<g filter="url(#i2)">
+<path d="M112 270H560L640 96Q660 56 704 74L760 98Q802 118 784 160L734 270H888Q930 270 930 312V368Q930 410 888 410H670L588 590H888Q930 590 930 632V688Q930 730 888 730H524L440 914Q420 956 376 936L322 912Q280 892 298 850L354 730H112Q70 730 70 688V632Q70 590 112 590H418L500 410H112Q70 410 70 368V312Q70 270 112 270Z" fill="#fff"/>
+<path d="M112 270H560L640 96Q660 56 704 74L760 98Q802 118 784 160L734 270H888Q930 270 930 312V368Q930 410 888 410H670L588 590H888Q930 590 930 632V688Q930 730 888 730H524L440 914Q420 956 376 936L322 912Q280 892 298 850L354 730H112Q70 730 70 688V632Q70 590 112 590H418L500 410H112Q70 410 70 368V312Q70 270 112 270Z" fill="none" stroke="#000" stroke-width="84" stroke-linejoin="round"/>
+</g>
+</mask>
+<linearGradient id="i216" gradientUnits="userSpaceOnUse" x1="0" y1="60" x2="0" y2="950">
+<stop offset="0" stop-color="#36383d"/>
+<stop offset="1" stop-color="#393c42"/>
+</linearGradient>
+<linearGradient id="i217" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="900">
+<stop offset="0" stop-color="#3f4248"/>
+<stop offset="1" stop-color="#55585f"/>
+</linearGradient>
+<filter id="i218" filterUnits="userSpaceOnUse" x="-200" y="-200" width="1400" height="1400" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.68" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.3299999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#0c0d0f"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="22.400000000000002" result="b2"/>
+<feOffset in="b2" dy="-21.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#0c0d0f" flood-opacity="0.35"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i219" gradientUnits="userSpaceOnUse" x1="0" y1="140" x2="0" y2="620">
+<stop offset="0" stop-color="#fff" stop-opacity="0.36119999999999997"/>
+<stop offset=".45" stop-color="#fff" stop-opacity="0.130"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<g>
+<g filter="url(#i218)">
+<path d="M112 270H560L640 96Q660 56 704 74L760 98Q802 118 784 160L734 270H888Q930 270 930 312V368Q930 410 888 410H670L588 590H888Q930 590 930 632V688Q930 730 888 730H524L440 914Q420 956 376 936L322 912Q280 892 298 850L354 730H112Q70 730 70 688V632Q70 590 112 590H418L500 410H112Q70 410 70 368V312Q70 270 112 270Z" fill="url(#i216)"/>
+<g mask="url(#i215)">
+<path d="M112 270H560L640 96Q660 56 704 74L760 98Q802 118 784 160L734 270H888Q930 270 930 312V368Q930 410 888 410H670L588 590H888Q930 590 930 632V688Q930 730 888 730H524L440 914Q420 956 376 936L322 912Q280 892 298 850L354 730H112Q70 730 70 688V632Q70 590 112 590H418L500 410H112Q70 410 70 368V312Q70 270 112 270Z" fill="url(#i217)"/>
+</g>
+</g>
+<g mask="url(#i215)">
+<path d="M112 270H560L640 96Q660 56 704 74L760 98Q802 118 784 160L734 270H888Q930 270 930 312V368Q930 410 888 410H670L588 590H888Q930 590 930 632V688Q930 730 888 730H524L440 914Q420 956 376 936L322 912Q280 892 298 850L354 730H112Q70 730 70 688V632Q70 590 112 590H418L500 410H112Q70 410 70 368V312Q70 270 112 270Z" fill="url(#i219)"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="29 42 917 917" width="1024" height="1024">
+<title>forking arrow</title>
+<defs>
+<linearGradient id="i450" gradientUnits="userSpaceOnUse" x1="0" y1="130" x2="0" y2="870">
+<stop offset="0" stop-color="#5599f7"/>
+<stop offset="1" stop-color="#0c6aef"/>
+</linearGradient>
+<filter id="i451" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.92" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#003c8f"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="25.6" result="b2"/>
+<feOffset in="b2" dy="-24.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#003c8f" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="arrow">
+<g filter="url(#i451)">
+<path d="M80 500H380C520 500 520 260 700 260" fill="none" stroke="url(#i450)" stroke-width="70" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M380 500C520 500 520 740 700 740" fill="none" stroke="url(#i450)" stroke-width="70" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M680 130L930 260L680 390Z" fill="url(#i450)"/>
+<path d="M680 610L930 740L680 870Z" fill="url(#i450)"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="39 55 906 906" width="1024" height="1024">
+<title>chicken nuggets</title>
+<defs>
+<filter id="i2" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="5"/>
+</filter>
+<linearGradient id="i198" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#f8c05a"/>
+<stop offset="0.500" stop-color="#d88a24"/>
+<stop offset="1.000" stop-color="#965008"/>
+</linearGradient>
+<filter id="i199" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="12.4" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#4f2800"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="32.0" result="b2"/>
+<feOffset in="b2" dy="-30.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#4f2800" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="nugget-1">
+<g transform="translate(290 330) rotate(-14) scale(1.15)" >
+<g filter="url(#i199)">
+<path d="M-200 20C-220-90-120-150-20-140C90-170 210-110 200 10C210 110 100 150 0 140C-100 160-190 120-200 20Z" fill="url(#i198)" />
+</g>
+<path d="M139 -28A11 8 0 1 1 161 -28A11 8 0 1 1 139 -28Z" fill="#ffe0a0"/>
+<path d="M70 34A11 8 0 1 1 92 34A11 8 0 1 1 70 34Z" fill="#ffe0a0"/>
+<path d="M-23 -86A11 8 0 1 1 -1 -86A11 8 0 1 1 -23 -86Z" fill="#a8620f"/>
+<path d="M-12 48A11 8 0 1 1 10 48A11 8 0 1 1 -12 48Z" fill="#ffe0a0"/>
+<path d="M-67 -20A11 8 0 1 1 -45 -20A11 8 0 1 1 -67 -20Z" fill="#a8620f"/>
+<path d="M-103 -72A11 8 0 1 1 -81 -72A11 8 0 1 1 -103 -72Z" fill="#f0b040"/>
+<path d="M101 -24A11 8 0 1 1 123 -24A11 8 0 1 1 101 -24Z" fill="#a8620f"/>
+<path d="M-163 -1A11 8 0 1 1 -141 -1A11 8 0 1 1 -163 -1Z" fill="#ffe0a0"/>
+<path d="M-112 76A11 8 0 1 1 -90 76A11 8 0 1 1 -112 76Z" fill="#a8620f"/>
+<path d="M-144 46A11 8 0 1 1 -122 46A11 8 0 1 1 -144 46Z" fill="#ffe0a0"/>
+<path d="M-83 -19A11 8 0 1 1 -61 -19A11 8 0 1 1 -83 -19Z" fill="#ffe0a0"/>
+<path d="M19 39A11 8 0 1 1 41 39A11 8 0 1 1 19 39Z" fill="#f0b040"/>
+<path d="M-171 -7A11 8 0 1 1 -149 -7A11 8 0 1 1 -171 -7Z" fill="#f0b040"/>
+<path d="M-159 -38A11 8 0 1 1 -137 -38A11 8 0 1 1 -159 -38Z" fill="#a8620f"/>
+<path d="M29 -86A11 8 0 1 1 51 -86A11 8 0 1 1 29 -86Z" fill="#a8620f"/>
+<path d="M13 -61A11 8 0 1 1 35 -61A11 8 0 1 1 13 -61Z" fill="#a8620f"/>
+<path d="M63 77A11 8 0 1 1 85 77A11 8 0 1 1 63 77Z" fill="#f0b040"/>
+<path d="M-20 -85A11 8 0 1 1 2 -85A11 8 0 1 1 -20 -85Z" fill="#ffe0a0"/>
+<path d="M-165 6A11 8 0 1 1 -143 6A11 8 0 1 1 -165 6Z" fill="#f0b040"/>
+<path d="M-153 -9A11 8 0 1 1 -131 -9A11 8 0 1 1 -153 -9Z" fill="#f0b040"/>
+<path d="M101 -67A11 8 0 1 1 123 -67A11 8 0 1 1 101 -67Z" fill="#a8620f"/>
+<path d="M-92 72A11 8 0 1 1 -70 72A11 8 0 1 1 -92 72Z" fill="#f0b040"/>
+<path d="M-29 -72A11 8 0 1 1 -7 -72A11 8 0 1 1 -29 -72Z" fill="#ffe0a0"/>
+<path d="M123 -35A11 8 0 1 1 145 -35A11 8 0 1 1 123 -35Z" fill="#ffe0a0"/>
+<path d="M79 -58A11 8 0 1 1 101 -58A11 8 0 1 1 79 -58Z" fill="#a8620f"/>
+<path d="M-68 96A11 8 0 1 1 -46 96A11 8 0 1 1 -68 96Z" fill="#f0b040"/>
+<path d="M47 -69A11 8 0 1 1 69 -69A11 8 0 1 1 47 -69Z" fill="#f0b040"/>
+<path d="M-82 -66A11 8 0 1 1 -60 -66A11 8 0 1 1 -82 -66Z" fill="#a8620f"/>
+<path d="M-24 -73A11 8 0 1 1 -2 -73A11 8 0 1 1 -24 -73Z" fill="#a8620f"/>
+<path d="M105 -33A11 8 0 1 1 127 -33A11 8 0 1 1 105 -33Z" fill="#ffe0a0"/>
+<path d="M9 -60A11 8 0 1 1 31 -60A11 8 0 1 1 9 -60Z" fill="#ffe0a0"/>
+<path d="M48 -25A11 8 0 1 1 70 -25A11 8 0 1 1 48 -25Z" fill="#f0b040"/>
+<path d="M84 49A11 8 0 1 1 106 49A11 8 0 1 1 84 49Z" fill="#ffe0a0"/>
+<path d="M-22 49A11 8 0 1 1 0 49A11 8 0 1 1 -22 49Z" fill="#ffe0a0"/>
+<path d="M-9 -39A11 8 0 1 1 13 -39A11 8 0 1 1 -9 -39Z" fill="#a8620f"/>
+<path d="M-9 48A11 8 0 1 1 13 48A11 8 0 1 1 -9 48Z" fill="#ffe0a0"/>
+<path d="M-131 41A11 8 0 1 1 -109 41A11 8 0 1 1 -131 41Z" fill="#ffe0a0"/>
+<path d="M79 22A11 8 0 1 1 101 22A11 8 0 1 1 79 22Z" fill="#ffe0a0"/>
+<path d="M-32 -27A11 8 0 1 1 -10 -27A11 8 0 1 1 -32 -27Z" fill="#ffe0a0"/>
+<path d="M124 14A11 8 0 1 1 146 14A11 8 0 1 1 124 14Z" fill="#ffe0a0"/>
+<path d="M-51 27A11 8 0 1 1 -29 27A11 8 0 1 1 -51 27Z" fill="#ffe0a0"/>
+<path d="M-22 -76A11 8 0 1 1 0 -76A11 8 0 1 1 -22 -76Z" fill="#ffe0a0"/>
+<path d="M-36 14A11 8 0 1 1 -14 14A11 8 0 1 1 -36 14Z" fill="#ffe0a0"/>
+<path d="M7 16A11 8 0 1 1 29 16A11 8 0 1 1 7 16Z" fill="#a8620f"/>
+<path d="M106 -31A11 8 0 1 1 128 -31A11 8 0 1 1 106 -31Z" fill="#f0b040"/>
+<path d="M59 40A11 8 0 1 1 81 40A11 8 0 1 1 59 40Z" fill="#ffe0a0"/>
+<path d="M-150-40Q-120-90-60-104" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#i2)"/>
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="nugget-2">
+<g transform="translate(700 380) rotate(20) scale(1.15)" >
+<g filter="url(#i199)">
+<path d="M-200 20C-220-90-120-150-20-140C90-170 210-110 200 10C210 110 100 150 0 140C-100 160-190 120-200 20Z" fill="url(#i198)" />
+</g>
+<path d="M-2 77A11 8 0 1 1 20 77A11 8 0 1 1 -2 77Z" fill="#a8620f"/>
+<path d="M84 -36A11 8 0 1 1 106 -36A11 8 0 1 1 84 -36Z" fill="#f0b040"/>
+<path d="M6 5A11 8 0 1 1 28 5A11 8 0 1 1 6 5Z" fill="#a8620f"/>
+<path d="M-16 51A11 8 0 1 1 6 51A11 8 0 1 1 -16 51Z" fill="#f0b040"/>
+<path d="M-155 18A11 8 0 1 1 -133 18A11 8 0 1 1 -155 18Z" fill="#a8620f"/>
+<path d="M-130 59A11 8 0 1 1 -108 59A11 8 0 1 1 -130 59Z" fill="#ffe0a0"/>
+<path d="M-110 -73A11 8 0 1 1 -88 -73A11 8 0 1 1 -110 -73Z" fill="#f0b040"/>
+<path d="M-26 8A11 8 0 1 1 -4 8A11 8 0 1 1 -26 8Z" fill="#ffe0a0"/>
+<path d="M73 87A11 8 0 1 1 95 87A11 8 0 1 1 73 87Z" fill="#ffe0a0"/>
+<path d="M-20 18A11 8 0 1 1 2 18A11 8 0 1 1 -20 18Z" fill="#a8620f"/>
+<path d="M-145 15A11 8 0 1 1 -123 15A11 8 0 1 1 -145 15Z" fill="#a8620f"/>
+<path d="M-45 -98A11 8 0 1 1 -23 -98A11 8 0 1 1 -45 -98Z" fill="#a8620f"/>
+<path d="M-28 -79A11 8 0 1 1 -6 -79A11 8 0 1 1 -28 -79Z" fill="#ffe0a0"/>
+<path d="M25 -23A11 8 0 1 1 47 -23A11 8 0 1 1 25 -23Z" fill="#ffe0a0"/>
+<path d="M-92 2A11 8 0 1 1 -70 2A11 8 0 1 1 -92 2Z" fill="#f0b040"/>
+<path d="M-128 32A11 8 0 1 1 -106 32A11 8 0 1 1 -128 32Z" fill="#a8620f"/>
+<path d="M-140 46A11 8 0 1 1 -118 46A11 8 0 1 1 -140 46Z" fill="#f0b040"/>
+<path d="M-83 65A11 8 0 1 1 -61 65A11 8 0 1 1 -83 65Z" fill="#f0b040"/>
+<path d="M-1 61A11 8 0 1 1 21 61A11 8 0 1 1 -1 61Z" fill="#ffe0a0"/>
+<path d="M88 -82A11 8 0 1 1 110 -82A11 8 0 1 1 88 -82Z" fill="#f0b040"/>
+<path d="M-56 -83A11 8 0 1 1 -34 -83A11 8 0 1 1 -56 -83Z" fill="#a8620f"/>
+<path d="M137 -22A11 8 0 1 1 159 -22A11 8 0 1 1 137 -22Z" fill="#f0b040"/>
+<path d="M92 52A11 8 0 1 1 114 52A11 8 0 1 1 92 52Z" fill="#f0b040"/>
+<path d="M48 -69A11 8 0 1 1 70 -69A11 8 0 1 1 48 -69Z" fill="#a8620f"/>
+<path d="M68 51A11 8 0 1 1 90 51A11 8 0 1 1 68 51Z" fill="#f0b040"/>
+<path d="M37 -2A11 8 0 1 1 59 -2A11 8 0 1 1 37 -2Z" fill="#ffe0a0"/>
+<path d="M-64 22A11 8 0 1 1 -42 22A11 8 0 1 1 -64 22Z" fill="#a8620f"/>
+<path d="M-103 30A11 8 0 1 1 -81 30A11 8 0 1 1 -103 30Z" fill="#ffe0a0"/>
+<path d="M110 23A11 8 0 1 1 132 23A11 8 0 1 1 110 23Z" fill="#ffe0a0"/>
+<path d="M-99 56A11 8 0 1 1 -77 56A11 8 0 1 1 -99 56Z" fill="#f0b040"/>
+<path d="M105 -71A11 8 0 1 1 127 -71A11 8 0 1 1 105 -71Z" fill="#f0b040"/>
+<path d="M-8 20A11 8 0 1 1 14 20A11 8 0 1 1 -8 20Z" fill="#ffe0a0"/>
+<path d="M99 38A11 8 0 1 1 121 38A11 8 0 1 1 99 38Z" fill="#ffe0a0"/>
+<path d="M139 -33A11 8 0 1 1 161 -33A11 8 0 1 1 139 -33Z" fill="#a8620f"/>
+<path d="M-60 -27A11 8 0 1 1 -38 -27A11 8 0 1 1 -60 -27Z" fill="#ffe0a0"/>
+<path d="M82 -8A11 8 0 1 1 104 -8A11 8 0 1 1 82 -8Z" fill="#a8620f"/>
+<path d="M135 -26A11 8 0 1 1 157 -26A11 8 0 1 1 135 -26Z" fill="#a8620f"/>
+<path d="M-118 68A11 8 0 1 1 -96 68A11 8 0 1 1 -118 68Z" fill="#a8620f"/>
+<path d="M-87 -64A11 8 0 1 1 -65 -64A11 8 0 1 1 -87 -64Z" fill="#f0b040"/>
+<path d="M115 62A11 8 0 1 1 137 62A11 8 0 1 1 115 62Z" fill="#f0b040"/>
+<path d="M-28 83A11 8 0 1 1 -6 83A11 8 0 1 1 -28 83Z" fill="#f0b040"/>
+<path d="M-4 57A11 8 0 1 1 18 57A11 8 0 1 1 -4 57Z" fill="#a8620f"/>
+<path d="M-128 -10A11 8 0 1 1 -106 -10A11 8 0 1 1 -128 -10Z" fill="#ffe0a0"/>
+<path d="M27 -101A11 8 0 1 1 49 -101A11 8 0 1 1 27 -101Z" fill="#a8620f"/>
+<path d="M114 10A11 8 0 1 1 136 10A11 8 0 1 1 114 10Z" fill="#f0b040"/>
+<path d="M74 62A11 8 0 1 1 96 62A11 8 0 1 1 74 62Z" fill="#a8620f"/>
+<path d="M-150-40Q-120-90-60-104" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#i2)"/>
+</g>
+</g>
+</g>
+<g id="part-3">
+<g id="nugget-3">
+<g transform="translate(480 680) rotate(4) scale(1.3)" >
+<g filter="url(#i199)">
+<path d="M-200 20C-220-90-120-150-20-140C90-170 210-110 200 10C210 110 100 150 0 140C-100 160-190 120-200 20Z" fill="url(#i198)" />
+</g>
+<path d="M-6 34A11 8 0 1 1 16 34A11 8 0 1 1 -6 34Z" fill="#a8620f"/>
+<path d="M-59 4A11 8 0 1 1 -37 4A11 8 0 1 1 -59 4Z" fill="#ffe0a0"/>
+<path d="M-136 58A11 8 0 1 1 -114 58A11 8 0 1 1 -136 58Z" fill="#ffe0a0"/>
+<path d="M10 76A11 8 0 1 1 32 76A11 8 0 1 1 10 76Z" fill="#a8620f"/>
+<path d="M16 -94A11 8 0 1 1 38 -94A11 8 0 1 1 16 -94Z" fill="#a8620f"/>
+<path d="M23 99A11 8 0 1 1 45 99A11 8 0 1 1 23 99Z" fill="#f0b040"/>
+<path d="M39 -88A11 8 0 1 1 61 -88A11 8 0 1 1 39 -88Z" fill="#ffe0a0"/>
+<path d="M33 49A11 8 0 1 1 55 49A11 8 0 1 1 33 49Z" fill="#f0b040"/>
+<path d="M132 -24A11 8 0 1 1 154 -24A11 8 0 1 1 132 -24Z" fill="#a8620f"/>
+<path d="M96 42A11 8 0 1 1 118 42A11 8 0 1 1 96 42Z" fill="#f0b040"/>
+<path d="M-72 34A11 8 0 1 1 -50 34A11 8 0 1 1 -72 34Z" fill="#ffe0a0"/>
+<path d="M-58 5A11 8 0 1 1 -36 5A11 8 0 1 1 -58 5Z" fill="#f0b040"/>
+<path d="M-4 -8A11 8 0 1 1 18 -8A11 8 0 1 1 -4 -8Z" fill="#a8620f"/>
+<path d="M-146 -43A11 8 0 1 1 -124 -43A11 8 0 1 1 -146 -43Z" fill="#f0b040"/>
+<path d="M24 64A11 8 0 1 1 46 64A11 8 0 1 1 24 64Z" fill="#a8620f"/>
+<path d="M-69 18A11 8 0 1 1 -47 18A11 8 0 1 1 -69 18Z" fill="#a8620f"/>
+<path d="M-20 94A11 8 0 1 1 2 94A11 8 0 1 1 -20 94Z" fill="#ffe0a0"/>
+<path d="M110 24A11 8 0 1 1 132 24A11 8 0 1 1 110 24Z" fill="#a8620f"/>
+<path d="M-139 -10A11 8 0 1 1 -117 -10A11 8 0 1 1 -139 -10Z" fill="#f0b040"/>
+<path d="M-99 88A11 8 0 1 1 -77 88A11 8 0 1 1 -99 88Z" fill="#ffe0a0"/>
+<path d="M129 41A11 8 0 1 1 151 41A11 8 0 1 1 129 41Z" fill="#f0b040"/>
+<path d="M-68 -41A11 8 0 1 1 -46 -41A11 8 0 1 1 -68 -41Z" fill="#a8620f"/>
+<path d="M-124 32A11 8 0 1 1 -102 32A11 8 0 1 1 -124 32Z" fill="#f0b040"/>
+<path d="M-153 -36A11 8 0 1 1 -131 -36A11 8 0 1 1 -153 -36Z" fill="#ffe0a0"/>
+<path d="M61 -75A11 8 0 1 1 83 -75A11 8 0 1 1 61 -75Z" fill="#a8620f"/>
+<path d="M1 -82A11 8 0 1 1 23 -82A11 8 0 1 1 1 -82Z" fill="#ffe0a0"/>
+<path d="M100 70A11 8 0 1 1 122 70A11 8 0 1 1 100 70Z" fill="#a8620f"/>
+<path d="M-43 6A11 8 0 1 1 -21 6A11 8 0 1 1 -43 6Z" fill="#f0b040"/>
+<path d="M125 51A11 8 0 1 1 147 51A11 8 0 1 1 125 51Z" fill="#a8620f"/>
+<path d="M-26 -102A11 8 0 1 1 -4 -102A11 8 0 1 1 -26 -102Z" fill="#ffe0a0"/>
+<path d="M-51 53A11 8 0 1 1 -29 53A11 8 0 1 1 -51 53Z" fill="#ffe0a0"/>
+<path d="M5 -66A11 8 0 1 1 27 -66A11 8 0 1 1 5 -66Z" fill="#f0b040"/>
+<path d="M-30 -26A11 8 0 1 1 -8 -26A11 8 0 1 1 -30 -26Z" fill="#f0b040"/>
+<path d="M27 65A11 8 0 1 1 49 65A11 8 0 1 1 27 65Z" fill="#ffe0a0"/>
+<path d="M-11 81A11 8 0 1 1 11 81A11 8 0 1 1 -11 81Z" fill="#ffe0a0"/>
+<path d="M-19 9A11 8 0 1 1 3 9A11 8 0 1 1 -19 9Z" fill="#ffe0a0"/>
+<path d="M-104 18A11 8 0 1 1 -82 18A11 8 0 1 1 -104 18Z" fill="#a8620f"/>
+<path d="M110 -1A11 8 0 1 1 132 -1A11 8 0 1 1 110 -1Z" fill="#a8620f"/>
+<path d="M92 -8A11 8 0 1 1 114 -8A11 8 0 1 1 92 -8Z" fill="#ffe0a0"/>
+<path d="M19 17A11 8 0 1 1 41 17A11 8 0 1 1 19 17Z" fill="#f0b040"/>
+<path d="M53 75A11 8 0 1 1 75 75A11 8 0 1 1 53 75Z" fill="#ffe0a0"/>
+<path d="M-104 -48A11 8 0 1 1 -82 -48A11 8 0 1 1 -104 -48Z" fill="#f0b040"/>
+<path d="M-10 105A11 8 0 1 1 12 105A11 8 0 1 1 -10 105Z" fill="#ffe0a0"/>
+<path d="M33 -49A11 8 0 1 1 55 -49A11 8 0 1 1 33 -49Z" fill="#a8620f"/>
+<path d="M-53 -38A11 8 0 1 1 -31 -38A11 8 0 1 1 -53 -38Z" fill="#ffe0a0"/>
+<path d="M-6 67A11 8 0 1 1 16 67A11 8 0 1 1 -6 67Z" fill="#ffe0a0"/>
+<path d="M-150-40Q-120-90-60-104" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#i2)"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

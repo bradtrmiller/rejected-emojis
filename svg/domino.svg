@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9 -9 1018 1018" width="1024" height="1024">
+<title>domino</title>
+<defs>
+<linearGradient id="i87" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#4a4d54"/>
+<stop offset="1.000" stop-color="#17181b"/>
+</linearGradient>
+<filter id="i167" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="4"/>
+</filter>
+<linearGradient id="i494" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="0.500" stop-color="#f6f1e4"/>
+<stop offset="1.000" stop-color="#d9cfb8"/>
+</linearGradient>
+<filter id="i495" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="11.16" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#8a7a54"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="28.8" result="b2"/>
+<feOffset in="b2" dy="-27.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#8a7a54" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i496" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3.7199999999999998" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#0b0c0e"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.600000000000001" result="b2"/>
+<feOffset in="b2" dy="-9.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#0b0c0e" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g transform="rotate(18 500 500)" >
+<g id="tile">
+<g filter="url(#i495)">
+<path d="M350 40H650Q730 40 730 120V880Q730 960 650 960H350Q270 960 270 880V120Q270 40 350 40Z" fill="url(#i494)" />
+</g>
+<path d="M320 500H680" fill="none" stroke="#8a8578" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="dots">
+<g filter="url(#i496)">
+<path d="M344 170A46 46 0 1 1 436 170A46 46 0 1 1 344 170Z" fill="url(#i87)" />
+</g>
+<g filter="url(#i496)">
+<path d="M564 170A46 46 0 1 1 656 170A46 46 0 1 1 564 170Z" fill="url(#i87)" />
+</g>
+<g filter="url(#i496)">
+<path d="M454 270A46 46 0 1 1 546 270A46 46 0 1 1 454 270Z" fill="url(#i87)" />
+</g>
+<g filter="url(#i496)">
+<path d="M344 370A46 46 0 1 1 436 370A46 46 0 1 1 344 370Z" fill="url(#i87)" />
+</g>
+<g filter="url(#i496)">
+<path d="M564 370A46 46 0 1 1 656 370A46 46 0 1 1 564 370Z" fill="url(#i87)" />
+</g>
+<g filter="url(#i496)">
+<path d="M344 610A46 46 0 1 1 436 610A46 46 0 1 1 344 610Z" fill="url(#i87)" />
+</g>
+<g filter="url(#i496)">
+<path d="M564 610A46 46 0 1 1 656 610A46 46 0 1 1 564 610Z" fill="url(#i87)" />
+</g>
+<g filter="url(#i496)">
+<path d="M344 840A46 46 0 1 1 436 840A46 46 0 1 1 344 840Z" fill="url(#i87)" />
+</g>
+<g filter="url(#i496)">
+<path d="M564 840A46 46 0 1 1 656 840A46 46 0 1 1 564 840Z" fill="url(#i87)" />
+</g>
+<g filter="url(#i496)">
+<path d="M344 725A46 46 0 1 1 436 725A46 46 0 1 1 344 725Z" fill="url(#i87)" />
+</g>
+<g filter="url(#i496)">
+<path d="M564 725A46 46 0 1 1 656 725A46 46 0 1 1 564 725Z" fill="url(#i87)" />
+</g>
+</g>
+<path d="M310 120V880" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" filter="url(#i167)"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="25 44 950 950" width="1024" height="1024">
+<title>jump rope</title>
+<defs>
+<linearGradient id="i517" x1="0.000" y1="0.500" x2="1.000" y2="0.500">
+<stop offset="0.000" stop-color="#6ab4ff"/>
+<stop offset="0.500" stop-color="#1f6fe0"/>
+<stop offset="1.000" stop-color="#0f48a8"/>
+</linearGradient>
+<filter id="i518" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#01225b"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#01225b" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="rope">
+<path d="M250 380C200 700 260 960 500 960S800 700 750 380" fill="none" stroke="#a81a44" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 380C200 700 260 960 500 960S800 700 750 380" fill="none" stroke="#ff5a8a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="part-2">
+<g id="handles">
+<g transform="rotate(-10 254 230)" >
+<g filter="url(#i518)">
+<path d="M252 60H256Q294 60 294 98V362Q294 400 256 400H252Q214 400 214 362V98Q214 60 252 60Z" fill="url(#i517)" />
+</g>
+<path d="M222 120H286" fill="none" stroke="#0a3478" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M222 160H286" fill="none" stroke="#0a3478" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M222 200H286" fill="none" stroke="#0a3478" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M222 240H286" fill="none" stroke="#0a3478" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+</g>
+<g transform="rotate(10 746 230)" >
+<g filter="url(#i518)">
+<path d="M744 60H748Q786 60 786 98V362Q786 400 748 400H744Q706 400 706 362V98Q706 60 744 60Z" fill="url(#i517)" />
+</g>
+<path d="M714 120H778" fill="none" stroke="#0a3478" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M714 160H778" fill="none" stroke="#0a3478" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M714 200H778" fill="none" stroke="#0a3478" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M714 240H778" fill="none" stroke="#0a3478" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

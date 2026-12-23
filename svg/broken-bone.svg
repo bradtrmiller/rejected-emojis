@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="63 58 884 884" width="1024" height="1024">
+<title>broken bone</title>
+<defs>
+<linearGradient id="i524" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="0.500" stop-color="#f4f0e4"/>
+<stop offset="1.000" stop-color="#cfc6b0"/>
+</linearGradient>
+<filter id="i525" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.92" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#8a7f66"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="25.6" result="b2"/>
+<feOffset in="b2" dy="-24.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#8a7f66" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="bone">
+<g transform="translate(440 610) rotate(-30)" >
+<g filter="url(#i525)">
+<path d="M0-60H-230C-240-130-330-140-350-70C-420-60-420 60-350 70C-330 140-240 130-230 60H0L-20 30L20 0L-24-26Z" fill="url(#i524)" />
+</g>
+</g>
+<g transform="translate(570 390) rotate(150)" >
+<g filter="url(#i525)">
+<path d="M0-60H-230C-240-130-330-140-350-70C-420-60-420 60-350 70C-330 140-240 130-230 60H0L-20 30L20 0L-24-26Z" fill="url(#i524)" />
+</g>
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="marks">
+<path d="M400 340L350 260M500 290L490 190M600 710L650 790M500 740L500 830" fill="none" stroke="#ff5a3a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</svg>

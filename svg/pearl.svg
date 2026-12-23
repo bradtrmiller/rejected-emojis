@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 24 952 952" width="1024" height="1024">
+<title>pearl</title>
+<defs>
+<filter id="i564" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="34"/>
+</filter>
+<linearGradient id="i694" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="0.500" stop-color="#f4eef0"/>
+<stop offset="1.000" stop-color="#c8bccb"/>
+</linearGradient>
+<filter id="i695" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="16.12" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#7a6a84"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="41.6" result="b2"/>
+<feOffset in="b2" dy="-39.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#7a6a84" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i696" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="20"/>
+</filter>
+</defs>
+<g>
+<g id="pearl">
+<g filter="url(#i695)">
+<path d="M40 500A460 460 0 1 1 960 500A460 460 0 1 1 40 500Z" fill="url(#i694)" />
+</g>
+<path d="M400 650A240 200 0 1 1 880 650A240 200 0 1 1 400 650Z" fill="#ffd8e6" opacity="0.6" filter="url(#i564)"/>
+<path d="M170 640A160 150 0 1 1 490 640A160 150 0 1 1 170 640Z" fill="#d0e4ff" opacity="0.6" filter="url(#i564)"/>
+<path d="M210 300A150 110 0 1 1 510 300A150 110 0 1 1 210 300Z" fill="#ffffff" opacity="0.95" filter="url(#i696)"/>
+<path d="M280 280A60 44 0 1 1 400 280A60 44 0 1 1 280 280Z" fill="#ffffff"/>
+</g>
+</g>
+</svg>

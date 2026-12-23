@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 41 931 931" width="1024" height="1024">
+<title>menstrual cup</title>
+<defs>
+<filter id="i101" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="8"/>
+</filter>
+<linearGradient id="i625" x1="0.000" y1="0.500" x2="1.000" y2="0.500">
+<stop offset="0.000" stop-color="#ffa0b8"/>
+<stop offset="0.500" stop-color="#f0527c"/>
+<stop offset="1.000" stop-color="#b8204a"/>
+</linearGradient>
+<filter id="i626" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="14.879999999999999" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#630922"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="38.400000000000006" result="b2"/>
+<feOffset in="b2" dy="-36.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#630922" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i627" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffc4d2"/>
+<stop offset="1.000" stop-color="#f47a9a"/>
+</linearGradient>
+<filter id="i628" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#b70030"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#b70030" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="cup">
+<g filter="url(#i626)">
+<path d="M180 130H820C820 460 740 640 560 700L540 940Q500 970 460 940L440 700C260 640 180 460 180 130Z" fill="url(#i625)" opacity=".95"/>
+</g>
+<g filter="url(#i628)">
+<path d="M170 140A330 84 0 1 1 830 140A330 84 0 1 1 170 140Z" fill="url(#i627)" />
+</g>
+<path d="M230 146A270 56 0 1 1 770 146A270 56 0 1 1 230 146Z" fill="#a81a44"/>
+<path d="M470 780H530M466 830H534M466 880H534" fill="none" stroke="#8a1238" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+</g>
+</g>
+<g id="part-2">
+<path d="M250 300C260 430 310 540 390 600" fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" filter="url(#i101)"/>
+</g>
+</g>
+</svg>

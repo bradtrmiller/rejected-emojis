@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 35 931 931" width="1024" height="1024">
+<title>ad button</title>
+<defs>
+<linearGradient id="i613" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#818a96"/>
+<stop offset="0.500" stop-color="#6b7480"/>
+<stop offset="1.000" stop-color="#5e6671"/>
+</linearGradient>
+<filter id="i614" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="12.4" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#2e3339"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="32.0" result="b2"/>
+<feOffset in="b2" dy="-30.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#2e3339" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="tile">
+<g filter="url(#i614)">
+<path d="M240 50H760Q950 50 950 240V760Q950 950 760 950H240Q50 950 50 760V240Q50 50 240 50Z" fill="url(#i613)" />
+</g>
+</g>
+<g id="icon">
+<path d="M319.74 478.48 307.61 536.84H345.4V563.03H302.16L287.74 630H260.32L274.38 563.03H220.42L206.36 630H179.46L193.35 563.03H166.1V536.84H199.15L211.46 478.48H175.07V452.46H216.9L231.67 384.79H258.56L244.15 452.46H298.12L312.88 384.79H340.3L325.54 452.46H354.37V478.48ZM238.88 478.48 226.22 536.84H280.54L292.84 478.48ZM559.33 630 537.35 566.72H442.96L420.99 630H369.13L459.48 382.32H520.65L610.65 630ZM490.07 420.47 489.01 424.34Q487.26 430.66 484.79 438.75Q482.33 446.84 454.56 527.7H525.75L501.32 456.5L493.76 432.6ZM768.51 630Q767.8 627.36 766.84 616.73Q765.87 606.09 765.87 599.06H765.17Q749.17 633.52 704.35 633.52Q671.12 633.52 653.02 607.59Q634.91 581.66 634.91 535.08Q634.91 487.79 653.98 462.04Q673.06 436.29 708.04 436.29Q728.25 436.29 742.93 444.73Q757.61 453.16 765.52 469.86H765.87L765.52 438.57V369.14H814.91V588.52Q814.91 606.09 816.32 630ZM766.22 533.85Q766.22 503.09 755.94 486.47Q745.65 469.86 725.62 469.86Q705.75 469.86 696.08 485.95Q686.42 502.03 686.42 535.08Q686.42 599.77 725.26 599.77Q744.78 599.77 755.5 582.63Q766.22 565.49 766.22 533.85Z" fill="#ffffff"/>
+</g>
+</g>
+</svg>

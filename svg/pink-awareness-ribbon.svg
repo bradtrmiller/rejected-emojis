@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="29 33 943 943" width="1024" height="1024">
+<title>pink awareness ribbon</title>
+<defs>
+<filter id="i2" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="5"/>
+</filter>
+<linearGradient id="i456" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ff9ccb"/>
+<stop offset="0.500" stop-color="#f05a9e"/>
+<stop offset="1.000" stop-color="#b82a6c"/>
+</linearGradient>
+<filter id="i457" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="13.64" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#620f36"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="35.2" result="b2"/>
+<feOffset in="b2" dy="-33.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#620f36" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="ribbon">
+<g filter="url(#i457)">
+<path d="M330 960L560 440C640 280 620 60 500 50S360 280 440 440L670 960L820 880L590 390C560 300 550 170 500 170S440 300 410 390L180 880Z" fill="url(#i456)" />
+</g>
+<path d="M440 440L500 560L560 440L500 320Z" fill="#a81a58" opacity="0.35"/>
+</g>
+</g>
+<g id="part-2">
+<path d="M400 180C410 120 450 86 490 84" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" filter="url(#i2)"/>
+</g>
+</g>
+</svg>

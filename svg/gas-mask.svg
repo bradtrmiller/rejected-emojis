@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -14 1005 1005" width="1024" height="1024">
+<title>gas mask</title>
+<defs>
+<filter id="i101" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="8"/>
+</filter>
+<linearGradient id="i253" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#f4f6f8"/>
+<stop offset="0.500" stop-color="#cdd3da"/>
+<stop offset="1.000" stop-color="#949ca7"/>
+</linearGradient>
+<filter id="i299" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="6.2" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#191b1f"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="16.0" result="b2"/>
+<feOffset in="b2" dy="-15.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#191b1f" flood-opacity="0.4"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i300" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#6a7078"/>
+<stop offset="0.500" stop-color="#3f444c"/>
+<stop offset="1.000" stop-color="#1c1f24"/>
+</linearGradient>
+<filter id="i301" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="14.879999999999999" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#0e0f12"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="38.400000000000006" result="b2"/>
+<feOffset in="b2" dy="-36.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#0e0f12" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i302" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#1a1d22"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#1a1d22" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i303" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#a4d8b0"/>
+<stop offset="0.500" stop-color="#3a7a5a"/>
+<stop offset="1.000" stop-color="#123a28"/>
+</linearGradient>
+<filter id="i304" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="6.2" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#071f14"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="16.0" result="b2"/>
+<feOffset in="b2" dy="-15.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#071f14" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i305" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#8a929d"/>
+<stop offset="0.500" stop-color="#4a515c"/>
+<stop offset="1.000" stop-color="#23272e"/>
+</linearGradient>
+<filter id="i306" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="11.16" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#111317"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="28.8" result="b2"/>
+<feOffset in="b2" dy="-27.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#111317" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i307" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#5a626d"/>
+<stop offset="1.000" stop-color="#2a2e35"/>
+</linearGradient>
+<filter id="i308" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="4.96" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#15171b"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="12.8" result="b2"/>
+<feOffset in="b2" dy="-12.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#15171b" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="straps">
+<g filter="url(#i299)">
+<path d="M160 240L60 160M840 240L940 160M120 440H40M880 440H960" fill="none" stroke="#33373e" stroke-width="50" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="mask">
+<g filter="url(#i301)">
+<path d="M500 60C760 60 890 220 880 430C880 600 780 720 680 780Q600 840 500 840T320 780C220 720 120 600 120 430C110 220 240 60 500 60Z" fill="url(#i300)" />
+</g>
+</g>
+</g>
+<g id="part-3">
+<g id="lens">
+<g filter="url(#i302)">
+<path d="M175 360A140 140 0 1 1 455 360A140 140 0 1 1 175 360Z" fill="url(#i253)" />
+</g>
+<g filter="url(#i304)">
+<path d="M205 360A110 110 0 1 1 425 360A110 110 0 1 1 205 360Z" fill="url(#i303)" />
+</g>
+<path d="M235 350Q255 280 325 270Q285 310 265 380Z" fill="#ffffff" opacity="0.6"/>
+</g>
+</g>
+<g id="part-4">
+<g id="lens-2">
+<g filter="url(#i302)">
+<path d="M545 360A140 140 0 1 1 825 360A140 140 0 1 1 545 360Z" fill="url(#i253)" />
+</g>
+<g filter="url(#i304)">
+<path d="M575 360A110 110 0 1 1 795 360A110 110 0 1 1 575 360Z" fill="url(#i303)" />
+</g>
+<path d="M605 350Q625 280 695 270Q655 310 635 380Z" fill="#ffffff" opacity="0.6"/>
+</g>
+</g>
+<g id="part-5">
+<g id="filter">
+<g filter="url(#i306)">
+<path d="M310 740A190 176 0 1 1 690 740A190 176 0 1 1 310 740Z" fill="url(#i305)" />
+</g>
+<g filter="url(#i308)">
+<path d="M360 740A140 130 0 1 1 640 740A140 130 0 1 1 360 740Z" fill="url(#i307)" />
+</g>
+<path d="M407.0 668.0A15 15 0 1 1 437.0 668.0A15 15 0 1 1 407.0 668.0Z" fill="#0c0d10"/>
+<path d="M459.0 668.0A15 15 0 1 1 489.0 668.0A15 15 0 1 1 459.0 668.0Z" fill="#0c0d10"/>
+<path d="M511.0 668.0A15 15 0 1 1 541.0 668.0A15 15 0 1 1 511.0 668.0Z" fill="#0c0d10"/>
+<path d="M563.0 668.0A15 15 0 1 1 593.0 668.0A15 15 0 1 1 563.0 668.0Z" fill="#0c0d10"/>
+<path d="M407.0 716.0A15 15 0 1 1 437.0 716.0A15 15 0 1 1 407.0 716.0Z" fill="#0c0d10"/>
+<path d="M459.0 716.0A15 15 0 1 1 489.0 716.0A15 15 0 1 1 459.0 716.0Z" fill="#0c0d10"/>
+<path d="M511.0 716.0A15 15 0 1 1 541.0 716.0A15 15 0 1 1 511.0 716.0Z" fill="#0c0d10"/>
+<path d="M563.0 716.0A15 15 0 1 1 593.0 716.0A15 15 0 1 1 563.0 716.0Z" fill="#0c0d10"/>
+<path d="M407.0 764.0A15 15 0 1 1 437.0 764.0A15 15 0 1 1 407.0 764.0Z" fill="#0c0d10"/>
+<path d="M459.0 764.0A15 15 0 1 1 489.0 764.0A15 15 0 1 1 459.0 764.0Z" fill="#0c0d10"/>
+<path d="M511.0 764.0A15 15 0 1 1 541.0 764.0A15 15 0 1 1 511.0 764.0Z" fill="#0c0d10"/>
+<path d="M563.0 764.0A15 15 0 1 1 593.0 764.0A15 15 0 1 1 563.0 764.0Z" fill="#0c0d10"/>
+<path d="M407.0 812.0A15 15 0 1 1 437.0 812.0A15 15 0 1 1 407.0 812.0Z" fill="#0c0d10"/>
+<path d="M459.0 812.0A15 15 0 1 1 489.0 812.0A15 15 0 1 1 459.0 812.0Z" fill="#0c0d10"/>
+<path d="M511.0 812.0A15 15 0 1 1 541.0 812.0A15 15 0 1 1 511.0 812.0Z" fill="#0c0d10"/>
+<path d="M563.0 812.0A15 15 0 1 1 593.0 812.0A15 15 0 1 1 563.0 812.0Z" fill="#0c0d10"/>
+</g>
+</g>
+<g id="part-6">
+<path d="M200 300C230 200 300 130 390 106" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" opacity="0.3" filter="url(#i101)"/>
+</g>
+</g>
+</svg>

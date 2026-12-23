@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 10 958 958" width="1024" height="1024">
+<title>shoe prints</title>
+<defs>
+<linearGradient id="i361" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#4a4e56"/>
+<stop offset="1.000" stop-color="#24262b"/>
+</linearGradient>
+<filter id="i362" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="6.82" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#121316"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="17.6" result="b2"/>
+<feOffset in="b2" dy="-16.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#121316" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="left">
+<g transform="translate(320 640) rotate(-10) scale(1.25)" >
+<g filter="url(#i362)">
+<path d="M0-260C80-260 110-180 100-90C90-10 70 20 70 60H-70C-70 20-100-20-100-100C-100-200-70-260 0-260Z" fill="url(#i361)" />
+</g>
+<g filter="url(#i362)">
+<path d="M-66 110H66C80 160 70 250 0 250S-80 160-66 110Z" fill="url(#i361)" />
+</g>
+<path d="M-60-170H60M-74-110H74M-70-50H70M-46 160H46M-40 200H40" fill="none" stroke="#8a9099" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="right">
+<g transform="translate(690 350) rotate(10) scale(1.25)" >
+<g filter="url(#i362)">
+<path d="M0-260C80-260 110-180 100-90C90-10 70 20 70 60H-70C-70 20-100-20-100-100C-100-200-70-260 0-260Z" fill="url(#i361)" />
+</g>
+<g filter="url(#i362)">
+<path d="M-66 110H66C80 160 70 250 0 250S-80 160-66 110Z" fill="url(#i361)" />
+</g>
+<path d="M-60-170H60M-74-110H74M-70-50H70M-46 160H46M-40 200H40" fill="none" stroke="#8a9099" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-34 71 1133 1133" width="1024" height="1024">
+<title>komodo dragon</title>
+<defs>
+<linearGradient id="i209" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#723a12"/>
+<stop offset="0.500" stop-color="#2a1608"/>
+<stop offset="1.000" stop-color="#241206"/>
+</linearGradient>
+<filter id="i210" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="1.8599999999999999" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#130902"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="4.800000000000001" result="b2"/>
+<feOffset in="b2" dy="-4.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#130902" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i471" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="900">
+<stop offset="0" stop-color="#96966e"/>
+<stop offset="1" stop-color="#67674b"/>
+</linearGradient>
+<filter id="i472" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="12.4" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#3c3c2a"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="32.0" result="b2"/>
+<feOffset in="b2" dy="-30.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#3c3c2a" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="body">
+<g filter="url(#i472)">
+<path d="M380 620L330 780H270" fill="none" stroke="url(#i471)" stroke-width="66" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620 620L670 780H740" fill="none" stroke="url(#i471)" stroke-width="66" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260 560C340 480 520 470 660 500L700 480C780 440 880 460 960 520Q980 560 940 570L760 600C660 660 400 680 280 640Z" fill="url(#i471)"/>
+<path d="M300 600C200 600 100 640 20 780" fill="none" stroke="url(#i471)" stroke-width="70" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="markings">
+<path d="M504.1 621A9.9 7.9 0 1 1 523.9 621A9.9 7.9 0 1 1 504.1 621ZM329.3 536A7.7 6.1 0 1 1 344.7 536A7.7 6.1 0 1 1 329.3 536ZM727.9 575A9.1 7.3 0 1 1 746.1 575A9.1 7.3 0 1 1 727.9 575ZM515.4 640A10.6 8.5 0 1 1 536.6 640A10.6 8.5 0 1 1 515.4 640ZM581.2 529A11.8 9.4 0 1 1 604.8 529A11.8 9.4 0 1 1 581.2 529ZM607.6 615A13.4 10.8 0 1 1 634.4 615A13.4 10.8 0 1 1 607.6 615ZM267.0 561A12.0 9.6 0 1 1 291.0 561A12.0 9.6 0 1 1 267.0 561ZM696.5 594A11.5 9.2 0 1 1 719.5 594A11.5 9.2 0 1 1 696.5 594ZM472.6 582A13.4 10.7 0 1 1 499.4 582A13.4 10.7 0 1 1 472.6 582ZM269.5 580A13.5 10.8 0 1 1 296.5 580A13.5 10.8 0 1 1 269.5 580ZM434.0 505A10.0 8.0 0 1 1 454.0 505A10.0 8.0 0 1 1 434.0 505ZM540.1 526A13.9 11.1 0 1 1 567.9 526A13.9 11.1 0 1 1 540.1 526ZM550.8 555A8.2 6.5 0 1 1 567.2 555A8.2 6.5 0 1 1 550.8 555ZM542.7 637A10.3 8.3 0 1 1 563.3 637A10.3 8.3 0 1 1 542.7 637ZM389.1 543A10.9 8.7 0 1 1 410.9 543A10.9 8.7 0 1 1 389.1 543ZM372.6 597A11.4 9.1 0 1 1 395.4 597A11.4 9.1 0 1 1 372.6 597ZM274.9 536A12.1 9.7 0 1 1 299.1 536A12.1 9.7 0 1 1 274.9 536ZM702.7 542A14.3 11.5 0 1 1 731.3 542A14.3 11.5 0 1 1 702.7 542ZM436.6 545A13.4 10.7 0 1 1 463.4 545A13.4 10.7 0 1 1 436.6 545ZM729.7 555A11.3 9.0 0 1 1 752.3 555A11.3 9.0 0 1 1 729.7 555ZM459.8 539A13.2 10.6 0 1 1 486.2 539A13.2 10.6 0 1 1 459.8 539ZM368.3 553A7.7 6.1 0 1 1 383.7 553A7.7 6.1 0 1 1 368.3 553ZM649.2 515A7.8 6.3 0 1 1 664.8 515A7.8 6.3 0 1 1 649.2 515ZM543.7 527A8.3 6.6 0 1 1 560.3 527A8.3 6.6 0 1 1 543.7 527ZM424.5 629A13.5 10.8 0 1 1 451.5 629A13.5 10.8 0 1 1 424.5 629ZM688.5 585A7.5 6.0 0 1 1 703.5 585A7.5 6.0 0 1 1 688.5 585ZM457.5 531A13.5 10.8 0 1 1 484.5 531A13.5 10.8 0 1 1 457.5 531ZM668.6 564A14.4 11.5 0 1 1 697.4 564A14.4 11.5 0 1 1 668.6 564ZM462.5 588A11.5 9.2 0 1 1 485.5 588A11.5 9.2 0 1 1 462.5 588ZM602.9 576A10.1 8.1 0 1 1 623.1 576A10.1 8.1 0 1 1 602.9 576ZM413.5 552A7.5 6.0 0 1 1 428.5 552A7.5 6.0 0 1 1 413.5 552ZM583.9 541A14.1 11.3 0 1 1 612.1 541A14.1 11.3 0 1 1 583.9 541ZM616.5 544A10.5 8.4 0 1 1 637.5 544A10.5 8.4 0 1 1 616.5 544ZM281.5 563A11.5 9.2 0 1 1 304.5 563A11.5 9.2 0 1 1 281.5 563ZM295.0 550A14.0 11.2 0 1 1 323.0 550A14.0 11.2 0 1 1 295.0 550ZM316.6 568A12.4 9.9 0 1 1 341.4 568A12.4 9.9 0 1 1 316.6 568ZM496.8 608A14.2 11.4 0 1 1 525.2 608A14.2 11.4 0 1 1 496.8 608ZM301.7 563A7.3 5.8 0 1 1 316.3 563A7.3 5.8 0 1 1 301.7 563ZM321.7 597A7.3 5.9 0 1 1 336.3 597A7.3 5.9 0 1 1 321.7 597ZM338.4 533A7.6 6.1 0 1 1 353.6 533A7.6 6.1 0 1 1 338.4 533ZM363.9 536A12.1 9.7 0 1 1 388.1 536A12.1 9.7 0 1 1 363.9 536ZM356.5 617A12.5 10.0 0 1 1 381.5 617A12.5 10.0 0 1 1 356.5 617ZM550.9 572A12.1 9.7 0 1 1 575.1 572A12.1 9.7 0 1 1 550.9 572ZM616.5 562A10.5 8.4 0 1 1 637.5 562A10.5 8.4 0 1 1 616.5 562ZM367.2 548A9.8 7.9 0 1 1 386.8 548A9.8 7.9 0 1 1 367.2 548ZM427.5 609A11.5 9.2 0 1 1 450.5 609A11.5 9.2 0 1 1 427.5 609ZM437.2 611A12.8 10.2 0 1 1 462.8 611A12.8 10.2 0 1 1 437.2 611ZM680.5 579A12.5 10.0 0 1 1 705.5 579A12.5 10.0 0 1 1 680.5 579ZM442.0 601A13.0 10.4 0 1 1 468.0 601A13.0 10.4 0 1 1 442.0 601ZM497.7 600A10.3 8.3 0 1 1 518.3 600A10.3 8.3 0 1 1 497.7 600Z" fill="#4a4a34" opacity="0.6"/>
+</g>
+</g>
+<g id="part-3">
+<g id="face">
+<g filter="url(#i210)">
+<path d="M823 500A17 19 0 1 1 857 500A17 19 0 1 1 823 500Z" fill="url(#i209)" />
+</g>
+<path d="M830 493A5 5 0 1 1 840 493A5 5 0 1 1 830 493Z" fill="#ffffff"/>
+<path d="M960 550Q880 570 800 560" fill="none" stroke="#3a3a24" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M960 545L1040 540L1070 516M1040 540L1074 560" fill="none" stroke="#f0c83a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</svg>

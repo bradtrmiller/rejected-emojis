@@ -1,0 +1,929 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 18 1005 1005" width="1024" height="1024">
+<title>flower garland</title>
+<defs>
+<linearGradient id="i230" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffda5d"/>
+<stop offset="0.500" stop-color="#ffd23a"/>
+<stop offset="1.000" stop-color="#ffc708"/>
+</linearGradient>
+<filter id="i595" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="2.48" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#6c4600"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="6.4" result="b2"/>
+<feOffset in="b2" dy="-6.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#6c4600" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i1344" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ff9a4a"/>
+<stop offset="0.500" stop-color="#ff6a1a"/>
+<stop offset="1.000" stop-color="#c83c00"/>
+</linearGradient>
+<filter id="i1345" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3.1" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#641e00"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.0" result="b2"/>
+<feOffset in="b2" dy="-7.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#641e00" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i1346" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ff762c"/>
+<stop offset="0.500" stop-color="#fd5800"/>
+<stop offset="1.000" stop-color="#d54a00"/>
+</linearGradient>
+<filter id="i1347" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="2.48" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#6a2500"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="6.4" result="b2"/>
+<feOffset in="b2" dy="-6.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#6a2500" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i1348" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffd84a"/>
+<stop offset="0.500" stop-color="#ffb21e"/>
+<stop offset="1.000" stop-color="#e07a00"/>
+</linearGradient>
+<filter id="i1349" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3.1" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#703d00"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.0" result="b2"/>
+<feOffset in="b2" dy="-7.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#703d00" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i1350" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffb82f"/>
+<stop offset="0.500" stop-color="#ffa801"/>
+<stop offset="1.000" stop-color="#d78d00"/>
+</linearGradient>
+<linearGradient id="i1351" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="0.500" stop-color="#fff0f4"/>
+<stop offset="1.000" stop-color="#ff9ab8"/>
+</linearGradient>
+<filter id="i1352" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="4.96" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#cc003d"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="12.8" result="b2"/>
+<feOffset in="b2" dy="-12.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#cc003d" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i1353" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="4.34" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#846600"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="11.200000000000001" result="b2"/>
+<feOffset in="b2" dy="-10.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#846600" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="garland">
+<g transform="translate(500.00000000000006 850.0) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g filter="url(#i1347)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1346)" />
+</g>
+</g>
+<g transform="translate(358.4071300249168 821.8354270291761) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g filter="url(#i595)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1350)" />
+</g>
+</g>
+<g transform="translate(238.37049096097746 741.6295090390227) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g filter="url(#i1347)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1346)" />
+</g>
+</g>
+<g transform="translate(158.16457297082388 621.5928699750831) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g filter="url(#i595)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1350)" />
+</g>
+</g>
+<g transform="translate(130.0 480.00000000000006) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g filter="url(#i1347)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1346)" />
+</g>
+</g>
+<g transform="translate(158.16457297082394 338.4071300249167) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g filter="url(#i595)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1350)" />
+</g>
+</g>
+<g transform="translate(238.37049096097735 218.37049096097746) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g filter="url(#i1347)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1346)" />
+</g>
+</g>
+<g transform="translate(358.40713002491685 138.16457297082388) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g filter="url(#i595)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1350)" />
+</g>
+</g>
+<g transform="translate(499.9999999999999 110.0) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g filter="url(#i1347)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1346)" />
+</g>
+</g>
+<g transform="translate(641.5928699750833 138.16457297082388) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g filter="url(#i595)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1350)" />
+</g>
+</g>
+<g transform="translate(761.6295090390225 218.37049096097735) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g filter="url(#i1347)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1346)" />
+</g>
+</g>
+<g transform="translate(841.8354270291761 338.40713002491685) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g filter="url(#i595)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1350)" />
+</g>
+</g>
+<g transform="translate(870.0 479.9999999999999) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g filter="url(#i1347)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1346)" />
+</g>
+</g>
+<g transform="translate(841.8354270291761 621.5928699750832) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g filter="url(#i595)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1350)" />
+</g>
+</g>
+<g transform="translate(761.6295090390224 741.6295090390227) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1345)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1344)" />
+</g>
+</g>
+<g filter="url(#i1347)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1346)" />
+</g>
+</g>
+<g transform="translate(641.5928699750834 821.8354270291759) rotate(0) scale(1.12)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(45 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(90 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(135 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(180 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(225 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(270 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g transform="rotate(315 0 0)" >
+<g filter="url(#i1349)">
+<path d="M-24 -34A24 34 0 1 1 24 -34A24 34 0 1 1 -24 -34Z" fill="url(#i1348)" />
+</g>
+</g>
+<g filter="url(#i595)">
+<path d="M-26 0A26 26 0 1 1 26 0A26 26 0 1 1 -26 0Z" fill="url(#i1350)" />
+</g>
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="pendant">
+<g transform="translate(500 890) rotate(0) scale(1)" >
+<g transform="rotate(0 0 0)" >
+<g filter="url(#i1352)">
+<path d="M-40 -60A40 60 0 1 1 40 -60A40 60 0 1 1 -40 -60Z" fill="url(#i1351)" />
+</g>
+</g>
+<g transform="rotate(40 0 0)" >
+<g filter="url(#i1352)">
+<path d="M-40 -60A40 60 0 1 1 40 -60A40 60 0 1 1 -40 -60Z" fill="url(#i1351)" />
+</g>
+</g>
+<g transform="rotate(80 0 0)" >
+<g filter="url(#i1352)">
+<path d="M-40 -60A40 60 0 1 1 40 -60A40 60 0 1 1 -40 -60Z" fill="url(#i1351)" />
+</g>
+</g>
+<g transform="rotate(120 0 0)" >
+<g filter="url(#i1352)">
+<path d="M-40 -60A40 60 0 1 1 40 -60A40 60 0 1 1 -40 -60Z" fill="url(#i1351)" />
+</g>
+</g>
+<g transform="rotate(160 0 0)" >
+<g filter="url(#i1352)">
+<path d="M-40 -60A40 60 0 1 1 40 -60A40 60 0 1 1 -40 -60Z" fill="url(#i1351)" />
+</g>
+</g>
+<g transform="rotate(200 0 0)" >
+<g filter="url(#i1352)">
+<path d="M-40 -60A40 60 0 1 1 40 -60A40 60 0 1 1 -40 -60Z" fill="url(#i1351)" />
+</g>
+</g>
+<g transform="rotate(240 0 0)" >
+<g filter="url(#i1352)">
+<path d="M-40 -60A40 60 0 1 1 40 -60A40 60 0 1 1 -40 -60Z" fill="url(#i1351)" />
+</g>
+</g>
+<g transform="rotate(280 0 0)" >
+<g filter="url(#i1352)">
+<path d="M-40 -60A40 60 0 1 1 40 -60A40 60 0 1 1 -40 -60Z" fill="url(#i1351)" />
+</g>
+</g>
+<g transform="rotate(320 0 0)" >
+<g filter="url(#i1352)">
+<path d="M-40 -60A40 60 0 1 1 40 -60A40 60 0 1 1 -40 -60Z" fill="url(#i1351)" />
+</g>
+</g>
+<g filter="url(#i1353)">
+<path d="M-44 0A44 44 0 1 1 44 0A44 44 0 1 1 -44 0Z" fill="url(#i230)" />
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>

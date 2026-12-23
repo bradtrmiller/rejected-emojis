@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="45 45 911 911" width="1024" height="1024">
+<title>squared raw button</title>
+<defs>
+<linearGradient id="i575" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffb04a"/>
+<stop offset="0.500" stop-color="#f0801a"/>
+<stop offset="1.000" stop-color="#b04c04"/>
+</linearGradient>
+<filter id="i576" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="17.36" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#5a2600"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="44.800000000000004" result="b2"/>
+<feOffset in="b2" dy="-42.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#5a2600" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="button">
+<g filter="url(#i576)">
+<path d="M210 60H790Q940 60 940 210V790Q940 940 790 940H210Q60 940 60 790V210Q60 60 210 60Z" fill="url(#i575)" />
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="character">
+<path d="M340 220L260 420M280 320H740M500 200V790M310 540H700M220 790H780" fill="none" stroke="#ffffff" stroke-width="74" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</svg>

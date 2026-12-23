@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-56 -56 1112 1112" width="1024" height="1024">
+<title>solar eclipse</title>
+<defs>
+<filter id="i118" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="14"/>
+</filter>
+<linearGradient id="i563" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffd86a"/>
+<stop offset="1.000" stop-color="#ffb01e"/>
+</linearGradient>
+<filter id="i564" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="34"/>
+</filter>
+<filter id="i565" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="16"/>
+</filter>
+<linearGradient id="i566" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#3a3f4c"/>
+<stop offset="0.500" stop-color="#1a1c24"/>
+<stop offset="1.000" stop-color="#0a0b10"/>
+</linearGradient>
+<filter id="i567" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#000000"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#000000" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="corona">
+<path d="M20 500A480 480 0 1 1 980 500A480 480 0 1 1 20 500Z" fill="url(#i563)" opacity="0.35" filter="url(#i564)"/>
+<path d="M500.0 20.0L571.7 93.5L664.2 48.9L706.4 142.5L808.5 132.3L816.2 234.7L915.7 260.0L887.9 358.8L972.7 416.6L912.8 500.0L972.7 583.4L887.9 641.2L915.7 740.0L816.2 765.3L808.5 867.7L706.4 857.5L664.2 951.1L571.7 906.5L500.0 980.0L428.3 906.5L335.8 951.1L293.6 857.5L191.5 867.7L183.8 765.3L84.3 740.0L112.1 641.2L27.3 583.4L87.2 500.0L27.3 416.6L112.1 358.8L84.3 260.0L183.8 234.7L191.5 132.3L293.6 142.5L335.8 48.9L428.3 93.5Z" fill="#fff0a8" opacity="0.75" filter="url(#i565)"/>
+<path d="M110 500A390 390 0 1 1 890 500A390 390 0 1 1 110 500Z" fill="#ffffff" opacity="0.95" filter="url(#i118)"/>
+</g>
+</g>
+<g id="part-2">
+<g id="moon">
+<g filter="url(#i567)">
+<path d="M150 500A350 350 0 1 1 850 500A350 350 0 1 1 150 500Z" fill="url(#i566)" />
+</g>
+<path d="M340 420A60 60 0 1 1 460 420A60 60 0 1 1 340 420Z" fill="#ffffff" opacity="0.05"/>
+<path d="M520 620A80 80 0 1 1 680 620A80 80 0 1 1 520 620Z" fill="#ffffff" opacity="0.05"/>
+</g>
+</g>
+<g id="part-3">
+<g id="diamond">
+<path d="M700 250A60 60 0 1 1 820 250A60 60 0 1 1 700 250Z" fill="#ffffff" opacity="0.95" filter="url(#i118)"/>
+<path d="M760 130Q772.0 238.0 880 250Q772.0 262.0 760 370Q748.0 262.0 640 250Q748.0 238.0 760 130Z" fill="#fff" opacity="1"/>
+</g>
+</g>
+</g>
+</svg>

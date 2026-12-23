@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 45 941 941" width="1024" height="1024">
+<title>tryzub</title>
+<defs>
+<linearGradient id="i573" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#5aa4ff"/>
+<stop offset="0.500" stop-color="#1f66e0"/>
+<stop offset="1.000" stop-color="#0c3a98"/>
+</linearGradient>
+<filter id="i574" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="16.12" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#001b52"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="41.6" result="b2"/>
+<feOffset in="b2" dy="-39.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#001b52" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="shield">
+<g filter="url(#i574)">
+<path d="M160 60H840V560C840 780 680 900 500 970C320 900 160 780 160 560Z" fill="url(#i573)" />
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="trident">
+<path d="M500 180C470 300 480 420 500 520C520 420 530 300 500 180ZM290 260V640H420C430 560 390 520 350 500V400C320 340 300 300 290 260ZM710 260V640H580C570 560 610 520 650 500V400C680 340 700 300 710 260ZM420 640C440 700 480 720 500 800C520 720 560 700 580 640ZM500 520V640" fill="none" stroke="#ffd21e" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 52 972 972" width="1024" height="1024">
+<title>gelatin mould</title>
+<defs>
+<filter id="i2" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="5"/>
+</filter>
+<filter id="i99" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="7"/>
+</filter>
+<filter id="i114" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="6"/>
+</filter>
+<filter id="i167" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="4"/>
+</filter>
+<filter id="i377" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#7d8794"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#7d8794" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i435" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="1.000" stop-color="#dfe4e9"/>
+</linearGradient>
+<linearGradient id="i436" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ff8a9a"/>
+<stop offset="0.500" stop-color="#ee2a4a"/>
+<stop offset="1.000" stop-color="#a80a2c"/>
+</linearGradient>
+<filter id="i437" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="14.879999999999999" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.14"/>
+</feComponentTransfer>
+<feFlood flood-color="#590013"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="38.400000000000006" result="b2"/>
+<feOffset in="b2" dy="-36.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#590013" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="plate">
+<g filter="url(#i377)">
+<path d="M30 840A470 90 0 1 1 970 840A470 90 0 1 1 30 840Z" fill="url(#i435)" />
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="jelly">
+<g filter="url(#i437)">
+<path d="M130 820C130 640 200 600 240 500C260 330 330 200 400 200Q440 150 500 150T600 200C670 200 740 330 760 500C800 600 870 640 870 820Q500 910 130 820Z" fill="url(#i436)" />
+</g>
+<path d="M400 210C360 420 330 600 300 850M500 170V880M600 210C640 420 670 600 700 850" fill="none" stroke="#8a0420" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" filter="url(#i114)"/>
+<path d="M236 510Q500 580 764 510" fill="none" stroke="#8a0420" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.3" filter="url(#i2)"/>
+<path d="M408 190A92 34 0 1 1 592 190A92 34 0 1 1 408 190Z" fill="#ffb0bc" opacity="0.8" filter="url(#i167)"/>
+</g>
+</g>
+<g id="part-3">
+<path d="M280 480C300 360 340 280 380 250" fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" filter="url(#i99)"/>
+</g>
+<g id="part-4">
+<path d="M190 740Q210 650 250 600" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" filter="url(#i114)"/>
+</g>
+</g>
+</svg>

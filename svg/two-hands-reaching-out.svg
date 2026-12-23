@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-29 -9 1079 1079" width="1024" height="1024">
+<title>two hands reaching out</title>
+<defs>
+<filter id="i226" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.3" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#a86400"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="24.0" result="b2"/>
+<feOffset in="b2" dy="-22.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#a86400" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i239" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#fff6b0"/>
+<stop offset="1.000" stop-color="#ffd83a"/>
+</linearGradient>
+<filter id="i240" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="4.34" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#e0980a"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="11.200000000000001" result="b2"/>
+<feOffset in="b2" dy="-10.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#e0980a" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i244" gradientUnits="userSpaceOnUse" x1="0" y1="-130" x2="0" y2="170">
+<stop offset="0" stop-color="#ffd146"/>
+<stop offset="1" stop-color="#febe00"/>
+</linearGradient>
+<linearGradient id="i270" gradientUnits="userSpaceOnUse" x1="0" y1="-130" x2="0" y2="170">
+<stop offset="0" stop-color="#ffc53a"/>
+<stop offset="1" stop-color="#f2aa00"/>
+</linearGradient>
+</defs>
+<g>
+<g id="part-1">
+<g id="left">
+<g transform="translate(310 640) rotate(-10) scale(0.84)" >
+<g filter="url(#i226)">
+<path d="M-140 60C0 80 160 70 320-10" fill="none" stroke="url(#i244)" stroke-width="92" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-190-10C-100 0 40 10 150 20L170 110C60 170-80 170-190 130Z" fill="url(#i244)"/>
+<path d="M-60 20Q0-60 90-70" fill="none" stroke="url(#i244)" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-160-30C-240-60-300-50-370-70L-400 70C-320 100-240 130-170 140Z" fill="url(#i244)"/>
+</g>
+<path d="M40 30Q120 50 220 26" fill="none" stroke="#a86400" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="right">
+<g transform="translate(690 390) rotate(-10) scale(0.84)" >
+<g transform="translate(0 0) scale(-1 1)" >
+<g filter="url(#i226)">
+<path d="M-140 60C0 80 160 70 320-10" fill="none" stroke="url(#i270)" stroke-width="92" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-190-10C-100 0 40 10 150 20L170 110C60 170-80 170-190 130Z" fill="url(#i270)"/>
+<path d="M-60 20Q0-60 90-70" fill="none" stroke="url(#i270)" stroke-width="76" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-160-30C-240-60-300-50-370-70L-400 70C-320 100-240 130-170 140Z" fill="url(#i270)"/>
+</g>
+<path d="M40 30Q120 50 220 26" fill="none" stroke="#a86400" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+</g>
+</g>
+</g>
+</g>
+<g id="part-3">
+<g id="spark">
+<g filter="url(#i240)">
+<path d="M500.0 460.0L510.6 499.4L550.0 510.0L510.6 520.6L500.0 560.0L489.4 520.6L450.0 510.0L489.4 499.4Z" fill="url(#i239)" />
+</g>
+</g>
+</g>
+</g>
+</svg>

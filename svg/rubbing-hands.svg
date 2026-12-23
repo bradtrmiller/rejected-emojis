@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 70 979 979" width="1024" height="1024">
+<title>rubbing hands</title>
+<defs>
+<linearGradient id="i190" gradientUnits="userSpaceOnUse" x1="0" y1="-340" x2="0" y2="430">
+<stop offset="0" stop-color="#ffd044"/>
+<stop offset="1" stop-color="#ffbf02"/>
+</linearGradient>
+<filter id="i226" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.3" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#a86400"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="24.0" result="b2"/>
+<feOffset in="b2" dy="-22.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#a86400" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i243" gradientUnits="userSpaceOnUse" x1="0" y1="-340" x2="0" y2="430">
+<stop offset="0" stop-color="#ffc63b"/>
+<stop offset="1" stop-color="#f8b000"/>
+</linearGradient>
+</defs>
+<g>
+<g id="part-1">
+<g id="back-hand">
+<g transform="translate(580 520) rotate(-28) scale(1.05)" >
+<g transform="translate(0 0) scale(-1 1)" >
+<g filter="url(#i226)">
+<path d="M-40 300C-60 120-40-60-10-300" fill="none" stroke="url(#i243)" stroke-width="104" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-100 300C-120 160-100 60-60-40L50-20C70 100 60 200 40 300Z" fill="url(#i243)"/>
+<path d="M-60 160Q-150 60-130-60" fill="none" stroke="url(#i243)" stroke-width="74" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-104 260L-140 430Q-50 460 50 430L44 260Z" fill="url(#i243)"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="front-hand">
+<g transform="translate(440 520) rotate(22) scale(1.05)" >
+<g filter="url(#i226)">
+<path d="M-40 300C-60 120-40-60-10-300" fill="none" stroke="url(#i190)" stroke-width="104" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-100 300C-120 160-100 60-60-40L50-20C70 100 60 200 40 300Z" fill="url(#i190)"/>
+<path d="M-60 160Q-150 60-130-60" fill="none" stroke="url(#i190)" stroke-width="74" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-104 260L-140 430Q-50 460 50 430L44 260Z" fill="url(#i190)"/>
+</g>
+</g>
+</g>
+</g>
+<g id="part-3">
+<g id="motion">
+<path d="M160 200Q100 280 120 380M90 170Q20 280 50 400" fill="none" stroke="#8a94a2" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M850 620Q900 540 880 440M920 660Q990 540 950 410" fill="none" stroke="#8a94a2" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</svg>

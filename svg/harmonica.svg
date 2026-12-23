@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 3 1005 1005" width="1024" height="1024">
+<title>harmonica</title>
+<defs>
+<filter id="i125" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="3"/>
+</filter>
+<linearGradient id="i257" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#f4f6f8"/>
+<stop offset="0.500" stop-color="#cdd3da"/>
+<stop offset="1.000" stop-color="#949ca7"/>
+</linearGradient>
+<filter id="i293" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.92" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#3a424c"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="25.6" result="b2"/>
+<feOffset in="b2" dy="-24.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#3a424c" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i531" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#c8703a"/>
+<stop offset="1.000" stop-color="#7a3410"/>
+</linearGradient>
+<filter id="i532" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#421903"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#421903" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g transform="rotate(-14 500 500)" >
+<g id="body">
+<g filter="url(#i293)">
+<path d="M80 320H920Q960 320 960 360V430Q960 470 920 470H80Q40 470 40 430V360Q40 320 80 320Z" fill="url(#i257)" />
+</g>
+<g filter="url(#i532)">
+<path d="M68 460H932Q940 460 940 468V562Q940 570 932 570H68Q60 570 60 562V468Q60 460 68 460Z" fill="url(#i531)" />
+</g>
+<path d="M108 482H150Q158 482 158 490V538Q158 546 150 546H108Q100 546 100 538V490Q100 482 108 482Z" fill="#1a0c04"/>
+<path d="M190 482H232Q240 482 240 490V538Q240 546 232 546H190Q182 546 182 538V490Q182 482 190 482Z" fill="#1a0c04"/>
+<path d="M272 482H314Q322 482 322 490V538Q322 546 314 546H272Q264 546 264 538V490Q264 482 272 482Z" fill="#1a0c04"/>
+<path d="M354 482H396Q404 482 404 490V538Q404 546 396 546H354Q346 546 346 538V490Q346 482 354 482Z" fill="#1a0c04"/>
+<path d="M436 482H478Q486 482 486 490V538Q486 546 478 546H436Q428 546 428 538V490Q428 482 436 482Z" fill="#1a0c04"/>
+<path d="M518 482H560Q568 482 568 490V538Q568 546 560 546H518Q510 546 510 538V490Q510 482 518 482Z" fill="#1a0c04"/>
+<path d="M600 482H642Q650 482 650 490V538Q650 546 642 546H600Q592 546 592 538V490Q592 482 600 482Z" fill="#1a0c04"/>
+<path d="M682 482H724Q732 482 732 490V538Q732 546 724 546H682Q674 546 674 538V490Q674 482 682 482Z" fill="#1a0c04"/>
+<path d="M764 482H806Q814 482 814 490V538Q814 546 806 546H764Q756 546 756 538V490Q756 482 764 482Z" fill="#1a0c04"/>
+<path d="M846 482H888Q896 482 896 490V538Q896 546 888 546H846Q838 546 838 538V490Q838 482 846 482Z" fill="#1a0c04"/>
+<g filter="url(#i293)">
+<path d="M80 560H920Q960 560 960 600V650Q960 690 920 690H80Q40 690 40 650V600Q40 560 80 560Z" fill="url(#i257)" />
+</g>
+</g>
+<g id="engraving">
+<path d="M200 395H800" fill="none" stroke="#8a929d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+<path d="M104 395A16 16 0 1 1 136 395A16 16 0 1 1 104 395Z" fill="#6b737e"/>
+<path d="M864 395A16 16 0 1 1 896 395A16 16 0 1 1 864 395Z" fill="#6b737e"/>
+</g>
+<path d="M90 348H900" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" filter="url(#i125)"/>
+</g>
+</g>
+</svg>

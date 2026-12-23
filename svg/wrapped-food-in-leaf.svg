@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96 156 808 808" width="1024" height="1024">
+<title>wrapped food in leaf</title>
+<defs>
+<linearGradient id="i1712" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#8ccc5a"/>
+<stop offset="0.500" stop-color="#5aa03a"/>
+<stop offset="1.000" stop-color="#33701e"/>
+</linearGradient>
+<filter id="i1713" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="13.64" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#183c0b"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="35.2" result="b2"/>
+<feOffset in="b2" dy="-33.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#183c0b" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i1714" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="2.48" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#8a6a34"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="6.4" result="b2"/>
+<feOffset in="b2" dy="-6.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#8a6a34" flood-opacity="0.4"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="parcel">
+<g filter="url(#i1713)">
+<path d="M110 380L500 260L890 380L860 720L500 860L140 720Z" fill="url(#i1712)" />
+</g>
+<path d="M140 380L160 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M192 380L209 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M244 380L258 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M296 380L307 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M348 380L356 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M400 380L405 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M452 380L454 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M504 380L503 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M556 380L552 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M608 380L601 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M660 380L650 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M712 380L699 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M764 380L748 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M816 380L797 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M868 380L846 740" fill="none" stroke="#2f6a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M110 380L500 260L890 380L500 490Z" fill="#d0f09a" opacity="0.45"/>
+</g>
+</g>
+<g id="part-2">
+<g id="string">
+<g filter="url(#i1714)">
+<path d="M130 540Q500 660 880 540M500 262V858" fill="none" stroke="#e4c890" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+</g>
+<g id="part-3">
+<g id="knot">
+<g filter="url(#i1714)">
+<path d="M500 610C420 540 380 580 420 620S480 630 500 610C580 540 620 580 580 620S520 630 500 610M490 620L440 700M510 620L560 700" fill="none" stroke="#f0d8a4" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+</g>
+</g>
+</svg>

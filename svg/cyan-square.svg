@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 24 952 952" width="1024" height="1024">
+<title>cyan square</title>
+<defs>
+<linearGradient id="i69" gradientUnits="userSpaceOnUse" x1="0" y1="40" x2="0" y2="600">
+<stop offset="0" stop-color="#05afd8"/>
+<stop offset="1" stop-color="#06b4de"/>
+</linearGradient>
+<linearGradient id="i70" gradientUnits="userSpaceOnUse" x1="0" y1="330" x2="0" y2="720">
+<stop offset="0" stop-color="#fff"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<filter id="i72" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="1.5"/>
+</filter>
+<mask id="i71" maskUnits="userSpaceOnUse" x="-100" y="-100" width="1200" height="1200">
+<g filter="url(#i72)">
+<path d="M76 40H924Q960 40 960 76V924Q960 960 924 960H76Q40 960 40 924V76Q40 40 76 40Z" fill="#fff"/>
+<path d="M76 40H924Q960 40 960 76V924Q960 960 924 960H76Q40 960 40 924V76Q40 40 76 40Z" fill="none" stroke="#000" stroke-width="118" stroke-linejoin="round"/>
+</g>
+</mask>
+<mask id="i73" maskUnits="userSpaceOnUse" x="-100" y="-100" width="1200" height="1200">
+<rect x="-100" y="-100" width="1200" height="1200" fill="url(#i70)"/>
+</mask>
+<filter id="i74" filterUnits="userSpaceOnUse" x="-200" y="-200" width="1400" height="1400" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.68" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.14"/>
+</feComponentTransfer>
+<feFlood flood-color="#0081a0"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="22.400000000000002" result="b2"/>
+<feOffset in="b2" dy="-21.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#0081a0" flood-opacity="0.12"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i75" gradientUnits="userSpaceOnUse" x1="0" y1="120" x2="0" y2="540">
+<stop offset="0" stop-color="#fff" stop-opacity="0.37944"/>
+<stop offset=".45" stop-color="#fff" stop-opacity="0.137"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<g>
+<g filter="url(#i74)">
+<path d="M76 40H924Q960 40 960 76V924Q960 960 924 960H76Q40 960 40 924V76Q40 40 76 40Z" fill="url(#i69)"/>
+<g mask="url(#i71)">
+<g mask="url(#i73)">
+<path d="M76 40H924Q960 40 960 76V924Q960 960 924 960H76Q40 960 40 924V76Q40 40 76 40Z" fill="url(#i69)"/>
+</g>
+</g>
+</g>
+<g mask="url(#i71)">
+<path d="M76 40H924Q960 40 960 76V924Q960 960 924 960H76Q40 960 40 924V76Q40 40 76 40Z" fill="url(#i75)"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="145 172 711 711" width="1024" height="1024">
+<title>earrings</title>
+<defs>
+<filter id="i125" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="3"/>
+</filter>
+<linearGradient id="i196" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#fff0a0"/>
+<stop offset="0.500" stop-color="#f7c52e"/>
+<stop offset="1.000" stop-color="#cf8a0a"/>
+</linearGradient>
+<filter id="i284" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3.7199999999999998" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#6c4600"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.600000000000001" result="b2"/>
+<feOffset in="b2" dy="-9.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#6c4600" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i285" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#6c4600"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#6c4600" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i286" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#6adcff"/>
+<stop offset="0.500" stop-color="#1f8ae8"/>
+<stop offset="1.000" stop-color="#0a48a8"/>
+</linearGradient>
+<filter id="i287" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="6.2" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#002359"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="16.0" result="b2"/>
+<feOffset in="b2" dy="-15.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#002359" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="earring">
+<path d="M290 330C280 150 180 170 200 270" fill="none" stroke="#e0a21a" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#i284)">
+<path d="M290.0 330.0L311.2 368.8L350.0 390.0L311.2 411.2L290.0 450.0L268.8 411.2L230.0 390.0L268.8 368.8Z" fill="url(#i196)" />
+</g>
+<g filter="url(#i285)">
+<path d="M290 430C360 540 420 640 420 740A130 130 0 0 1 160 740C160 640 220 540 290 430Z" fill="url(#i196)" />
+</g>
+<g filter="url(#i287)">
+<path d="M290 520C340 600 376 670 376 740A86 86 0 0 1 204 740C204 670 240 600 290 520Z" fill="url(#i286)" />
+</g>
+<path d="M240 720Q244 660 280 610" fill="none"/>
+<path d="M240 730Q246 670 276 620" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#i125)"/>
+</g>
+</g>
+<g id="part-2">
+<g id="earring-2">
+<path d="M710 330C700 150 600 170 620 270" fill="none" stroke="#e0a21a" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#i284)">
+<path d="M710.0 330.0L731.2 368.8L770.0 390.0L731.2 411.2L710.0 450.0L688.8 411.2L650.0 390.0L688.8 368.8Z" fill="url(#i196)" />
+</g>
+<g filter="url(#i285)">
+<path d="M710 430C780 540 840 640 840 740A130 130 0 0 1 580 740C580 640 640 540 710 430Z" fill="url(#i196)" />
+</g>
+<g filter="url(#i287)">
+<path d="M710 520C760 600 796 670 796 740A86 86 0 0 1 624 740C624 670 660 600 710 520Z" fill="url(#i286)" />
+</g>
+<path d="M660 720Q664 660 700 610" fill="none"/>
+<path d="M660 730Q666 670 696 620" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#i125)"/>
+</g>
+</g>
+</g>
+</svg>

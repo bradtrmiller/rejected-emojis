@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="31 31 939 939" width="1024" height="1024">
+<title>cave</title>
+<defs>
+<clipPath id="i270">
+<path d="M170 50H830Q950 50 950 170V830Q950 950 830 950H170Q50 950 50 830V170Q50 50 170 50Z"/>
+</clipPath>
+<filter id="i520" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="11.16" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.14"/>
+</feComponentTransfer>
+<feFlood flood-color="#261d14"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="28.8" result="b2"/>
+<feOffset in="b2" dy="-27.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#261d14" flood-opacity="0.4"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i521" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#a8947a"/>
+<stop offset="0.500" stop-color="#7a6650"/>
+<stop offset="1.000" stop-color="#4a3a2a"/>
+</linearGradient>
+</defs>
+<g>
+<g id="part-1">
+<g id="sky">
+<g filter="url(#i520)">
+<path d="M170 50H830Q950 50 950 170V830Q950 950 830 950H170Q50 950 50 830V170Q50 50 170 50Z" fill="url(#i521)"/>
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="scene">
+<g clip-path="url(#i270)">
+<path d="M60 0L90 200L120 0Z" fill="#c4b094" opacity="0.35"/>
+<path d="M200 0L230 140L260 0Z" fill="#c4b094" opacity="0.35"/>
+<path d="M720 0L750 160L780 0Z" fill="#c4b094" opacity="0.35"/>
+<path d="M860 0L890 220L920 0Z" fill="#c4b094" opacity="0.35"/>
+<path d="M150 1000C120 620 260 280 500 270S880 620 850 1000Z" fill="#17110a"/>
+<path d="M260 1000C250 700 340 420 500 410S750 700 740 1000Z" fill="#2f2214"/>
+<path d="M330 330L356 450L382 320Z" fill="#8a7458"/>
+<path d="M450 290L476 460L502 280Z" fill="#8a7458"/>
+<path d="M590 300L616 420L642 290Z" fill="#8a7458"/>
+<path d="M260 1000L294 860L328 1000Z" fill="#8a7458"/>
+<path d="M620 1000L654 820L688 1000Z" fill="#8a7458"/>
+<path d="M540 1000L574 900L608 1000Z" fill="#8a7458"/>
+<path d="M0 900Q200 860 300 1000H0ZM1000 880Q820 860 720 1000H1000Z" fill="#6ab04a"/>
+</g>
+</g>
+</g>
+<g id="part-3">
+<g id="edge">
+<path d="M170 50H830Q950 50 950 170V830Q950 950 830 950H170Q50 950 50 830V170Q50 50 170 50Z" fill="none" stroke="#261d14" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+</g>
+</g>
+</g>
+</svg>

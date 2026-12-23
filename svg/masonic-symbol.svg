@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="51 75 898 898" width="1024" height="1024">
+<title>masonic symbol</title>
+<defs>
+<linearGradient id="i291" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#fff0a0"/>
+<stop offset="0.500" stop-color="#f7c52e"/>
+<stop offset="1.000" stop-color="#cf8a0a"/>
+</linearGradient>
+<filter id="i564" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.4399999999999995" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#6c4600"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#6c4600" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i788" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.176" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#7a4a00"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="23.680000000000003" result="b2"/>
+<feOffset in="b2" dy="-22.200000000000003" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#7a4a00" flood-opacity="0.4"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i789" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#fff0a0"/>
+<stop offset="0.500" stop-color="#f0b42a"/>
+<stop offset="1.000" stop-color="#a86a00"/>
+</linearGradient>
+<filter id="i790" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.68" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#543500"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="22.400000000000002" result="b2"/>
+<feOffset in="b2" dy="-21.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#543500" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="square">
+<g filter="url(#i788)">
+<path d="M130 620L500 920L870 620" fill="none" stroke="#f0b42a" stroke-width="74" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="compass">
+<g filter="url(#i790)">
+<path d="M440 200L190 830L230 880L290 830L520 260Z" fill="url(#i789)" />
+</g>
+<g filter="url(#i790)">
+<path d="M560 200L810 830L770 880L710 830L480 260Z" fill="url(#i789)" />
+</g>
+<g filter="url(#i564)">
+<path d="M420 170A80 80 0 1 1 580 170A80 80 0 1 1 420 170Z" fill="url(#i291)" />
+</g>
+</g>
+</g>
+<g id="part-3">
+<g id="letter">
+<path d="M583.33 650.43Q566.38 656.04 543.96 659.38Q521.53 662.73 503.62 662.73Q473.68 662.73 451.33 651.8Q428.97 640.86 416.88 619.94Q404.78 599.02 404.78 570.45Q404.78 524.38 431.09 499.49Q457.41 474.61 506.22 474.61Q518.12 474.61 527.89 475.57Q537.67 476.52 546.14 478.16Q554.62 479.8 577.31 486.23V528.34H565.01L561.73 504.55Q550.93 497.17 537.94 493.07Q524.95 488.96 511.14 488.96Q479.29 488.96 464.73 508.79Q450.17 528.61 450.17 570.18Q450.17 608.87 465.55 628.76Q480.93 648.65 510.05 648.65Q525.91 648.65 540.26 643.87V590.82L516.75 587.27V577.15H601.24V587.27L583.33 590.82Z" fill="#2f62d0"/>
+</g>
+</g>
+</g>
+</svg>

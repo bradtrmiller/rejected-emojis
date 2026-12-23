@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="49 87 902 902" width="1024" height="1024">
+<title>wedding rings</title>
+<defs>
+<filter id="i167" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="4"/>
+</filter>
+<filter id="i635" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.176" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#8a5a04"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="23.680000000000003" result="b2"/>
+<feOffset in="b2" dy="-22.200000000000003" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#8a5a04" flood-opacity="0.4"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i636" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="0.500" stop-color="#a8e4ff"/>
+<stop offset="1.000" stop-color="#5ab4ec"/>
+</linearGradient>
+<filter id="i637" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.06" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#2a7ab0"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="20.8" result="b2"/>
+<feOffset in="b2" dy="-19.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#2a7ab0" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="ring-1">
+<path d="M110 600A230 230 0 1 1 570 600A230 230 0 1 1 110 600Z" fill="none" stroke="#8a5a04" stroke-width="90" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#i635)">
+<path d="M110 600A230 230 0 1 1 570 600A230 230 0 1 1 110 600Z" fill="none" stroke="#f7c52e" stroke-width="74" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M170 480Q230 400 340 380" fill="none" stroke="#fff8d0" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#i167)"/>
+</g>
+</g>
+<g id="part-2">
+<g id="ring-2">
+<path d="M430 600A230 230 0 1 1 890 600A230 230 0 1 1 430 600Z" fill="none" stroke="#8a5a04" stroke-width="90" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#i635)">
+<path d="M430 600A230 230 0 1 1 890 600A230 230 0 1 1 430 600Z" fill="none" stroke="#f7c52e" stroke-width="74" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M490 480Q550 400 660 380" fill="none" stroke="#fff8d0" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#i167)"/>
+</g>
+</g>
+<g id="part-3">
+<g id="diamond">
+<g filter="url(#i637)">
+<path d="M240 200H440L500 270L340 400L180 270Z" fill="url(#i636)" />
+</g>
+<path d="M180 270H500M280 206L300 270L340 390L380 270L400 206" fill="none" stroke="#2a7ab0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+</g>
+</g>
+</g>
+</svg>

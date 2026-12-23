@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="82 82 849 849" width="1024" height="1024">
+<title>rubber band</title>
+<defs>
+<filter id="i125" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="3"/>
+</filter>
+<filter id="i395" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="7.688" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#7a1006"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="19.840000000000003" result="b2"/>
+<feOffset in="b2" dy="-18.6" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#7a1006" flood-opacity="0.4"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="band">
+<g filter="url(#i395)">
+<path d="M200 300C360 60 760 120 860 380S720 900 420 860S60 560 200 300Z" fill="none" stroke="#f0503a" stroke-width="62" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M206 300C366 74 750 130 846 384" fill="none" stroke="#ffb0a0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#i125)"/>
+</g>
+</g>
+</svg>

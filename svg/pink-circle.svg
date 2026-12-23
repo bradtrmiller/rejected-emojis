@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 24 952 952" width="1024" height="1024">
+<title>pink circle</title>
+<defs>
+<filter id="i2" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="5"/>
+</filter>
+<mask id="i58" maskUnits="userSpaceOnUse" x="-100" y="-100" width="1200" height="1200">
+<g filter="url(#i2)">
+<path d="M40 500A460 460 0 1 1 960 500A460 460 0 1 1 40 500Z" fill="#fff"/>
+<path d="M40 500A460 460 0 1 1 960 500A460 460 0 1 1 40 500Z" fill="none" stroke="#000" stroke-width="84" stroke-linejoin="round"/>
+</g>
+</mask>
+<linearGradient id="i64" gradientUnits="userSpaceOnUse" x1="0" y1="60" x2="0" y2="940">
+<stop offset="0" stop-color="#ff78b8"/>
+<stop offset="1" stop-color="#ff4aa0"/>
+</linearGradient>
+<filter id="i65" filterUnits="userSpaceOnUse" x="-200" y="-200" width="1400" height="1400" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="11.16" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.3299999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#e3006b"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="28.8" result="b2"/>
+<feOffset in="b2" dy="-27.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#e3006b" flood-opacity="0.25"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i66" gradientUnits="userSpaceOnUse" x1="0" y1="90" x2="0" y2="500">
+<stop offset="0" stop-color="#fff" stop-opacity="0.49879999999999997"/>
+<stop offset=".45" stop-color="#fff" stop-opacity="0.180"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<g>
+<g filter="url(#i65)">
+<path d="M40 500A460 460 0 1 1 960 500A460 460 0 1 1 40 500Z" fill="url(#i64)"/>
+<path d="M40 500A460 460 0 1 1 960 500A460 460 0 1 1 40 500Z" fill="#000" opacity=".14"/>
+<g mask="url(#i58)">
+<path d="M40 500A460 460 0 1 1 960 500A460 460 0 1 1 40 500Z" fill="url(#i64)"/>
+</g>
+</g>
+<g mask="url(#i58)">
+<path d="M40 500A460 460 0 1 1 960 500A460 460 0 1 1 40 500Z" fill="url(#i66)"/>
+</g>
+</g>
+</svg>

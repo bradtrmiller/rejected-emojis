@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 -50 997 997" width="1024" height="1024">
+<title>bird footprints</title>
+<defs>
+<linearGradient id="i359" gradientUnits="userSpaceOnUse" x1="0" y1="-160" x2="0" y2="120">
+<stop offset="0" stop-color="#8d6c53"/>
+<stop offset="1" stop-color="#5a4535"/>
+</linearGradient>
+<filter id="i360" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="5.58" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#35271d"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="14.4" result="b2"/>
+<feOffset in="b2" dy="-13.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#35271d" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="prints">
+<g transform="translate(280 780) rotate(14) scale(1.1)" >
+<g filter="url(#i360)">
+<path d="M0 120V-10" fill="none" stroke="url(#i359)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L-90-110" fill="none" stroke="url(#i359)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0V-150" fill="none" stroke="url(#i359)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L90-110" fill="none" stroke="url(#i359)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(640 560) rotate(4) scale(1.1)" >
+<g filter="url(#i360)">
+<path d="M0 120V-10" fill="none" stroke="url(#i359)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L-90-110" fill="none" stroke="url(#i359)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0V-150" fill="none" stroke="url(#i359)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L90-110" fill="none" stroke="url(#i359)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(330 340) rotate(14) scale(1.1)" >
+<g filter="url(#i360)">
+<path d="M0 120V-10" fill="none" stroke="url(#i359)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L-90-110" fill="none" stroke="url(#i359)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0V-150" fill="none" stroke="url(#i359)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L90-110" fill="none" stroke="url(#i359)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(700 150) rotate(4) scale(1.1)" >
+<g filter="url(#i360)">
+<path d="M0 120V-10" fill="none" stroke="url(#i359)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L-90-110" fill="none" stroke="url(#i359)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0V-150" fill="none" stroke="url(#i359)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0L90-110" fill="none" stroke="url(#i359)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 -4 981 981" width="1024" height="1024">
+<title>nine pointed star</title>
+<defs>
+<linearGradient id="i465" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#fff0a0"/>
+<stop offset="0.500" stop-color="#f7c52e"/>
+<stop offset="1.000" stop-color="#cf8a0a"/>
+</linearGradient>
+<filter id="i466" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="13.64" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#8a5400"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="35.2" result="b2"/>
+<feOffset in="b2" dy="-33.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#8a5400" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i467" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="34"/>
+</filter>
+</defs>
+<g>
+<g id="star">
+<g filter="url(#i466)">
+<path d="M500.0 20.0L601.8 220.3L808.5 132.3L757.7 351.2L972.7 416.6L793.1 551.7L915.7 740.0L691.3 728.0L664.2 951.1L500.0 797.6L335.8 951.1L308.7 728.0L84.3 740.0L206.9 551.7L27.3 416.6L242.3 351.2L191.5 132.3L398.2 220.3Z" fill="url(#i465)" />
+</g>
+<path d="M500.0 20.0L601.9 220.0L500.0 500.0Z" fill="#8a5400" opacity="0.18"/>
+<path d="M808.5 132.3L758.1 351.0L500.0 500.0Z" fill="#8a5400" opacity="0.18"/>
+<path d="M972.7 416.6L793.5 551.7L500.0 500.0Z" fill="#8a5400" opacity="0.18"/>
+<path d="M915.7 740.0L691.6 728.3L500.0 500.0Z" fill="#8a5400" opacity="0.18"/>
+<path d="M664.2 951.1L500.0 798.0L500.0 500.0Z" fill="#8a5400" opacity="0.18"/>
+<path d="M335.8 951.1L308.4 728.3L500.0 500.0Z" fill="#8a5400" opacity="0.18"/>
+<path d="M84.3 740.0L206.5 551.7L500.0 500.0Z" fill="#8a5400" opacity="0.18"/>
+<path d="M27.3 416.6L241.9 351.0L500.0 500.0Z" fill="#8a5400" opacity="0.18"/>
+<path d="M191.5 132.3L398.1 220.0L500.0 500.0Z" fill="#8a5400" opacity="0.18"/>
+<path d="M350 500A150 150 0 1 1 650 500A150 150 0 1 1 350 500Z" fill="#fff6c8" opacity="0.5" filter="url(#i467)"/>
+</g>
+</g>
+</svg>

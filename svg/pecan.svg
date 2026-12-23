@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 75 863 863" width="1024" height="1024">
+<title>pecan</title>
+<defs>
+<filter id="i2" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="5"/>
+</filter>
+<filter id="i91" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="2"/>
+</filter>
+<linearGradient id="i274" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#d8924a"/>
+<stop offset="0.500" stop-color="#a05a1e"/>
+<stop offset="1.000" stop-color="#64330a"/>
+</linearGradient>
+<filter id="i275" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.92" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#361901"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="25.6" result="b2"/>
+<feOffset in="b2" dy="-24.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#361901" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="nuts">
+<g transform="translate(330 400) rotate(-28) scale(1.35)" >
+<g filter="url(#i275)">
+<path d="M0-230C120-230 170-90 150 40C140 160 70 230 0 230S-140 160-150 40C-170-90-120-230 0-230Z" fill="url(#i274)" />
+</g>
+<path d="M0-200C-30-100 30 0 0 200M-60-180C-110-100-50-40-90 20S-70 120-60 180M60-180C110-100 50-40 90 20S70 120 60 180" fill="none" stroke="#5a2c08" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" filter="url(#i91)"/>
+<path d="M-90-130Q-110-60-100 0" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.45" filter="url(#i2)"/>
+</g>
+<g transform="translate(670 600) rotate(24) scale(1.4)" >
+<g filter="url(#i275)">
+<path d="M0-230C120-230 170-90 150 40C140 160 70 230 0 230S-140 160-150 40C-170-90-120-230 0-230Z" fill="url(#i274)" />
+</g>
+<path d="M0-200C-30-100 30 0 0 200M-60-180C-110-100-50-40-90 20S-70 120-60 180M60-180C110-100 50-40 90 20S70 120 60 180" fill="none" stroke="#5a2c08" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" filter="url(#i91)"/>
+<path d="M-90-130Q-110-60-100 0" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.45" filter="url(#i2)"/>
+</g>
+</g>
+</g>
+</svg>

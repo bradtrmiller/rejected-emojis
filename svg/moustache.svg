@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 74 952 952" width="1024" height="1024">
+<title>moustache</title>
+<defs>
+<filter id="i91" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="2"/>
+</filter>
+<linearGradient id="i816" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#7a4a2a"/>
+<stop offset="0.500" stop-color="#4a2810"/>
+<stop offset="1.000" stop-color="#240f04"/>
+</linearGradient>
+<filter id="i817" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="13.64" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#130701"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="35.2" result="b2"/>
+<feOffset in="b2" dy="-33.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#130701" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="moustache">
+<g filter="url(#i817)">
+<path d="M500 430C430 340 280 350 230 470C190 560 110 590 40 520C40 680 180 760 320 720C420 690 470 620 500 560C530 620 580 690 680 720C820 760 960 680 960 520C890 590 810 560 770 470C720 350 570 340 500 430Z" fill="url(#i816)" />
+</g>
+<path d="M460 470Q380 420 310 470Q260 600 130 640" fill="none" stroke="#b07a4a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" filter="url(#i91)"/>
+<path d="M540 470Q620 420 690 470Q740 600 870 640" fill="none" stroke="#b07a4a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" filter="url(#i91)"/>
+<path d="M470 520Q400 620 290 660" fill="none" stroke="#b07a4a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" filter="url(#i91)"/>
+<path d="M530 520Q600 620 710 660" fill="none" stroke="#b07a4a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" filter="url(#i91)"/>
+</g>
+</g>
+</svg>

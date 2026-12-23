@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="144 115 876 876" width="1024" height="1024">
+<title>half heart hands</title>
+<defs>
+<linearGradient id="i251" gradientUnits="userSpaceOnUse" x1="0" y1="140" x2="0" y2="980">
+<stop offset="0" stop-color="#ffd146"/>
+<stop offset="1" stop-color="#febe00"/>
+</linearGradient>
+<filter id="i252" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="10.54" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#a86400"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="27.200000000000003" result="b2"/>
+<feOffset in="b2" dy="-25.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#a86400" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="hand">
+<g transform="translate(180 0)" >
+<g filter="url(#i252)">
+<path d="M250 470C250 300 330 180 430 180Q480 190 494 280" fill="none" stroke="url(#i251)" stroke-width="100" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260 560C330 660 420 700 494 780" fill="none" stroke="url(#i251)" stroke-width="104" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200 440Q140 560 200 680L90 940Q190 1000 300 960L380 720C330 640 300 600 300 460Z" fill="url(#i251)"/>
+</g>
+<path d="M330 300Q300 380 300 460" fill="none" stroke="#a86400" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="other-half">
+<path d="M680 280C710 190 790 160 850 230C930 340 820 560 690 770" fill="none" stroke="#f0283e" stroke-width="34" stroke-linecap="round" stroke-dasharray="4 58"/>
+</g>
+</g>
+</g>
+</svg>

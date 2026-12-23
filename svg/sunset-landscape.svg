@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 24 952 952" width="1024" height="1024">
+<title>sunset landscape</title>
+<defs>
+<filter id="i449" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="30"/>
+</filter>
+<linearGradient id="i491" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#5a2a8a"/>
+<stop offset="0.500" stop-color="#ff6a4a"/>
+<stop offset="1.000" stop-color="#ffc04a"/>
+</linearGradient>
+<filter id="i492" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.68" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#a46b00"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="22.400000000000002" result="b2"/>
+<feOffset in="b2" dy="-21.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#a46b00" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i493" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#fff6b0"/>
+<stop offset="1.000" stop-color="#ff9a2a"/>
+</linearGradient>
+<linearGradient id="i494" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ff8a4a"/>
+<stop offset="1.000" stop-color="#8a2a6a"/>
+</linearGradient>
+<clipPath id="i495">
+<path d="M150 90H850Q960 90 960 200V800Q960 910 850 910H150Q40 910 40 800V200Q40 90 150 90Z"/>
+</clipPath>
+</defs>
+<g>
+<g id="part-1">
+<g id="frame">
+<g filter="url(#i492)">
+<path d="M150 90H850Q960 90 960 200V800Q960 910 850 910H150Q40 910 40 800V200Q40 90 150 90Z" fill="url(#i491)" />
+</g>
+</g>
+</g>
+<g id="part-2">
+<g clip-path="url(#i495)">
+<g id="sun">
+<path d="M260 560A240 240 0 1 1 740 560A240 240 0 1 1 260 560Z" fill="#fff0a0" opacity="0.4" filter="url(#i449)"/>
+<path d="M330 560A170 170 0 1 1 670 560A170 170 0 1 1 330 560Z" fill="url(#i493)"/>
+</g>
+<g id="hills">
+<path d="M0 620L240 420L420 580L600 460L820 620L1000 500V1000H0Z" fill="#8a2a6a"/>
+<path d="M0 700Q300 580 560 680T1000 640V1000H0Z" fill="#4f1a54"/>
+</g>
+<g id="water">
+<path d="M0 760H1000V1000H0Z" fill="url(#i494)"/>
+<path d="M350 790H650" fill="none" stroke="#fff0a0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<path d="M390 824H610" fill="none" stroke="#fff0a0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<path d="M430 858H570" fill="none" stroke="#fff0a0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<path d="M464 886H536" fill="none" stroke="#fff0a0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+</g>
+<g id="birds">
+<path d="M220 260Q250 230 270 260Q290 230 320 260M360 200Q380 180 394 200Q410 180 430 200" fill="none" stroke="#2a0a3a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 51 972 972" width="1024" height="1024">
+<title>oyster mushroom</title>
+<defs>
+<filter id="i114" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="6"/>
+</filter>
+<linearGradient id="i1450" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
+<stop offset="0" stop-color="#f5ecdb"/>
+<stop offset="1" stop-color="#eddbbb"/>
+</linearGradient>
+<filter id="i1451" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.68" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#a08c68"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="22.400000000000002" result="b2"/>
+<feOffset in="b2" dy="-21.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#a08c68" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i1452" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#e4d8ca"/>
+<stop offset="0.500" stop-color="#bca896"/>
+<stop offset="1.000" stop-color="#8a7462"/>
+</linearGradient>
+<filter id="i1453" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.92" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#473a2f"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="25.6" result="b2"/>
+<feOffset in="b2" dy="-24.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#473a2f" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="stems">
+<g filter="url(#i1451)">
+<path d="M420 960C430 780 330 620 250 520H420C470 640 480 700 500 740C520 700 540 640 590 520H760C660 640 580 780 590 960Z" fill="url(#i1450)"/>
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="cap-1">
+<g filter="url(#i1453)">
+<path d="M290 260C290 65 710 65 710 260C647 325 353 325 290 260Z" fill="url(#i1452)" />
+</g>
+<path d="M310 264C374 317 626 317 690 264C626 278 374 278 310 264Z" fill="#fbf4e8"/>
+<path d="M374 182Q458 136 542 136" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.45" filter="url(#i114)"/>
+</g>
+</g>
+<g id="part-3">
+<g id="cap-2">
+<g filter="url(#i1453)">
+<path d="M30 420C30 210 450 210 450 420C387 490 93 490 30 420Z" fill="url(#i1452)" />
+</g>
+<path d="M50 424C114 482 366 482 430 424C366 440 114 440 50 424Z" fill="#fbf4e8"/>
+<path d="M114 336Q198 287 282 287" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.45" filter="url(#i114)"/>
+</g>
+</g>
+<g id="part-4">
+<g id="cap-3">
+<g filter="url(#i1453)">
+<path d="M550 420C550 210 970 210 970 420C907 490 613 490 550 420Z" fill="url(#i1452)" />
+</g>
+<path d="M570 424C634 482 886 482 950 424C886 440 634 440 570 424Z" fill="#fbf4e8"/>
+<path d="M634 336Q718 287 802 287" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.45" filter="url(#i114)"/>
+</g>
+</g>
+<g id="part-5">
+<g id="cap-4">
+<g filter="url(#i1453)">
+<path d="M270 560C270 335 730 335 730 560C661 635 339 635 270 560Z" fill="url(#i1452)" />
+</g>
+<path d="M290 564C362 626 638 626 710 564C638 581 362 581 290 564Z" fill="#fbf4e8"/>
+<path d="M362 470Q454 418 546 418" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.45" filter="url(#i114)"/>
+</g>
+</g>
+</g>
+</svg>

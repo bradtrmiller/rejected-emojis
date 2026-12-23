@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 35 931 931" width="1024" height="1024">
+<title>bitcoin</title>
+<defs>
+<linearGradient id="i425" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffc04a"/>
+<stop offset="0.500" stop-color="#f7931a"/>
+<stop offset="1.000" stop-color="#c86a04"/>
+</linearGradient>
+<filter id="i426" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="16.12" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#663500"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="41.6" result="b2"/>
+<feOffset in="b2" dy="-39.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#663500" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="coin">
+<g filter="url(#i426)">
+<path d="M50 500A450 450 0 1 1 950 500A450 450 0 1 1 50 500Z" fill="url(#i425)" />
+</g>
+<path d="M130 500A370 370 0 1 1 870 500A370 370 0 1 1 130 500Z" fill="none" stroke="#b76001" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+</g>
+</g>
+<g id="part-2">
+<g id="symbol">
+<g id="b">
+<g transform="rotate(12 500 500)" >
+<path d="M420 280H540A105 105 0 0 1 540 490H420M420 490H570A115 115 0 0 1 570 720H420M430 280V720M370 280H430M370 720H430M460 280V210M540 280V210M460 720V790M540 720V790" fill="none" stroke="#ffffff" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>

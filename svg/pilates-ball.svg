@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="39 39 923 923" width="1024" height="1024">
+<title>pilates ball</title>
+<defs>
+<filter id="i91" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="2"/>
+</filter>
+<linearGradient id="i1047" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#8ac8ff"/>
+<stop offset="0.500" stop-color="#3a8af0"/>
+<stop offset="1.000" stop-color="#1048b0"/>
+</linearGradient>
+<filter id="i1048" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="17.36" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#01225f"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="44.800000000000004" result="b2"/>
+<feOffset in="b2" dy="-42.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#01225f" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i1049" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="24"/>
+</filter>
+</defs>
+<g>
+<g id="ball">
+<g filter="url(#i1048)">
+<path d="M60 500A440 440 0 1 1 940 500A440 440 0 1 1 60 500Z" fill="url(#i1047)" />
+</g>
+<path d="M140 260Q500 330 860 260" fill="none" stroke="#1048b0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" filter="url(#i91)"/>
+<path d="M80 380Q500 470 920 380" fill="none" stroke="#1048b0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" filter="url(#i91)"/>
+<path d="M62 500Q500 610 938 500" fill="none" stroke="#1048b0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" filter="url(#i91)"/>
+<path d="M80 620Q500 740 920 620" fill="none" stroke="#1048b0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" filter="url(#i91)"/>
+<path d="M136 740Q500 860 864 740" fill="none" stroke="#1048b0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" filter="url(#i91)"/>
+<path d="M240 250A130 80 0 1 1 500 250A130 80 0 1 1 240 250Z" fill="#ffffff" opacity="0.6" filter="url(#i1049)"/>
+</g>
+</g>
+</svg>

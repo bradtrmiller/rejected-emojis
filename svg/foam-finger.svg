@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="31 28 948 948" width="1024" height="1024">
+<title>foam finger</title>
+<defs>
+<filter id="i91" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="2"/>
+</filter>
+<filter id="i114" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="6"/>
+</filter>
+<linearGradient id="i582" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ff6a5a"/>
+<stop offset="0.500" stop-color="#e0202a"/>
+<stop offset="1.000" stop-color="#94060f"/>
+</linearGradient>
+<filter id="i583" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="16.12" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#4d0005"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="41.6" result="b2"/>
+<feOffset in="b2" dy="-39.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#4d0005" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="hand">
+<g filter="url(#i583)">
+<path d="M400 480V120C400 20 560 20 560 120V400C620 370 700 380 720 440C790 440 830 500 820 560C860 620 850 700 800 740L760 960H320L280 780C200 720 150 620 170 540C190 480 260 480 290 530L320 580C340 520 360 490 400 480Z" fill="url(#i582)" />
+</g>
+<path d="M560 420V560M720 450Q700 520 710 580M816 570Q780 620 780 660" fill="none" stroke="#80040c" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" filter="url(#i91)"/>
+</g>
+</g>
+<g id="part-2">
+<g id="text">
+<path d="M514.17 703.19 506.42 740.48H530.57V757.21H502.94L493.73 800H476.21L485.2 757.21H450.72L441.73 800H424.55L433.42 757.21H416.02V740.48H437.13L444.99 703.19H421.74V686.57H448.47L457.91 643.33H475.09L465.88 686.57H500.36L509.79 643.33H527.31L517.88 686.57H536.29V703.19ZM462.51 703.19 454.42 740.48H489.13L496.99 703.19ZM554.49 800V776.53H593.68V668.6L555.72 692.3V667.48L595.37 641.76H625.24V776.53H661.51V800Z" fill="#ffffff"/>
+</g>
+</g>
+<g id="part-3">
+<path d="M436 130V420" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" filter="url(#i114)"/>
+</g>
+</g>
+</svg>

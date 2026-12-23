@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="25 26 943 943" width="1024" height="1024">
+<title>talking hand gesture</title>
+<defs>
+<linearGradient id="i207" gradientUnits="userSpaceOnUse" x1="0" y1="-170" x2="0" y2="210">
+<stop offset="0" stop-color="#ffd044"/>
+<stop offset="1" stop-color="#ffbf02"/>
+</linearGradient>
+<filter id="i208" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.3" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#a86400"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="24.0" result="b2"/>
+<feOffset in="b2" dy="-22.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#a86400" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="hand">
+<g transform="translate(490 540) rotate(0) scale(1.02)" >
+<g filter="url(#i208)">
+<path d="M20-60Q200-150 360-110" fill="none" stroke="url(#i207)" stroke-width="104" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20-20Q200-70 366-44" fill="none" stroke="url(#i207)" stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 90Q190 170 340 90" fill="none" stroke="url(#i207)" stroke-width="110" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80-120C-20-150-120-120-190-60L-430-40Q-450 60-430 170L-190 180C-80 220 20 200 90 140Q50 60 80-120Z" fill="url(#i207)"/>
+</g>
+<path d="M60 30Q200 40 300 26" fill="none" stroke="#a86400" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M100-62Q230-100 350-78" fill="none" stroke="#a86400" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="sound">
+<path d="M880 330Q930 380 936 440M800 260Q830 280 850 300M900 700Q930 660 940 610" fill="none" stroke="#8a94a2" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</svg>

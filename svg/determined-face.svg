@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 35 931 931" width="1024" height="1024">
+<title>determined face</title>
+<defs>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fffde4"/>
+<stop offset="0.1" stop-color="#fffbb8"/>
+<stop offset="0.28" stop-color="#fff770"/>
+<stop offset="0.47" stop-color="#ffe634"/>
+<stop offset="0.6" stop-color="#ffd733"/>
+<stop offset="0.76" stop-color="#ffc036"/>
+<stop offset="0.89" stop-color="#fdac1b"/>
+<stop offset="1" stop-color="#ee9a0e"/>
+</linearGradient>
+<radialGradient id="f_r" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.86" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.925" stop-color="#ef8300" stop-opacity="0.34"/>
+<stop offset="0.965" stop-color="#ef8300" stop-opacity="0.86"/>
+<stop offset="1" stop-color="#ef8300" stop-opacity="1"/>
+</radialGradient>
+<radialGradient id="f_g" cx="0.5" cy="0.28" r="0.73">
+<stop offset="0" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.6" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.76" stop-color="#ef8300" stop-opacity="0.26"/>
+<stop offset="0.97" stop-color="#ef8300" stop-opacity="0.62"/>
+<stop offset="1" stop-color="#ef8300" stop-opacity="0.7"/>
+</radialGradient>
+<radialGradient id="f_l" cx="0.5" cy="0.38" r="0.63">
+<stop offset="0" stop-color="#a94f00" stop-opacity="0"/>
+<stop offset="0.82" stop-color="#a94f00" stop-opacity="0"/>
+<stop offset="0.93" stop-color="#a94f00" stop-opacity="0.26"/>
+<stop offset="1" stop-color="#a94f00" stop-opacity="0.82"/>
+</radialGradient>
+<filter id="en" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9" result="b"/>
+<feOffset in="b" dy="11.25" result="o"/>
+<feComposite in="SourceAlpha" in2="o" operator="out" result="s"/>
+<feComponentTransfer in="s" result="s1">
+<feFuncA type="linear" slope="1.5"/>
+</feComponentTransfer>
+<feFlood flood-color="#4c1f00"/>
+<feComposite in2="s1" operator="in" result="top"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="6.3" result="c"/>
+<feComposite in="SourceAlpha" in2="c" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.25"/>
+</feComponentTransfer>
+<feFlood flood-color="#4c1f00"/>
+<feComposite in2="e1" operator="in" result="rim"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="4" result="l"/>
+<feOffset in="l" dy="8" result="l1"/>
+<feFlood flood-color="#fff45c" flood-opacity="0.85"/>
+<feComposite in2="l1" operator="in" result="lip"/>
+<feMerge>
+<feMergeNode in="lip"/>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="top"/>
+<feMergeNode in="rim"/>
+</feMerge>
+</filter>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff" stop-opacity="0.92"/>
+<stop offset="0.55" stop-color="#fff" stop-opacity="0.25"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<filter id="b34" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="34"/>
+</filter>
+<clipPath id="fc">
+<circle cx="500" cy="500" r="450"/>
+</clipPath>
+</defs>
+<g transform="translate(0 0) scale(1)">
+<g id="head">
+<circle cx="500" cy="500" r="450" fill="url(#f)"/>
+<g clip-path="url(#fc)">
+<ellipse cx="500" cy="262" rx="330" ry="190" fill="url(#sheen)" opacity=".45" filter="url(#b34)"/>
+</g>
+<circle cx="500" cy="500" r="450" fill="url(#f_g)"/>
+<circle cx="500" cy="500" r="450" fill="url(#f_r)"/>
+<circle cx="500" cy="500" r="450" fill="url(#f_l)"/>
+</g>
+<g id="eyes">
+<g fill="#a66707" filter="url(#en)">
+<ellipse cx="355" cy="450" rx="50" ry="80"/>
+</g>
+<g fill="#a66707" filter="url(#en)">
+<ellipse cx="645" cy="450" rx="50" ry="80"/>
+</g>
+</g>
+<g id="eyebrows">
+<g fill="#a66707" filter="url(#en)">
+<path d="M194.8 304.9L200.4 304.1L205.9 303.6L211.3 303.3L216.6 303.1L221.9 303.1L227.2 303.2L232.4 303.5L237.5 304.0L242.6 304.6L247.7 305.3L252.7 306.2L257.7 307.2L262.6 308.3L267.5 309.6L272.4 310.9L277.3 312.4L282.1 314.0L287.0 315.7L291.8 317.5L296.7 319.4L301.6 321.3L306.6 323.4L311.5 325.6L316.5 328.0L321.5 330.6L326.6 333.3L331.6 336.3L336.6 339.5L341.7 342.9L346.8 346.5L351.8 350.4L356.9 354.5L362.0 358.8L367.0 363.5L372.0 368.3L377.0 373.5L382.0 378.9L386.9 384.7L391.7 390.7L396.6 397.1A11.6 11.6 0 0 0 416.6 385.5L416.6 385.5L413.1 377.7L409.4 370.0L405.5 362.6L401.4 355.4L397.1 348.4L392.6 341.7L388.0 335.3L383.1 329.1L378.1 323.1L372.9 317.4L367.6 312.0L362.1 306.9L356.4 302.0L350.6 297.4L344.7 293.1L338.6 289.2L332.5 285.5L326.2 282.1L319.8 279.0L313.3 276.3L306.8 274.0L300.1 272.1L293.4 270.6L286.8 269.4L280.1 268.6L273.4 268.1L266.7 267.9L260.2 268.1L253.6 268.6L247.2 269.4L240.8 270.5L234.6 271.9L228.5 273.6L222.5 275.6L216.6 277.8L210.9 280.4L205.4 283.2L200.0 286.2L194.9 289.5L190.0 292.9A6.5 6.5 0 0 0 194.8 304.9Z"/>
+<path d="M603.4 397.1L608.3 390.7L613.1 384.7L618.0 378.9L623.0 373.5L628.0 368.3L633.0 363.5L638.0 358.8L643.1 354.5L648.2 350.4L653.2 346.5L658.3 342.9L663.4 339.5L668.4 336.3L673.4 333.3L678.5 330.6L683.5 328.0L688.5 325.6L693.4 323.4L698.4 321.3L703.3 319.4L708.2 317.5L713.0 315.7L717.9 314.0L722.7 312.4L727.6 310.9L732.5 309.6L737.4 308.3L742.3 307.2L747.3 306.2L752.3 305.3L757.4 304.6L762.5 304.0L767.6 303.5L772.8 303.2L778.1 303.1L783.4 303.1L788.7 303.3L794.1 303.6L799.6 304.1L805.2 304.9A6.5 6.5 0 0 0 810.0 292.9L810.0 292.9L805.1 289.5L800.0 286.2L794.6 283.2L789.1 280.4L783.4 277.8L777.5 275.6L771.5 273.6L765.4 271.9L759.2 270.5L752.8 269.4L746.4 268.6L739.8 268.1L733.3 267.9L726.6 268.1L719.9 268.6L713.2 269.4L706.6 270.6L699.9 272.1L693.2 274.0L686.7 276.3L680.2 279.0L673.8 282.1L667.5 285.5L661.4 289.2L655.3 293.1L649.4 297.4L643.6 302.0L637.9 306.9L632.4 312.0L627.1 317.4L621.9 323.1L616.9 329.1L612.0 335.3L607.4 341.7L602.9 348.4L598.6 355.4L594.5 362.6L590.6 370.0L586.9 377.7L583.4 385.5A11.6 11.6 0 0 0 603.4 397.1Z"/>
+</g>
+</g>
+<g id="mouth">
+<g fill="#a66707" filter="url(#en)">
+<rect x="325" y="675.0" width="350" height="50" rx="25.0"/>
+</g>
+</g>
+</g>
+</svg>

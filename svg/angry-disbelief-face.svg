@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 35 931 931" width="1024" height="1024">
+<title>angry disbelief face</title>
+<defs>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fffde4"/>
+<stop offset="0.1" stop-color="#fffbb8"/>
+<stop offset="0.28" stop-color="#fff770"/>
+<stop offset="0.47" stop-color="#ffe634"/>
+<stop offset="0.6" stop-color="#ffd733"/>
+<stop offset="0.76" stop-color="#ffc036"/>
+<stop offset="0.89" stop-color="#fdac1b"/>
+<stop offset="1" stop-color="#ee9a0e"/>
+</linearGradient>
+<radialGradient id="f_r" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.86" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.925" stop-color="#ef8300" stop-opacity="0.34"/>
+<stop offset="0.965" stop-color="#ef8300" stop-opacity="0.86"/>
+<stop offset="1" stop-color="#ef8300" stop-opacity="1"/>
+</radialGradient>
+<radialGradient id="f_g" cx="0.5" cy="0.28" r="0.73">
+<stop offset="0" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.6" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.76" stop-color="#ef8300" stop-opacity="0.26"/>
+<stop offset="0.97" stop-color="#ef8300" stop-opacity="0.62"/>
+<stop offset="1" stop-color="#ef8300" stop-opacity="0.7"/>
+</radialGradient>
+<radialGradient id="f_l" cx="0.5" cy="0.38" r="0.63">
+<stop offset="0" stop-color="#a94f00" stop-opacity="0"/>
+<stop offset="0.82" stop-color="#a94f00" stop-opacity="0"/>
+<stop offset="0.93" stop-color="#a94f00" stop-opacity="0.26"/>
+<stop offset="1" stop-color="#a94f00" stop-opacity="0.82"/>
+</radialGradient>
+<filter id="en" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9" result="b"/>
+<feOffset in="b" dy="11.25" result="o"/>
+<feComposite in="SourceAlpha" in2="o" operator="out" result="s"/>
+<feComponentTransfer in="s" result="s1">
+<feFuncA type="linear" slope="1.5"/>
+</feComponentTransfer>
+<feFlood flood-color="#4c1f00"/>
+<feComposite in2="s1" operator="in" result="top"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="6.3" result="c"/>
+<feComposite in="SourceAlpha" in2="c" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.25"/>
+</feComponentTransfer>
+<feFlood flood-color="#4c1f00"/>
+<feComposite in2="e1" operator="in" result="rim"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="4" result="l"/>
+<feOffset in="l" dy="8" result="l1"/>
+<feFlood flood-color="#fff45c" flood-opacity="0.85"/>
+<feComposite in2="l1" operator="in" result="lip"/>
+<feMerge>
+<feMergeNode in="lip"/>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="top"/>
+<feMergeNode in="rim"/>
+</feMerge>
+</filter>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff" stop-opacity="0.92"/>
+<stop offset="0.55" stop-color="#fff" stop-opacity="0.25"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="te" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#dfe1e6"/>
+<stop offset="0.3" stop-color="#ffffff"/>
+<stop offset="1" stop-color="#e6e8ec"/>
+</linearGradient>
+<radialGradient id="ew" cx="0.5" cy="0.53" r="0.52">
+<stop offset="0" stop-color="#fdfdfd"/>
+<stop offset="0.62" stop-color="#f1f1f2"/>
+<stop offset="0.86" stop-color="#dedfe0"/>
+<stop offset="0.95" stop-color="#bcbdc0"/>
+<stop offset="1" stop-color="#8a8a8c"/>
+</radialGradient>
+<radialGradient id="pu" cx="0.5" cy="0.8" r="0.6">
+<stop offset="0" stop-color="#3a3a3d"/>
+<stop offset="0.5" stop-color="#101012"/>
+<stop offset="1" stop-color="#000"/>
+</radialGradient>
+<filter id="b4">
+<feGaussianBlur stdDeviation="4"/>
+</filter>
+<filter id="b8" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="8"/>
+</filter>
+<filter id="b34" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="34"/>
+</filter>
+<clipPath id="fc">
+<circle cx="500" cy="500" r="450"/>
+</clipPath>
+</defs>
+<g transform="translate(0 0) scale(1)">
+<g id="head">
+<circle cx="500" cy="500" r="450" fill="url(#f)"/>
+<g clip-path="url(#fc)">
+<ellipse cx="500" cy="262" rx="330" ry="190" fill="url(#sheen)" opacity=".45" filter="url(#b34)"/>
+</g>
+<circle cx="500" cy="500" r="450" fill="url(#f_g)"/>
+<circle cx="500" cy="500" r="450" fill="url(#f_r)"/>
+<circle cx="500" cy="500" r="450" fill="url(#f_l)"/>
+</g>
+<g id="eyes">
+<circle cx="315" cy="440" r="140.48" fill="#a65d00" opacity=".55" filter="url(#b4)"/>
+<circle cx="315" cy="449" r="137.48" fill="#fff36a" opacity=".6"  filter="url(#b4)"/>
+<circle cx="315" cy="440" r="133.48" fill="url(#ew)"/>
+<ellipse cx="315" cy="357.2424" rx="93.43599999999999" ry="34.7048" fill="#77787c" opacity=".16" filter="url(#b8)"/>
+<circle cx="315.0" cy="440.0" r="52.64" fill="url(#pu)"/>
+<circle cx="324.4752" cy="433.6832" r="14.212800000000001" fill="#fff"/>
+<circle cx="685" cy="440" r="140.48" fill="#a65d00" opacity=".55" filter="url(#b4)"/>
+<circle cx="685" cy="449" r="137.48" fill="#fff36a" opacity=".6"  filter="url(#b4)"/>
+<circle cx="685" cy="440" r="133.48" fill="url(#ew)"/>
+<ellipse cx="685" cy="357.2424" rx="93.43599999999999" ry="34.7048" fill="#77787c" opacity=".16" filter="url(#b8)"/>
+<circle cx="685.0" cy="440.0" r="52.64" fill="url(#pu)"/>
+<circle cx="694.4752" cy="433.6832" r="14.212800000000001" fill="#fff"/>
+</g>
+<g id="eyebrows">
+<g fill="#a66707" filter="url(#en)">
+<path d="M194.8 244.9L200.4 244.1L205.9 243.6L211.3 243.3L216.6 243.1L221.9 243.1L227.2 243.2L232.4 243.5L237.5 244.0L242.6 244.6L247.7 245.3L252.7 246.2L257.7 247.2L262.6 248.3L267.5 249.6L272.4 250.9L277.3 252.4L282.1 254.0L287.0 255.7L291.8 257.5L296.7 259.4L301.6 261.3L306.6 263.4L311.5 265.6L316.5 268.0L321.5 270.6L326.6 273.3L331.6 276.3L336.6 279.5L341.7 282.9L346.8 286.5L351.8 290.4L356.9 294.5L362.0 298.8L367.0 303.5L372.0 308.3L377.0 313.5L382.0 318.9L386.9 324.7L391.7 330.7L396.6 337.1A11.6 11.6 0 0 0 416.6 325.5L416.6 325.5L413.1 317.7L409.4 310.0L405.5 302.6L401.4 295.4L397.1 288.4L392.6 281.7L388.0 275.3L383.1 269.1L378.1 263.1L372.9 257.4L367.6 252.0L362.1 246.9L356.4 242.0L350.6 237.4L344.7 233.1L338.6 229.2L332.5 225.5L326.2 222.1L319.8 219.0L313.3 216.3L306.8 214.0L300.1 212.1L293.4 210.6L286.8 209.4L280.1 208.6L273.4 208.1L266.7 207.9L260.2 208.1L253.6 208.6L247.2 209.4L240.8 210.5L234.6 211.9L228.5 213.6L222.5 215.6L216.6 217.8L210.9 220.4L205.4 223.2L200.0 226.2L194.9 229.5L190.0 232.9A6.5 6.5 0 0 0 194.8 244.9Z"/>
+<path d="M603.4 337.1L608.3 330.7L613.1 324.7L618.0 318.9L623.0 313.5L628.0 308.3L633.0 303.5L638.0 298.8L643.1 294.5L648.2 290.4L653.2 286.5L658.3 282.9L663.4 279.5L668.4 276.3L673.4 273.3L678.5 270.6L683.5 268.0L688.5 265.6L693.4 263.4L698.4 261.3L703.3 259.4L708.2 257.5L713.0 255.7L717.9 254.0L722.7 252.4L727.6 250.9L732.5 249.6L737.4 248.3L742.3 247.2L747.3 246.2L752.3 245.3L757.4 244.6L762.5 244.0L767.6 243.5L772.8 243.2L778.1 243.1L783.4 243.1L788.7 243.3L794.1 243.6L799.6 244.1L805.2 244.9A6.5 6.5 0 0 0 810.0 232.9L810.0 232.9L805.1 229.5L800.0 226.2L794.6 223.2L789.1 220.4L783.4 217.8L777.5 215.6L771.5 213.6L765.4 211.9L759.2 210.5L752.8 209.4L746.4 208.6L739.8 208.1L733.3 207.9L726.6 208.1L719.9 208.6L713.2 209.4L706.6 210.6L699.9 212.1L693.2 214.0L686.7 216.3L680.2 219.0L673.8 222.1L667.5 225.5L661.4 229.2L655.3 233.1L649.4 237.4L643.6 242.0L637.9 246.9L632.4 252.0L627.1 257.4L621.9 263.1L616.9 269.1L612.0 275.3L607.4 281.7L602.9 288.4L598.6 295.4L594.5 302.6L590.6 310.0L586.9 317.7L583.4 325.5A11.6 11.6 0 0 0 603.4 337.1Z"/>
+</g>
+</g>
+<g id="mouth">
+<g fill="#a66707" filter="url(#en)">
+<path d="M389.6 663.0H610.4Q689 663.0 689 752T610.4 841.0H389.6Q311 841.0 311 752T389.6 663.0Z"/>
+</g>
+<clipPath id="tt3">
+<path d="M389.6 687.0H610.4Q665 687.0 665 752T610.4 817.0H389.6Q335 817.0 335 752T389.6 687.0Z"/>
+</clipPath>
+<g clip-path="url(#tt3)">
+<path d="M389.6 687.0H610.4Q665 687.0 665 752T610.4 817.0H389.6Q335 817.0 335 752T389.6 687.0Z" fill="url(#te)"/>
+<g filter="url(#b8)">
+<path d="M389.6 687.0H610.4Q665 687.0 665 752T610.4 817.0H389.6Q335 817.0 335 752T389.6 687.0Z" fill="none" stroke="#747a86" stroke-width="26" opacity=".75"/>
+</g>
+<path d="M335 752H665M398 622V882M464 622V882M536 622V882M602 622V882" fill="none" stroke="#8f949e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+</g>
+</svg>

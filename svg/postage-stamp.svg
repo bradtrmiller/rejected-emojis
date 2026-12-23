@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="56 45 888 888" width="1024" height="1024">
+<title>postage stamp</title>
+<defs>
+<linearGradient id="i713" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="1.000" stop-color="#f4f1e8"/>
+</linearGradient>
+<filter id="i714" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="6.2" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#8a8268"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="16.0" result="b2"/>
+<feOffset in="b2" dy="-15.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#8a8268" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<clipPath id="i715">
+<path d="M190 130H810Q820 130 820 140V860Q820 870 810 870H190Q180 870 180 860V140Q180 130 190 130Z"/>
+</clipPath>
+</defs>
+<g>
+<g id="part-1">
+<g id="paper">
+<g filter="url(#i714)">
+<path d="M110 60h22a18 18 0 0 0 36 0h20h22a18 18 0 0 0 36 0h20h22a18 18 0 0 0 36 0h20h22a18 18 0 0 0 36 0h20h22a18 18 0 0 0 36 0h20h22a18 18 0 0 0 36 0h20h22a18 18 0 0 0 36 0h20h22a18 18 0 0 0 36 0h20h22a18 18 0 0 0 36 0h20h22a18 18 0 0 0 36 0h20V60v22a18 18 0 0 0 0 36v20v22a18 18 0 0 0 0 36v20v22a18 18 0 0 0 0 36v20v22a18 18 0 0 0 0 36v20v22a18 18 0 0 0 0 36v20v22a18 18 0 0 0 0 36v20v22a18 18 0 0 0 0 36v20v22a18 18 0 0 0 0 36v20v22a18 18 0 0 0 0 36v20v22a18 18 0 0 0 0 36v20v22a18 18 0 0 0 0 36v20h-20a18 18 0 0 0-36 0h-22h-20a18 18 0 0 0-36 0h-22h-20a18 18 0 0 0-36 0h-22h-20a18 18 0 0 0-36 0h-22h-20a18 18 0 0 0-36 0h-22h-20a18 18 0 0 0-36 0h-22h-20a18 18 0 0 0-36 0h-22h-20a18 18 0 0 0-36 0h-22h-20a18 18 0 0 0-36 0h-22h-20a18 18 0 0 0-36 0h-22v-20a18 18 0 0 0 0-36v-22v-20a18 18 0 0 0 0-36v-22v-20a18 18 0 0 0 0-36v-22v-20a18 18 0 0 0 0-36v-22v-20a18 18 0 0 0 0-36v-22v-20a18 18 0 0 0 0-36v-22v-20a18 18 0 0 0 0-36v-22v-20a18 18 0 0 0 0-36v-22v-20a18 18 0 0 0 0-36v-22v-20a18 18 0 0 0 0-36v-22v-20a18 18 0 0 0 0-36v-22Z" fill="url(#i713)" />
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="picture">
+<path d="M190 130H810Q820 130 820 140V860Q820 870 810 870H190Q180 870 180 860V140Q180 130 190 130Z" fill="#7cc4f4"/>
+<g clip-path="url(#i715)">
+<path d="M590 300A70 70 0 1 1 730 300A70 70 0 1 1 590 300Z" fill="#ffe86a"/>
+<path d="M180 640L360 400L500 580L620 460L820 700V870H180Z" fill="#4a8f5a"/>
+<path d="M180 760Q500 680 820 760V870H180Z" fill="#2f6f3e"/>
+<path d="M360 400L300 480L350 470L380 500L420 480Z" fill="#ffffff"/>
+</g>
+</g>
+</g>
+<g id="part-3">
+<g id="price">
+<path d="M286.66 242.52Q286.66 255.64 278.49 263.41Q270.31 271.17 256.07 271.17Q243.65 271.17 236.18 265.58Q228.71 259.98 226.95 249.38L243.42 248.03Q244.71 253.3 247.99 255.7Q251.27 258.11 256.25 258.11Q262.4 258.11 266.06 254.18Q269.73 250.25 269.73 242.87Q269.73 236.37 266.27 232.47Q262.81 228.57 256.6 228.57Q249.75 228.57 245.41 233.91H229.36L232.23 187.44H281.86V199.69H247.17L245.82 220.55Q251.8 215.27 260.76 215.27Q272.54 215.27 279.6 222.6Q286.66 229.92 286.66 242.52ZM351.82 228.69Q351.82 249.61 344.64 260.39Q337.46 271.17 323.11 271.17Q294.75 271.17 294.75 228.69Q294.75 213.87 297.85 204.49Q300.96 195.12 307.17 190.66Q313.38 186.21 323.57 186.21Q338.22 186.21 345.02 196.82Q351.82 207.42 351.82 228.69ZM335.29 228.69Q335.29 217.27 334.18 210.94Q333.07 204.61 330.61 201.86Q328.14 199.1 323.46 199.1Q318.48 199.1 315.93 201.88Q313.38 204.67 312.29 210.97Q311.21 217.27 311.21 228.69Q311.21 240 312.35 246.36Q313.5 252.71 315.99 255.47Q318.48 258.22 323.22 258.22Q327.91 258.22 330.46 255.32Q333.01 252.42 334.15 246.04Q335.29 239.65 335.29 228.69Z" fill="#ffffff"/>
+</g>
+</g>
+</g>
+</svg>

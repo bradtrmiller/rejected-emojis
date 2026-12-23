@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="195 107 797 797" width="1024" height="1024">
+<title>alcohol free glass</title>
+<defs>
+<filter id="i167" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="4"/>
+</filter>
+<linearGradient id="i197" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#e4f6ff"/>
+<stop offset="0.500" stop-color="#b8dff4"/>
+<stop offset="1.000" stop-color="#7ab8dc"/>
+</linearGradient>
+<filter id="i198" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.92" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.52"/>
+</feComponentTransfer>
+<feFlood flood-color="#4a7a98"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="25.6" result="b2"/>
+<feOffset in="b2" dy="-24.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#4a7a98" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i199" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#5ad07a"/>
+<stop offset="0.500" stop-color="#1f9a4a"/>
+<stop offset="1.000" stop-color="#0f5a28"/>
+</linearGradient>
+<filter id="i200" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9.92" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#043013"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="25.6" result="b2"/>
+<feOffset in="b2" dy="-24.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#043013" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="glass">
+<g filter="url(#i198)">
+<path d="M280 120H720C740 360 660 540 540 570V800Q640 820 680 880H320Q360 820 460 800V570C340 540 260 360 280 120Z" fill="url(#i197)" />
+</g>
+<path d="M296 260Q500 300 704 260C690 430 610 540 500 546S310 430 296 260Z" fill="#ffcf4a" opacity="0.95"/>
+<path d="M340 180Q340 330 400 430" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#i167)"/>
+</g>
+</g>
+<g id="part-2">
+<g id="zero-badge">
+<g filter="url(#i200)">
+<path d="M530 700A190 190 0 1 1 910 700A190 190 0 1 1 530 700Z" fill="url(#i199)" />
+</g>
+<path d="M686.72 701.48Q686.72 731.11 676.55 746.39Q666.38 761.66 646.05 761.66Q605.87 761.66 605.87 701.48Q605.87 680.48 610.27 667.2Q614.67 653.92 623.47 647.61Q632.27 641.3 646.71 641.3Q667.46 641.3 677.09 656.32Q686.72 671.35 686.72 701.48ZM663.31 701.48Q663.31 685.29 661.74 676.33Q660.16 667.36 656.67 663.46Q653.19 659.56 646.55 659.56Q639.49 659.56 635.88 663.5Q632.27 667.45 630.73 676.37Q629.2 685.29 629.2 701.48Q629.2 717.5 630.82 726.51Q632.43 735.51 635.96 739.41Q639.49 743.32 646.21 743.32Q652.85 743.32 656.47 739.21Q660.08 735.1 661.69 726.05Q663.31 717 663.31 701.48ZM840.37 724.14Q840.37 742.24 832.9 751.78Q825.43 761.33 810.98 761.33Q796.38 761.33 788.99 751.87Q781.6 742.4 781.6 724.14Q781.6 705.55 788.74 696.21Q795.88 686.87 811.32 686.87Q826.26 686.87 833.31 696.29Q840.37 705.71 840.37 724.14ZM739.51 760H722.42L798.78 643.04H816.13ZM727.56 641.71Q742.42 641.71 749.6 651.09Q756.78 660.47 756.78 678.9Q756.78 697 749.27 706.58Q741.76 716.17 727.15 716.17Q712.7 716.17 705.32 706.67Q697.93 697.16 697.93 678.9Q697.93 660.06 705.07 650.89Q712.21 641.71 727.56 641.71ZM822.52 724.14Q822.52 710.94 819.99 705.3Q817.46 699.65 811.32 699.65Q804.68 699.65 802.14 705.38Q799.61 711.11 799.61 724.14Q799.61 737.42 802.27 742.86Q804.92 748.3 811.15 748.3Q817.21 748.3 819.87 742.65Q822.52 737.01 822.52 724.14ZM738.77 678.9Q738.77 665.87 736.24 660.22Q733.7 654.58 727.56 654.58Q720.92 654.58 718.35 660.18Q715.77 665.79 715.77 678.9Q715.77 692.02 718.47 697.62Q721.17 703.22 727.4 703.22Q733.54 703.22 736.15 697.58Q738.77 691.93 738.77 678.9Z" fill="#ffffff"/>
+</g>
+</g>
+</g>
+</svg>

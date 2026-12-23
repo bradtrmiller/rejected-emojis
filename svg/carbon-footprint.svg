@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="41 73 902 902" width="1024" height="1024">
+<title>carbon footprint</title>
+<defs>
+<linearGradient id="i356" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#5a5e66"/>
+<stop offset="0.500" stop-color="#2f3238"/>
+<stop offset="1.000" stop-color="#141519"/>
+</linearGradient>
+<filter id="i357" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="13.64" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#0a0a0d"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="35.2" result="b2"/>
+<feOffset in="b2" dy="-33.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#0a0a0d" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<filter id="i358" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="5.58" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#0a0a0d"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="14.4" result="b2"/>
+<feOffset in="b2" dy="-13.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#0a0a0d" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="sole">
+<g filter="url(#i357)">
+<path d="M420 960C300 960 260 840 300 700C330 600 240 520 260 400C280 280 420 240 540 290C680 340 700 480 660 600C620 720 580 760 560 840C540 920 500 960 420 960Z" fill="url(#i356)" />
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="toes">
+<g filter="url(#i358)">
+<path d="M226 220A74 90 0 1 1 374 220A74 90 0 1 1 226 220Z" fill="url(#i356)" />
+</g>
+<g filter="url(#i358)">
+<path d="M376 150A54 62 0 1 1 484 150A54 62 0 1 1 376 150Z" fill="url(#i356)" />
+</g>
+<g filter="url(#i358)">
+<path d="M494 150A46 54 0 1 1 586 150A46 54 0 1 1 494 150Z" fill="url(#i356)" />
+</g>
+<g filter="url(#i358)">
+<path d="M598 190A42 50 0 1 1 682 190A42 50 0 1 1 598 190Z" fill="url(#i356)" />
+</g>
+<g filter="url(#i358)">
+<path d="M682 260A38 46 0 1 1 758 260A38 46 0 1 1 682 260Z" fill="url(#i356)" />
+</g>
+</g>
+</g>
+<g id="part-3">
+<g id="text">
+<path d="M388.49 482.4Q410.65 482.4 419.29 460.16L440.62 468.21Q433.73 485.14 420.41 493.4Q407.08 501.66 388.49 501.66Q360.27 501.66 344.87 485.68Q329.47 469.7 329.47 440.98Q329.47 412.18 344.33 396.74Q359.19 381.3 387.41 381.3Q408 381.3 420.95 389.56Q433.9 397.82 439.13 413.84L417.54 419.73Q414.8 410.93 406.79 405.74Q398.78 400.56 387.91 400.56Q371.31 400.56 362.72 410.85Q354.13 421.14 354.13 440.98Q354.13 461.15 362.97 471.78Q371.81 482.4 388.49 482.4ZM570.36 440.98Q570.36 459.24 563.14 473.11Q555.92 486.97 542.47 494.31Q529.02 501.66 511.09 501.66Q483.54 501.66 467.89 485.43Q452.24 469.2 452.24 440.98Q452.24 412.84 467.85 397.07Q483.45 381.3 511.26 381.3Q539.07 381.3 554.71 397.24Q570.36 413.17 570.36 440.98ZM545.38 440.98Q545.38 422.06 536.41 411.31Q527.45 400.56 511.26 400.56Q494.82 400.56 485.86 411.22Q476.89 421.89 476.89 440.98Q476.89 460.24 486.07 471.32Q495.24 482.4 511.09 482.4Q527.53 482.4 536.45 471.61Q545.38 460.82 545.38 440.98Z" fill="#ffffff"/>
+<path d="M568.09 540V531.43Q570.51 526.11 574.97 521.06Q579.43 516.01 586.2 510.51Q592.7 505.24 595.32 501.81Q597.93 498.38 597.93 495.09Q597.93 487 589.8 487Q585.85 487 583.76 489.13Q581.67 491.26 581.06 495.53L568.62 494.82Q569.68 486.21 575.06 481.68Q580.44 477.16 589.71 477.16Q599.73 477.16 605.1 481.73Q610.46 486.3 610.46 494.56Q610.46 498.91 608.74 502.43Q607.03 505.94 604.35 508.91Q601.67 511.88 598.39 514.47Q595.12 517.06 592.04 519.52Q588.97 521.98 586.44 524.49Q583.91 526.99 582.68 529.85H611.42V540Z" fill="#ffffff"/>
+</g>
+</g>
+</g>
+</svg>

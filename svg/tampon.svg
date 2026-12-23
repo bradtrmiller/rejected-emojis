@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 57 894 894" width="1024" height="1024">
+<title>tampon</title>
+<defs>
+<filter id="i91" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="2"/>
+</filter>
+<filter id="i623" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="13.64" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#7d90a8"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="35.2" result="b2"/>
+<feOffset in="b2" dy="-33.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#7d90a8" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i624" x1="0.000" y1="0.500" x2="1.000" y2="0.500">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="0.500" stop-color="#f4f7fb"/>
+<stop offset="1.000" stop-color="#ccd8e6"/>
+</linearGradient>
+</defs>
+<g>
+<g transform="rotate(32 500 500)" >
+<g id="string">
+<path d="M500 640C520 760 440 820 500 1000" fill="none" stroke="#5ab0ff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="tampon">
+<g filter="url(#i623)">
+<path d="M370 210C370 80 430 20 500 20S630 80 630 210V640Q500 690 370 640Z" fill="url(#i624)" />
+</g>
+<path d="M430 150V620" fill="none" stroke="#b4c4d8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#i91)"/>
+<path d="M500 150V620" fill="none" stroke="#b4c4d8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#i91)"/>
+<path d="M570 150V620" fill="none" stroke="#b4c4d8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#i91)"/>
+</g>
+</g>
+</g>
+</svg>

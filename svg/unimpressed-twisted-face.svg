@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 35 931 931" width="1024" height="1024">
+<title>unimpressed twisted face</title>
+<defs>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fffde4"/>
+<stop offset="0.1" stop-color="#fffbb8"/>
+<stop offset="0.28" stop-color="#fff770"/>
+<stop offset="0.47" stop-color="#ffe634"/>
+<stop offset="0.6" stop-color="#ffd733"/>
+<stop offset="0.76" stop-color="#ffc036"/>
+<stop offset="0.89" stop-color="#fdac1b"/>
+<stop offset="1" stop-color="#ee9a0e"/>
+</linearGradient>
+<radialGradient id="f_r" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.86" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.925" stop-color="#ef8300" stop-opacity="0.34"/>
+<stop offset="0.965" stop-color="#ef8300" stop-opacity="0.86"/>
+<stop offset="1" stop-color="#ef8300" stop-opacity="1"/>
+</radialGradient>
+<radialGradient id="f_g" cx="0.5" cy="0.28" r="0.73">
+<stop offset="0" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.6" stop-color="#ef8300" stop-opacity="0"/>
+<stop offset="0.76" stop-color="#ef8300" stop-opacity="0.26"/>
+<stop offset="0.97" stop-color="#ef8300" stop-opacity="0.62"/>
+<stop offset="1" stop-color="#ef8300" stop-opacity="0.7"/>
+</radialGradient>
+<radialGradient id="f_l" cx="0.5" cy="0.38" r="0.63">
+<stop offset="0" stop-color="#a94f00" stop-opacity="0"/>
+<stop offset="0.82" stop-color="#a94f00" stop-opacity="0"/>
+<stop offset="0.93" stop-color="#a94f00" stop-opacity="0.26"/>
+<stop offset="1" stop-color="#a94f00" stop-opacity="0.82"/>
+</radialGradient>
+<filter id="en" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9" result="b"/>
+<feOffset in="b" dy="11.25" result="o"/>
+<feComposite in="SourceAlpha" in2="o" operator="out" result="s"/>
+<feComponentTransfer in="s" result="s1">
+<feFuncA type="linear" slope="1.5"/>
+</feComponentTransfer>
+<feFlood flood-color="#4c1f00"/>
+<feComposite in2="s1" operator="in" result="top"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="6.3" result="c"/>
+<feComposite in="SourceAlpha" in2="c" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.25"/>
+</feComponentTransfer>
+<feFlood flood-color="#4c1f00"/>
+<feComposite in2="e1" operator="in" result="rim"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="4" result="l"/>
+<feOffset in="l" dy="8" result="l1"/>
+<feFlood flood-color="#fff45c" flood-opacity="0.85"/>
+<feComposite in2="l1" operator="in" result="lip"/>
+<feMerge>
+<feMergeNode in="lip"/>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="top"/>
+<feMergeNode in="rim"/>
+</feMerge>
+</filter>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff" stop-opacity="0.92"/>
+<stop offset="0.55" stop-color="#fff" stop-opacity="0.25"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="ew" cx="0.5" cy="0.53" r="0.52">
+<stop offset="0" stop-color="#fdfdfd"/>
+<stop offset="0.62" stop-color="#f1f1f2"/>
+<stop offset="0.86" stop-color="#dedfe0"/>
+<stop offset="0.95" stop-color="#bcbdc0"/>
+<stop offset="1" stop-color="#8a8a8c"/>
+</radialGradient>
+<radialGradient id="pu" cx="0.5" cy="0.8" r="0.6">
+<stop offset="0" stop-color="#3a3a3d"/>
+<stop offset="0.5" stop-color="#101012"/>
+<stop offset="1" stop-color="#000"/>
+</radialGradient>
+<filter id="b4">
+<feGaussianBlur stdDeviation="4"/>
+</filter>
+<filter id="b8" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="8"/>
+</filter>
+<filter id="b34" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="34"/>
+</filter>
+<clipPath id="fc">
+<circle cx="500" cy="500" r="450"/>
+</clipPath>
+<linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff27a"/>
+<stop offset="0.5" stop-color="#ffe03a"/>
+<stop offset="1" stop-color="#f3b524"/>
+</linearGradient>
+</defs>
+<g transform="translate(0 0) scale(1)">
+<g id="head">
+<circle cx="500" cy="500" r="450" fill="url(#f)"/>
+<g clip-path="url(#fc)">
+<ellipse cx="500" cy="262" rx="330" ry="190" fill="url(#sheen)" opacity=".45" filter="url(#b34)"/>
+</g>
+<circle cx="500" cy="500" r="450" fill="url(#f_g)"/>
+<circle cx="500" cy="500" r="450" fill="url(#f_r)"/>
+<circle cx="500" cy="500" r="450" fill="url(#f_l)"/>
+</g>
+<g id="eyes">
+<circle cx="315" cy="420" r="143.32" fill="#a65d00" opacity=".55" filter="url(#b4)"/>
+<circle cx="315" cy="429" r="140.32" fill="#fff36a" opacity=".6"  filter="url(#b4)"/>
+<circle cx="315" cy="420" r="136.32" fill="url(#ew)"/>
+<ellipse cx="315" cy="335.4816" rx="95.42399999999999" ry="35.4432" fill="#77787c" opacity=".16" filter="url(#b8)"/>
+<circle cx="315.0" cy="448.8" r="53.76" fill="url(#pu)"/>
+<circle cx="324.6768" cy="442.34880000000004" r="14.5152" fill="#fff"/>
+<clipPath id="lid315_420_136">
+<circle cx="315" cy="420" r="145.32"/>
+</clipPath>
+<g clip-path="url(#lid315_420_136)">
+<rect x="158.68" y="253.68" width="312.64" height="166.32" fill="url(#lid)"/>
+<rect x="158.68" y="420" width="312.64" height="26" fill="#5c5f66" opacity=".35" filter="url(#b8)"/>
+</g>
+<g fill="#a66707" filter="url(#en)">
+<path d="M169.7 431.1L176.7 430.7L183.7 430.3L190.7 430.0L197.8 429.6L204.9 429.3L212.1 429.1L219.3 428.8L226.5 428.6L233.8 428.4L241.1 428.3L248.4 428.1L255.7 428.0L263.1 428.0L270.5 427.9L277.9 427.9L285.3 427.8L292.7 427.8L300.1 427.9L307.6 427.9L315.0 427.9L322.4 427.9L329.9 427.9L337.3 427.8L344.7 427.8L352.1 427.9L359.5 427.9L366.9 428.0L374.3 428.0L381.6 428.1L388.9 428.3L396.2 428.4L403.5 428.6L410.7 428.8L417.9 429.1L425.1 429.3L432.2 429.6L439.3 430.0L446.3 430.3L453.3 430.7L460.3 431.1A7.2 7.2 0 0 0 462.4 416.9L462.4 416.9L455.5 415.3L448.5 413.7L441.5 412.2L434.4 410.8L427.2 409.5L420.0 408.2L412.8 407.0L405.4 405.9L398.1 404.9L390.6 404.0L383.2 403.1L375.7 402.3L368.2 401.6L360.6 401.0L353.1 400.4L345.5 400.0L337.9 399.6L330.3 399.4L322.6 399.2L315.0 399.1L307.4 399.2L299.7 399.4L292.1 399.6L284.5 400.0L276.9 400.4L269.4 401.0L261.8 401.6L254.3 402.3L246.8 403.1L239.4 404.0L231.9 404.9L224.6 405.9L217.2 407.0L210.0 408.2L202.8 409.5L195.6 410.8L188.5 412.2L181.5 413.7L174.5 415.3L167.6 416.9A7.2 7.2 0 0 0 169.7 431.1Z"/>
+</g>
+<circle cx="685" cy="420" r="143.32" fill="#a65d00" opacity=".55" filter="url(#b4)"/>
+<circle cx="685" cy="429" r="140.32" fill="#fff36a" opacity=".6"  filter="url(#b4)"/>
+<circle cx="685" cy="420" r="136.32" fill="url(#ew)"/>
+<ellipse cx="685" cy="335.4816" rx="95.42399999999999" ry="35.4432" fill="#77787c" opacity=".16" filter="url(#b8)"/>
+<circle cx="685.0" cy="448.8" r="53.76" fill="url(#pu)"/>
+<circle cx="694.6768" cy="442.34880000000004" r="14.5152" fill="#fff"/>
+<clipPath id="lid685_420_136">
+<circle cx="685" cy="420" r="145.32"/>
+</clipPath>
+<g clip-path="url(#lid685_420_136)">
+<rect x="528.6800000000001" y="253.68" width="312.64" height="166.32" fill="url(#lid)"/>
+<rect x="528.6800000000001" y="420" width="312.64" height="26" fill="#5c5f66" opacity=".35" filter="url(#b8)"/>
+</g>
+<g fill="#a66707" filter="url(#en)">
+<path d="M539.7 431.1L546.7 430.7L553.7 430.3L560.7 430.0L567.8 429.6L574.9 429.3L582.1 429.1L589.3 428.8L596.5 428.6L603.8 428.4L611.1 428.3L618.4 428.1L625.7 428.0L633.1 428.0L640.5 427.9L647.9 427.9L655.3 427.8L662.7 427.8L670.1 427.9L677.6 427.9L685.0 427.9L692.4 427.9L699.9 427.9L707.3 427.8L714.7 427.8L722.1 427.9L729.5 427.9L736.9 428.0L744.3 428.0L751.6 428.1L758.9 428.3L766.2 428.4L773.5 428.6L780.7 428.8L787.9 429.1L795.1 429.3L802.2 429.6L809.3 430.0L816.3 430.3L823.3 430.7L830.3 431.1A7.2 7.2 0 0 0 832.4 416.9L832.4 416.9L825.5 415.3L818.5 413.7L811.5 412.2L804.4 410.8L797.2 409.5L790.0 408.2L782.8 407.0L775.4 405.9L768.1 404.9L760.6 404.0L753.2 403.1L745.7 402.3L738.2 401.6L730.6 401.0L723.1 400.4L715.5 400.0L707.9 399.6L700.3 399.4L692.6 399.2L685.0 399.1L677.4 399.2L669.7 399.4L662.1 399.6L654.5 400.0L646.9 400.4L639.4 401.0L631.8 401.6L624.3 402.3L616.8 403.1L609.4 404.0L601.9 404.9L594.6 405.9L587.2 407.0L580.0 408.2L572.8 409.5L565.6 410.8L558.5 412.2L551.5 413.7L544.5 415.3L537.6 416.9A7.2 7.2 0 0 0 539.7 431.1Z"/>
+</g>
+</g>
+<g id="eyebrows">
+<g fill="#a66707" filter="url(#en)">
+<path d="M199.6 226.9L205.3 226.8L211.0 226.7L216.6 226.6L222.2 226.5L227.8 226.5L233.4 226.5L239.0 226.5L244.5 226.5L250.0 226.6L255.6 226.7L261.1 226.7L266.6 226.8L272.1 226.9L277.6 227.1L283.0 227.2L288.5 227.3L294.0 227.4L299.4 227.5L304.8 227.5L310.3 227.5L315.7 227.4L321.2 227.3L326.6 227.1L332.1 227.0L337.5 226.9L343.0 226.8L348.4 226.7L353.9 226.6L359.4 226.6L364.8 226.6L370.3 226.6L375.8 226.6L381.3 226.6L386.7 226.7L392.2 226.8L397.7 226.9L403.2 227.1L408.7 227.3L414.1 227.5L419.7 227.8A11.0 11.0 0 0 0 424.3 206.2L424.3 206.2L419.0 204.2L413.6 202.2L408.2 200.2L402.7 198.4L397.1 196.7L391.5 195.1L385.8 193.5L380.2 192.1L374.4 190.8L368.7 189.5L362.9 188.4L357.0 187.4L351.2 186.5L345.3 185.7L339.4 185.0L333.5 184.5L327.6 184.0L321.6 183.7L315.7 183.5L309.7 183.5L303.8 183.7L297.8 184.1L291.9 184.7L285.9 185.4L280.0 186.3L274.1 187.3L268.3 188.5L262.5 189.7L256.7 191.2L250.9 192.7L245.2 194.4L239.6 196.2L233.9 198.2L228.4 200.2L222.9 202.4L217.4 204.7L212.1 207.1L206.8 209.6L201.5 212.3L196.4 215.1A6.2 6.2 0 0 0 199.6 226.9Z"/>
+<path d="M593.3 225.2L598.6 221.7L603.7 218.7L608.9 216.0L614.1 213.5L619.4 211.3L624.7 209.4L630.0 207.7L635.3 206.2L640.7 204.9L646.1 203.9L651.5 203.1L656.9 202.4L662.3 202.0L667.7 201.7L673.1 201.6L678.5 201.7L684.0 202.0L689.3 202.5L694.7 203.0L700.1 203.8L705.5 204.6L710.9 205.5L716.3 206.5L721.7 207.6L727.1 208.9L732.5 210.4L737.9 212.1L743.3 213.9L748.6 215.9L754.0 218.1L759.3 220.5L764.5 223.1L769.8 225.9L775.0 228.9L780.1 232.2L785.2 235.7L790.3 239.5L795.2 243.5L800.1 247.8L804.9 252.5A6.2 6.2 0 0 0 815.1 245.5L815.1 245.5L812.2 239.0L808.9 232.6L805.3 226.4L801.4 220.3L797.2 214.5L792.6 208.9L787.8 203.5L782.8 198.4L777.4 193.5L771.9 188.9L766.1 184.6L760.1 180.6L753.9 176.8L747.5 173.4L741.0 170.4L734.3 167.6L727.4 165.2L720.5 163.2L713.5 161.5L706.4 160.2L699.2 159.4L692.0 159.0L684.8 158.9L677.6 159.2L670.5 159.8L663.4 160.8L656.4 162.1L649.4 163.8L642.6 165.8L635.8 168.1L629.2 170.8L622.8 173.8L616.5 177.1L610.4 180.8L604.5 184.7L598.8 189.0L593.4 193.6L588.1 198.4L583.2 203.6L578.7 208.8A11.0 11.0 0 0 0 593.3 225.2Z"/>
+</g>
+</g>
+<g id="extras">
+<g fill="#a66707" filter="url(#en)">
+<path d="M389.6 750.0L396.5 751.5L403.4 752.8L410.4 754.0L417.4 755.0L424.4 755.8L431.5 756.4L438.6 756.9L445.7 757.1L452.9 757.2L460.0 757.1L467.2 756.8L474.3 756.3L481.4 755.6L488.6 754.7L495.7 753.6L502.8 752.3L509.8 750.8L516.8 749.1L523.8 747.1L530.7 744.9L537.5 742.3L544.2 739.6L550.9 736.6L557.5 733.5L563.9 730.1L570.3 726.6L576.6 722.8L582.9 718.9L589.0 714.9L595.0 710.6L600.9 706.2L606.7 701.6L612.3 696.8L617.9 691.9L623.3 686.8L628.6 681.6L633.8 676.2L638.9 670.6L643.8 664.9L648.5 659.2A12.5 12.5 0 0 0 631.5 640.8L631.5 640.8L625.6 644.8L619.8 648.6L614.0 652.3L608.2 655.8L602.4 659.2L596.5 662.4L590.7 665.6L584.9 668.6L579.0 671.5L573.2 674.3L567.3 677.1L561.4 679.7L555.6 682.2L549.7 684.6L543.8 687.0L537.9 689.2L532.0 691.4L526.1 693.5L520.2 695.6L514.3 697.6L508.4 699.7L502.5 701.8L496.6 703.8L490.7 705.8L484.7 707.8L478.7 709.7L472.7 711.5L466.6 713.3L460.5 715.0L454.4 716.7L448.2 718.3L442.0 719.9L435.7 721.4L429.4 722.8L423.0 724.2L416.6 725.5L410.1 726.7L403.6 727.9L397.0 729.0L390.4 730.0A10.0 10.0 0 0 0 389.6 750.0Z"/>
+<path d="M629.9 609.7L631.6 611.3L633.2 613.0L634.7 614.6L636.2 616.2L637.7 617.8L639.2 619.4L640.6 621.0L642.0 622.6L643.4 624.2L644.8 625.7L646.1 627.3L647.5 628.8L648.8 630.4L650.1 631.9L651.3 633.4L652.6 634.9L653.9 636.4L655.2 637.8L656.4 639.3L657.7 640.7L659.1 642.1L660.4 643.4L661.8 644.8L663.2 646.2L664.6 647.5L666.0 648.9L667.4 650.2L668.8 651.6L670.2 653.0L671.6 654.4L673.1 655.8L674.5 657.3L675.9 658.8L677.4 660.2L678.8 661.8L680.3 663.3L681.8 664.9L683.2 666.4L684.7 668.1L686.2 669.8A4.2 4.2 0 0 0 693.8 666.2L693.8 666.2L693.5 664.0L693.1 661.6L692.6 659.3L692.1 657.1L691.5 654.8L690.8 652.6L690.1 650.3L689.4 648.1L688.5 646.0L687.6 643.8L686.7 641.7L685.7 639.6L684.6 637.6L683.4 635.5L682.2 633.6L681.0 631.6L679.7 629.7L678.3 627.8L676.8 626.0L675.3 624.3L673.6 622.7L671.9 621.1L670.2 619.5L668.3 618.1L666.5 616.7L664.5 615.3L662.6 614.0L660.6 612.8L658.5 611.6L656.5 610.5L654.4 609.4L652.2 608.4L650.0 607.5L647.8 606.6L645.6 605.7L643.3 604.9L641.0 604.2L638.7 603.5L636.4 602.9L634.1 602.3A4.2 4.2 0 0 0 629.9 609.7Z"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 86 834 834" width="1024" height="1024">
+<title>cashews</title>
+<defs>
+<filter id="i114" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="6"/>
+</filter>
+<linearGradient id="i304" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#fbe6bc"/>
+<stop offset="0.500" stop-color="#ecc588"/>
+<stop offset="1.000" stop-color="#bb8a42"/>
+</linearGradient>
+<filter id="i305" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="12.4" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#63461c"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="32.0" result="b2"/>
+<feOffset in="b2" dy="-30.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#63461c" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="nut-1">
+<g transform="translate(330 270) rotate(-10) scale(1.05)" >
+<g filter="url(#i305)">
+<path d="M-190-100C-140-200 0-190 40-110C70-60 130-60 180-90C250-110 290-20 240 60C180 160 20 190-90 130C-190 80-230-20-190-100Z" fill="url(#i304)" />
+</g>
+<path d="M-150-90Q-110-140-50-120" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#i114)"/>
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="nut-2">
+<g transform="translate(680 480) rotate(60) scale(1.1)" >
+<g filter="url(#i305)">
+<path d="M-190-100C-140-200 0-190 40-110C70-60 130-60 180-90C250-110 290-20 240 60C180 160 20 190-90 130C-190 80-230-20-190-100Z" fill="url(#i304)" />
+</g>
+<path d="M-150-90Q-110-140-50-120" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#i114)"/>
+</g>
+</g>
+</g>
+<g id="part-3">
+<g id="nut-3">
+<g transform="translate(330 720) rotate(8) scale(1.1)" >
+<g filter="url(#i305)">
+<path d="M-190-100C-140-200 0-190 40-110C70-60 130-60 180-90C250-110 290-20 240 60C180 160 20 190-90 130C-190 80-230-20-190-100Z" fill="url(#i304)" />
+</g>
+<path d="M-150-90Q-110-140-50-120" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" filter="url(#i114)"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

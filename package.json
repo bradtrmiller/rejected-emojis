@@ -1,0 +1,12 @@
+{
+  "name": "rejected-emojis",
+  "private": true,
+  "description": "Open emoji artwork for ideas Unicode declined",
+  "scripts": {
+    "render": "node tools/render.js"
+  },
+  "devDependencies": {
+    "playwright": "^1"
+  },
+  "license": "CC0-1.0"
+}

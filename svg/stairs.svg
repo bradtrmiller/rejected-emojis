@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="45 91 931 931" width="1024" height="1024">
+<title>stairs</title>
+<defs>
+<linearGradient id="i583" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#f2d6a8"/>
+<stop offset="0.500" stop-color="#d8a868"/>
+<stop offset="1.000" stop-color="#b88242"/>
+</linearGradient>
+<filter id="i584" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="5.58" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#6a4414"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="14.4" result="b2"/>
+<feOffset in="b2" dy="-13.5" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#6a4414" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="stairs">
+<g filter="url(#i584)">
+<path d="M764 116H960V292H764Z" fill="url(#i583)" />
+</g>
+<path d="M764 116H960V156H764Z" fill="#e8404a"/>
+<g filter="url(#i584)">
+<path d="M588 292H960V468H588Z" fill="url(#i583)" />
+</g>
+<path d="M588 292H960V332H588Z" fill="#e8404a"/>
+<g filter="url(#i584)">
+<path d="M412 468H960V644H412Z" fill="url(#i583)" />
+</g>
+<path d="M412 468H960V508H412Z" fill="#e8404a"/>
+<g filter="url(#i584)">
+<path d="M236 644H960V820H236Z" fill="url(#i583)" />
+</g>
+<path d="M236 644H960V684H236Z" fill="#e8404a"/>
+<g filter="url(#i584)">
+<path d="M60 820H960V996H60Z" fill="url(#i583)" />
+</g>
+<path d="M60 820H960V860H60Z" fill="#e8404a"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 14 972 972" width="1024" height="1024">
+<title>no wifi</title>
+<defs>
+<filter id="i167" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="4"/>
+</filter>
+<filter id="i450" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8.68" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.3299999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#8a0008"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="22.400000000000002" result="b2"/>
+<feOffset in="b2" dy="-21.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#8a0008" flood-opacity="0.4"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i451" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ff4a40"/>
+<stop offset="0.500" stop-color="#e8141e"/>
+<stop offset="1.000" stop-color="#c8000e"/>
+</linearGradient>
+</defs>
+<g>
+<g id="part-1">
+<g id="disc">
+<path d="M60 500A440 440 0 1 1 940 500A440 440 0 1 1 60 500Z" fill="#ffffff"/>
+</g>
+</g>
+<g id="part-2">
+<g id="icon">
+<path d="M399 599A140 140 0 0 1 601 599" fill="none" stroke="#2b2d33" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320 520A250 250 0 0 1 680 520" fill="none" stroke="#2b2d33" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M241 441A360 360 0 0 1 759 441" fill="none" stroke="#2b2d33" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M458 690A42 42 0 1 1 542 690A42 42 0 1 1 458 690Z" fill="#2b2d33"/>
+</g>
+</g>
+<g id="part-3">
+<g id="ban">
+<g filter="url(#i450)">
+<path fill-rule="evenodd" d="M30 500A470 470 0 1 1 970 500A470 470 0 1 1 30 500ZM128 500A372 372 0 1 1 872 500A372 372 0 1 1 128 500Z" fill="url(#i451)"/>
+<path d="M196 266L266 196L804 734L734 804Z" fill="#e2121c"/>
+</g>
+<path d="M150 330A390 390 0 0 1 420 98" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" filter="url(#i167)"/>
+</g>
+</g>
+</g>
+</svg>

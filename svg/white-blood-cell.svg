@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 33 917 917" width="1024" height="1024">
+<title>white blood cell</title>
+<defs>
+<filter id="i101" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="8"/>
+</filter>
+<linearGradient id="i464" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="0.500" stop-color="#e6eaf8"/>
+<stop offset="1.000" stop-color="#b4bcdc"/>
+</linearGradient>
+<filter id="i465" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="17.36" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.4249999999999998"/>
+</feComponentTransfer>
+<feFlood flood-color="#5a64a0"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="44.800000000000004" result="b2"/>
+<feOffset in="b2" dy="-42.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#5a64a0" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+<linearGradient id="i466" x1="0.500" y1="0.000" x2="0.500" y2="1.000">
+<stop offset="0.000" stop-color="#b08af0"/>
+<stop offset="0.500" stop-color="#7a4ad0"/>
+<stop offset="1.000" stop-color="#4a1f96"/>
+</linearGradient>
+<filter id="i467" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2000" height="2000" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="11.16" result="b"/>
+<feComposite in="SourceAlpha" in2="b" operator="out" result="e"/>
+<feComponentTransfer in="e" result="e1">
+<feFuncA type="linear" slope="1.14"/>
+</feComponentTransfer>
+<feFlood flood-color="#240a50"/>
+<feComposite in2="e1" operator="in" result="r"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="28.8" result="b2"/>
+<feOffset in="b2" dy="-27.0" result="o2"/>
+<feComposite in="SourceAlpha" in2="o2" operator="out" result="s2"/>
+<feFlood flood-color="#240a50" flood-opacity="0.45"/>
+<feComposite in2="s2" operator="in" result="lo"/>
+<feMerge>
+<feMergeNode in="SourceGraphic"/>
+<feMergeNode in="lo"/>
+<feMergeNode in="r"/>
+</feMerge>
+</filter>
+</defs>
+<g>
+<g id="part-1">
+<g id="cell">
+<g filter="url(#i465)">
+<path d="M411 54Q500 36 580 75Q660 113 735 152Q810 190 869 256Q929 323 923 411Q918 500 912 584Q905 668 866 748Q828 828 744 857Q660 886 580 912Q500 939 411 933Q323 928 264 862Q205 795 149 732Q94 668 66 584Q37 500 76 420Q114 340 152 265Q189 189 256 131Q323 72 411 54Z" fill="url(#i464)" />
+</g>
+</g>
+</g>
+<g id="part-2">
+<g id="nucleus">
+<g filter="url(#i467)">
+<path d="M330 330C420 260 500 330 480 420C520 480 640 440 690 520C740 620 640 720 540 680C440 700 420 600 340 580C230 550 240 390 330 330Z" fill="url(#i466)" />
+</g>
+<path d="M340 400A40 30 0 1 1 420 400A40 30 0 1 1 340 400Z" fill="#ffffff" opacity="0.35" filter="url(#i101)"/>
+<path d="M550 560A50 36 0 1 1 650 560A50 36 0 1 1 550 560Z" fill="#ffffff" opacity="0.3" filter="url(#i101)"/>
+</g>
+</g>
+<g id="part-3">
+<g id="granules">
+<path d="M206 560A14 14 0 1 1 234 560A14 14 0 1 1 206 560Z" fill="#8a78c8" opacity="0.55"/>
+<path d="M262 690A18 18 0 1 1 298 690A18 18 0 1 1 262 690Z" fill="#8a78c8" opacity="0.55"/>
+<path d="M406 790A14 14 0 1 1 434 790A14 14 0 1 1 406 790Z" fill="#8a78c8" opacity="0.55"/>
+<path d="M584 810A16 16 0 1 1 616 810A16 16 0 1 1 584 810Z" fill="#8a78c8" opacity="0.55"/>
+<path d="M746 700A14 14 0 1 1 774 700A14 14 0 1 1 746 700Z" fill="#8a78c8" opacity="0.55"/>
+<path d="M784 470A16 16 0 1 1 816 470A16 16 0 1 1 784 470Z" fill="#8a78c8" opacity="0.55"/>
+<path d="M686 300A14 14 0 1 1 714 300A14 14 0 1 1 686 300Z" fill="#8a78c8" opacity="0.55"/>
+<path d="M544 210A16 16 0 1 1 576 210A16 16 0 1 1 544 210Z" fill="#8a78c8" opacity="0.55"/>
+<path d="M218 400A12 12 0 1 1 242 400A12 12 0 1 1 218 400Z" fill="#8a78c8" opacity="0.55"/>
+<path d="M810 590A10 10 0 1 1 830 590A10 10 0 1 1 810 590Z" fill="#8a78c8" opacity="0.55"/>
+<path d="M631 240A9 9 0 1 1 649 240A9 9 0 1 1 631 240Z" fill="#8a78c8" opacity="0.55"/>
+<path d="M331 770A9 9 0 1 1 349 770A9 9 0 1 1 331 770Z" fill="#8a78c8" opacity="0.55"/>
+</g>
+</g>
+<g id="part-4">
+<path d="M170 380C200 260 290 180 390 150" fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" filter="url(#i101)"/>
+</g>
+</g>
+</svg>
